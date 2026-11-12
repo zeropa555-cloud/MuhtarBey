@@ -13,6 +13,18 @@ namespace MuhtarBey
         public Sprite normal;
         public Sprite happy;
         public Sprite angry;
+        [Tooltip("Göz kırpma katmanı: portreyle aynı boyutta, sadece göz kapakları çizili şeffaf PNG. Boşsa göz kırpmaz.")]
+        public Sprite blink;
+        [Tooltip("Gülme katmanı: mutlu portrenin üstüne konan kapalı ağız (şeffaf PNG). Mutluyken ağız açılıp kapanır. Boşsa ağız sabit kalır.")]
+        public Sprite happyMouth;
+        [Tooltip("Söylenme katmanı: kızgın portrenin üstüne konan kapalı ağız (şeffaf PNG). Kızgınken ağız açılıp kapanır.")]
+        public Sprite angryMouth;
+        [Tooltip("Kızgın yüzün göz kırpma katmanı (kısık gözlere uyan kapaklar). Boşsa kızgınken göz kırpmaz.")]
+        public Sprite angryBlink;
+        [Tooltip("Mutlu yüzün göz kırpma katmanı (mutluyken gözleri açık kalan karakterler için). Boşsa mutluyken göz kırpmaz.")]
+        public Sprite happyBlink;
+        [Tooltip("Boştayken ara sıra görünen katman (örn. gözleri yana kaydırma). Boşsa yok.")]
+        public Sprite idleGlance;
 
         [TextArea(2, 4)]
         [Tooltip("Yazarken akılda tutmak için: kim, nasıl konuşur. Oyunda görünmez.")]

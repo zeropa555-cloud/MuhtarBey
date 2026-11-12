@@ -13,7 +13,13 @@ MonoBehaviour:
   m_Name: Karakter_KapiciRasim
   m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CharacterData
   displayName: "Kap\u0131c\u0131 Rasim"
-  normal: {fileID: 0}
-  happy: {fileID: 0}
+  normal: {fileID: 21300000, guid: 5195643543fafc64491d9787d26777f7, type: 3}
+  happy: {fileID: 21300000, guid: a53c981bb9f043247ba79ceb8fff012e, type: 3}
   angry: {fileID: 0}
+  blink: {fileID: 21300000, guid: a6dcd7d47953c8249aa516555e1ba589, type: 3}
+  happyMouth: {fileID: 21300000, guid: 57548a87a79b09e4e9d107dcd384ea1c, type: 3}
+  angryMouth: {fileID: 0}
+  angryBlink: {fileID: 0}
+  happyBlink: {fileID: 21300000, guid: ff26e2f9a79918e45a80c40d82a8b30d, type: 3}
+  idleGlance: {fileID: 21300000, guid: 81b62a46b2bf21f43a807d5314f08792, type: 3}
   writerNote: "Apartman kap\u0131c\u0131s\u0131, her \u015Feyi bilir. Bah\u015Fi\u015F ve k\xFC\xE7\xFCk kay\u0131rmalar ister."

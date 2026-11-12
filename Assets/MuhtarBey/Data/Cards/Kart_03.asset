@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_03
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 5e67bc86bf51d544c80694e5c7279dd5, type: 2}
+  text: "\xDCst kattaki gelin yine hal\u0131 silkeliyor ya! \xC7ama\u015F\u0131r\u0131 yeni ast\u0131m, hepsi toz oldu."
+  yes:
+    text: "Ben konu\u015Furum"
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 3
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ay\u015Fe Teyze: \"Gelinle konu\u015Ftun ya, \u015Fimdi hal\u0131y\u0131 benim tarafa silkeliyor. Bilerek!\""
+  no:
+    text: "Kom\u015Fu bunlar teyze"
+    effects:
+    - stat: 0
+      amount: -5
+    - stat: 3
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ay\u015Fe Teyze: \"Kom\u015Fuymu\u015F! Ben de onlar\u0131n kap\u0131s\u0131nda kilim silkeledim, kom\u015Fuyuz ya.\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

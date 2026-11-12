@@ -21,6 +21,10 @@ namespace MuhtarBey
         [Tooltip("Zincir kart kaç hafta sonra çıksın.")]
         public int unlockAfterWeeks = 10;
 
+        [TextArea(2, 3)]
+        [Tooltip("Bu cevaptan hemen sonra çıkan kısa sonuç kartı. Boş bırakılırsa sonuç kartı çıkmaz.")]
+        public string result;
+
         /// <summary>Bu cevap verilirse değişecek göstergeler (yönü değil, sadece hangileri).</summary>
         public bool Affects(Stat stat)
         {

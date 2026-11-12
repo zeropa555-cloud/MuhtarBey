@@ -1,5 +1,8 @@
+using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Text;
+using System.Text.RegularExpressions;
 using UnityEditor;
 using UnityEngine;
 
@@ -14,8 +17,222 @@ namespace MuhtarBey.EditorTools
         public const string CharacterDir = "Assets/MuhtarBey/Data/Characters";
         public const string CardDir = "Assets/MuhtarBey/Data/Cards";
         public const string DeckPath = "Assets/MuhtarBey/Data/Deste_Muhtar.asset";
+        public const string CsvPath = "Assets/MuhtarBey/Data/Kartlar.csv";
+        public const string OldCardDir = "Assets/MuhtarBey/Data/Cards_Eski";
 
-        [MenuItem("Muhtar Bey/Kartlar/Örnek Kartları Oluştur (GDD)", priority = 100)]
+        // ================= CSV'den kart aktarma =================
+        // Kaynak: yol haritası çalışma kitabındaki "Kartlar" sekmesi (CSV olarak indirilip Data/Kartlar.csv yapılır).
+
+        [MenuItem("Muhtar Bey/Kartlar/Kartları CSV'den Aktar (Data/Kartlar.csv)", priority = 90)]
+        public static void CsvdenAktar() => ImportCsv(CsvPath, true);
+
+        [MenuItem("Muhtar Bey/Kartlar/Başka Bir CSV Dosyası Seç...", priority = 91)]
+        public static void CsvSecVeAktar()
+        {
+            string path = EditorUtility.OpenFilePanel("Kartlar CSV dosyası", "", "csv");
+            if (!string.IsNullOrEmpty(path)) ImportCsv(path, true);
+        }
+
+        /// <summary>Hepsini Kur için: CSV varsa onu, yoksa eski örnek kartları kullanır.</summary>
+        public static void IcerikHazirla()
+        {
+            if (File.Exists(CsvPath)) ImportCsv(CsvPath, false);
+            else OrnekKartlariOlustur();
+        }
+
+        public static void ImportCsv(string path, bool ask)
+        {
+            if (!File.Exists(path))
+            {
+                EditorUtility.DisplayDialog("CSV bulunamadı", path + " yok.", "Tamam");
+                return;
+            }
+            if (ask && !EditorUtility.DisplayDialog("Kartları aktar",
+                    "CSV'deki kartlar oyuna aktarılacak.\n\n" +
+                    "• Aynı numaralı kartlar CSV'ye göre güncellenir (o kartlarda Inspector'da yaptığın değişiklikler gider).\n" +
+                    "• CSV'de olmayan kartlar silinmez, Data/Cards_Eski klasörüne taşınır.",
+                    "Aktar", "İptal"))
+                return;
+
+            List<List<string>> table = ParseCsv(File.ReadAllText(path, Encoding.UTF8));
+            if (table.Count < 2)
+            {
+                Debug.LogError("[Muhtar Bey] CSV boş: " + path);
+                return;
+            }
+
+            List<string> header = table[0];
+            int cNum = Col(header, "#"), cChar = Col(header, "karakter"), cText = Col(header, "kart"),
+                cYes = Col(header, "evet ("), cYesFx = Col(header, "evet etki"),
+                cNo = Col(header, "hayır ("), cNoFx = Col(header, "hayır etki"), cChain = Col(header, "zincir"),
+                cYesRes = Col(header, "evet sonu"), cNoRes = Col(header, "hayır sonu");
+            if (cNum < 0 || cChar < 0 || cText < 0 || cYes < 0 || cYesFx < 0 || cNo < 0 || cNoFx < 0)
+            {
+                Debug.LogError("[Muhtar Bey] CSV başlıkları tanınmadı. Beklenen: #, Karakter, Kart, Evet (sağa), Evet etkisi, Hayır (sola), Hayır etkisi, Zincir");
+                return;
+            }
+
+            EnsureFolder(CharacterDir);
+            EnsureFolder(CardDir);
+
+            var warnings = new List<string>();
+            var cards = new Dictionary<int, CardData>();
+            var chains = new List<(int src, bool yes, int dst, int weeks)>();
+            var chainRegex = new Regex(@"(Evet|Hay[ıi]r)\s*(?:→|->)\s*#\s*(\d+)\s*\(\s*(\d+)", RegexOptions.IgnoreCase);
+
+            for (int r = 1; r < table.Count; r++)
+            {
+                List<string> row = table[r];
+                string numText = Cell(row, cNum);
+                if (!int.TryParse(numText.Split('.')[0], out int num)) continue; // boş ya da açıklama satırı
+
+                string cardPath = $"{CardDir}/Kart_{num:00}.asset";
+                var card = AssetDatabase.LoadAssetAtPath<CardData>(cardPath);
+                bool isNew = card == null;
+                if (isNew) card = ScriptableObject.CreateInstance<CardData>();
+
+                card.character = GetOrCreateCharacter(Cell(row, cChar));
+                card.text = Cell(row, cText);
+                card.yes = new Answer { text = Cell(row, cYes), effects = ParseEffects(Cell(row, cYesFx), num, warnings), result = Cell(row, cYesRes) };
+                card.no = new Answer { text = Cell(row, cNo), effects = ParseEffects(Cell(row, cNoFx), num, warnings), result = Cell(row, cNoRes) };
+
+                string chain = Cell(row, cChain);
+                card.chainOnly = chain.IndexOf("zincir kart", StringComparison.OrdinalIgnoreCase) >= 0;
+                card.oneTime = card.chainOnly;
+                card.evre = Evre.Muhtar;
+
+                Match m = chainRegex.Match(chain);
+                if (m.Success)
+                    chains.Add((num, m.Groups[1].Value.StartsWith("E", StringComparison.OrdinalIgnoreCase),
+                        int.Parse(m.Groups[2].Value), int.Parse(m.Groups[3].Value)));
+
+                if (card.text.Length > 95) warnings.Add($"#{num}: kart metni uzun ({card.text.Length} karakter).");
+                if (card.yes.text.Length > 20 || card.no.text.Length > 20) warnings.Add($"#{num}: cevap 20 karakterden uzun.");
+
+                if (isNew) AssetDatabase.CreateAsset(card, cardPath);
+                else EditorUtility.SetDirty(card);
+                cards[num] = card;
+            }
+
+            foreach (var c in chains)
+            {
+                if (!cards.TryGetValue(c.src, out CardData from) || !cards.TryGetValue(c.dst, out CardData to))
+                {
+                    warnings.Add($"#{c.src}: zincirdeki #{c.dst} kartı bulunamadı.");
+                    continue;
+                }
+                Answer a = from.GetAnswer(c.yes);
+                a.unlocks = to;
+                a.unlockAfterWeeks = Mathf.Max(1, c.weeks);
+                EditorUtility.SetDirty(from);
+            }
+
+            // CSV'de olmayan eski kartları kenara taşı (silme)
+            int moved = 0;
+            var keep = new HashSet<string>();
+            foreach (var c in cards.Values) keep.Add(AssetDatabase.GetAssetPath(c));
+            foreach (string guid in AssetDatabase.FindAssets("t:CardData", new[] { CardDir }))
+            {
+                string p = AssetDatabase.GUIDToAssetPath(guid);
+                if (keep.Contains(p)) continue;
+                EnsureFolder(OldCardDir);
+                string target = AssetDatabase.GenerateUniqueAssetPath($"{OldCardDir}/{Path.GetFileName(p)}");
+                if (string.IsNullOrEmpty(AssetDatabase.MoveAsset(p, target))) moved++;
+            }
+
+            AssetDatabase.SaveAssets();
+            DesteyiGuncelle();
+
+            foreach (string w in warnings) Debug.LogWarning("[Muhtar Bey] " + w);
+            Debug.Log($"[Muhtar Bey] {cards.Count} kart aktarıldı, {chains.Count} zincir bağlandı" +
+                      (moved > 0 ? $", {moved} eski kart Cards_Eski'ye taşındı." : ".") +
+                      (warnings.Count > 0 ? $" {warnings.Count} uyarı var, sarı satırlara bak." : ""));
+        }
+
+        private static CharacterData GetOrCreateCharacter(string displayName)
+        {
+            displayName = displayName.Trim();
+            foreach (string guid in AssetDatabase.FindAssets("t:CharacterData", new[] { CharacterDir }))
+            {
+                var c = AssetDatabase.LoadAssetAtPath<CharacterData>(AssetDatabase.GUIDToAssetPath(guid));
+                if (c != null && string.Equals(c.displayName?.Trim(), displayName, StringComparison.OrdinalIgnoreCase)) return c;
+            }
+            return Character(Slug(displayName), displayName, "");
+        }
+
+        private static List<StatEffect> ParseEffects(string text, int num, List<string> warnings)
+        {
+            var list = new List<StatEffect>();
+            if (string.IsNullOrWhiteSpace(text)) return list;
+            foreach (string part in text.Replace('−', '-').Split(','))
+            {
+                string[] bits = part.Trim().Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+                if (bits.Length == 2 && Enum.TryParse(bits[0], true, out Stat stat) && int.TryParse(bits[1], out int amount))
+                    list.Add(new StatEffect { stat = stat, amount = Mathf.Clamp(amount, -30, 30) });
+                else if (part.Trim().Length > 0)
+                    warnings.Add($"#{num}: etki okunamadı: \"{part.Trim()}\" (örnek: Halk +10)");
+            }
+            return list;
+        }
+
+        private static int Col(List<string> header, string startsWith)
+        {
+            for (int i = 0; i < header.Count; i++)
+                if (header[i].Trim().ToLowerInvariant().StartsWith(startsWith.ToLowerInvariant())) return i;
+            return -1;
+        }
+
+        private static string Cell(List<string> row, int i) => i >= 0 && i < row.Count ? row[i].Trim() : "";
+
+        private static string Slug(string s)
+        {
+            var sb = new StringBuilder();
+            foreach (char ch in s)
+            {
+                char c = ch switch
+                {
+                    'ç' => 'c', 'Ç' => 'C', 'ğ' => 'g', 'Ğ' => 'G', 'ı' => 'i', 'İ' => 'I',
+                    'ö' => 'o', 'Ö' => 'O', 'ş' => 's', 'Ş' => 'S', 'ü' => 'u', 'Ü' => 'U', _ => ch
+                };
+                if (char.IsLetterOrDigit(c) && c < 128) sb.Append(c);
+            }
+            return sb.Length > 0 ? sb.ToString() : "Karakter";
+        }
+
+        /// <summary>Tırnaklı alanları ve satır içi virgülleri destekleyen basit CSV okuyucu.</summary>
+        private static List<List<string>> ParseCsv(string text)
+        {
+            var rows = new List<List<string>>();
+            var row = new List<string>();
+            var field = new StringBuilder();
+            bool inQuotes = false;
+            if (text.Length > 0 && text[0] == '\uFEFF') text = text.Substring(1);
+
+            for (int i = 0; i < text.Length; i++)
+            {
+                char c = text[i];
+                if (inQuotes)
+                {
+                    if (c == '"')
+                    {
+                        if (i + 1 < text.Length && text[i + 1] == '"') { field.Append('"'); i++; }
+                        else inQuotes = false;
+                    }
+                    else field.Append(c);
+                }
+                else if (c == '"') inQuotes = true;
+                else if (c == ',') { row.Add(field.ToString()); field.Clear(); }
+                else if (c == '\r') { }
+                else if (c == '\n') { row.Add(field.ToString()); field.Clear(); rows.Add(row); row = new List<string>(); }
+                else field.Append(c);
+            }
+            if (field.Length > 0 || row.Count > 0) { row.Add(field.ToString()); rows.Add(row); }
+            return rows;
+        }
+
+        // ================= Eski örnek içerik =================
+
+        [MenuItem("Muhtar Bey/Kartlar/Eski Örnek Kartları Oluştur (11 kart)", priority = 100)]
         public static void OrnekKartlariOlustur()
         {
             EnsureFolder(CharacterDir);

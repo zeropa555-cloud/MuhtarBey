@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_15
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: fcbc17235c5864049bbba7327ffe2cb2, type: 2}
+  text: "Muhtar\u0131m, \xE7ay borcun defterde iki sayfa oldu. Ya \xF6de ya cam\u0131na benim reklam\u0131 as."
+  yes:
+    text: "Borcu \xF6derim"
+    effects:
+    - stat: 1
+      amount: -10
+    - stat: 0
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Cemil: \"Bor\xE7 kapand\u0131 muhtar\u0131m. Yeni defter a\xE7t\u0131m, ilk sayfaya yine seni yazd\u0131m.\""
+  no:
+    text: "Reklam\u0131 asar\u0131m"
+    effects:
+    - stat: 1
+      amount: 5
+    - stat: 0
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Hasan Abi: \"Abi muhtarl\u0131\u011F\u0131n cam\u0131nda 'Cemil'in ekme\u011Fi taze' yaz\u0131yor. Buras\u0131 bakkal m\u0131?\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

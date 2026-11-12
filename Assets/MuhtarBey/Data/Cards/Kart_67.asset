@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_67
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 40acdec9132fb4c4ea0275f757ef60be, type: 2}
+  text: "Abi videodan sonra bir marka arad\u0131! Muhtarl\u0131kta \xE7ay reklam\u0131 \xE7ekelim, para iyi."
+  yes:
+    text: "\xC7ekelim"
+    effects:
+    - stat: 1
+      amount: 15
+    - stat: 0
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Cemil: \"Muhtar\u0131m reklamdaki \xE7ay bende yok. Herkes gelip soruyor, utand\u0131m.\""
+  no:
+    text: "Sat\u0131l\u0131k de\u011Filiz"
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 1
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Berk: \"Abi markay\u0131 reddettik ya, takip\xE7iler 'd\xFCr\xFCst muhtar' diye video yapt\u0131.\""
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

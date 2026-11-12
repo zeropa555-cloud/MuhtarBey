@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_57
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 7ffe24e09792b044291bcd860aee2c5e, type: 2}
+  text: "Herkes bana tansiyon \xF6l\xE7t\xFCrmeye geliyor, kap\u0131da kuyruk var. Muhtarl\u0131kta bir k\xF6\u015Fe a\xE7sak?"
+  yes:
+    text: "A\xE7al\u0131m"
+    effects:
+    - stat: 0
+      amount: 10
+    - stat: 3
+      amount: -5
+    unlocks: {fileID: 11400000, guid: 4b55e9f0d57cf7146891f57375d4a418, type: 2}
+    unlockAfterWeeks: 5
+    result: "Hasan Abi: \"Abi muhtarl\u0131k hastane gibi oldu. Tansiyonu en y\xFCksek \xE7\u0131kan sensin bu arada.\""
+  no:
+    text: "Eczanede kals\u0131n"
+    effects:
+    - stat: 0
+      amount: -5
+    - stat: 3
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Selma: \"Kuyruk devam ediyor. Hasan Abi s\u0131radakilere \xE7ay satmaya ba\u015Flad\u0131.\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

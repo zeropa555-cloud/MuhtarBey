@@ -58,8 +58,10 @@ namespace MuhtarBey.EditorTools
             ProjeAyarlari();
             PrefablariOlustur();
             PrefablariGuncelle();
-            MuhtarBeyIcerik.OrnekKartlariOlustur();
+            MuhtarBeyIcerik.IcerikHazirla();
             AnaSahneyiKur();
+            MuhtarBeyPortre.Bagla(false);
+            MuhtarBeyTasarim.Uygula(false);
         }
 
         [MenuItem("Muhtar Bey/Kurulum/1 - Klasörleri Oluştur", priority = 20)]
@@ -188,10 +190,10 @@ namespace MuhtarBey.EditorTools
             var week = Text(bottomBar, "WeekCounter", "1. yıl · 1. hafta", 38f, Soft, FontStyles.Normal, TextAlignmentOptions.Center);
             Place(week.rectTransform, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -30f), new Vector2(600f, 60f));
 
-            var left = Text(bottomBar, "HintLeft", "← Hayır", 46f, Ink, FontStyles.Bold, TextAlignmentOptions.Left);
+            var left = Text(bottomBar, "HintLeft", "← kaydır", 46f, Ink, FontStyles.Bold, TextAlignmentOptions.Left);
             Place(left.rectTransform, new Vector2(0f, 0f), new Vector2(0f, 0f), new Vector2(0f, 0f), new Vector2(80f, 90f), new Vector2(360f, 70f));
 
-            var right = Text(bottomBar, "HintRight", "Evet →", 46f, Ink, FontStyles.Bold, TextAlignmentOptions.Right);
+            var right = Text(bottomBar, "HintRight", "kaydır →", 46f, Ink, FontStyles.Bold, TextAlignmentOptions.Right);
             Place(right.rectTransform, new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(1f, 0f), new Vector2(-80f, 90f), new Vector2(360f, 70f));
 
             EditorSceneManager.SaveScene(scene, ScenePath);
@@ -242,7 +244,7 @@ namespace MuhtarBey.EditorTools
             var deck = AssetDatabase.LoadAssetAtPath<CardDeck>(MuhtarBeyIcerik.DeckPath);
             if (deck == null) deck = MuhtarBeyIcerik.DesteyiGuncelle();
             if (deck.cards.Count == 0)
-                Debug.LogWarning("[Muhtar Bey] Destede kart yok. Muhtar Bey > Kartlar > Örnek Kartları Oluştur'u çalıştır.");
+                Debug.LogWarning("[Muhtar Bey] Destede kart yok. Muhtar Bey > Kartlar > Kartları CSV\'den Aktar\'ı çalıştır.");
 
             var manager = Object.FindFirstObjectByType<GameManager>(FindObjectsInactive.Include);
             if (manager == null) manager = new GameObject("GameManager").AddComponent<GameManager>();

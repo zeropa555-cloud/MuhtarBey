@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_12
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 309fadd9ba97bb5458b534e19374772a, type: 2}
+  text: "5 numara evi turiste vermi\u015F. Gece ikide merdivende bavul t\u0131k\u0131rt\u0131s\u0131, b\u0131kt\u0131k."
+  yes:
+    text: Belediyeye bildir
+    effects:
+    - stat: 2
+      amount: 10
+    - stat: 0
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Rasim: \"5 numaraya ceza gelmi\u015F. Adam \u015Fimdi seni turistlere k\xF6t\xFCl\xFCyor, \u0130ngilizce.\""
+  no:
+    text: Adam ekmek yiyor
+    effects:
+    - stat: 3
+      amount: -5
+    - stat: 0
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ay\u015Fe Teyze: \"Gece yine bavul sesi evlad\u0131m. Bir \u0130talyan kap\u0131m\u0131 \xE7ald\u0131, yol sordu.\""
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

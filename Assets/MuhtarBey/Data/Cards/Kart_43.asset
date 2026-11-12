@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_43
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 6456aab998386d7458fca7f1cc65c7de, type: 2}
+  text: "Mahalle WhatsApp grubu a\xE7t\u0131m. Ay\u015Fe Teyze sabah alt\u0131da g\xFCnayd\u0131n resmi at\u0131yor."
+  yes:
+    text: Kural koy Ece
+    effects:
+    - stat: 3
+      amount: 5
+    - stat: 0
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ay\u015Fe Teyze: \"Evlad\u0131m gruptan \xE7\u0131kard\u0131lar. Ben de sabah alt\u0131da kap\u0131lar\u0131 \xE7al\u0131p g\xFCnayd\u0131n diyorum.\""
+  no:
+    text: "Ats\u0131n, mutlu"
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 3
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ece: \"Grup 300 ki\u015Fi oldu. Yar\u0131s\u0131 g\xFCnayd\u0131n, yar\u0131s\u0131 'bu araba kimin'.\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

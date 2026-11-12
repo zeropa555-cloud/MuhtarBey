@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_39
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 309fadd9ba97bb5458b534e19374772a, type: 2}
+  text: "Duymu\u015Fsundur muhtar\u0131m... Ba\u011F\u0131\u015F yapar\u0131m ama ad\u0131m bir yerde yazs\u0131n. Tabela falan."
+  yes:
+    text: "Tabelas\u0131 benden"
+    effects:
+    - stat: 1
+      amount: 15
+    - stat: 0
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ece: \"Tabelada 'Hay\u0131rsever Rasim Efendi' yaz\u0131yor. Alt\u0131na biri 'kap\u0131c\u0131' eklemi\u015F.\""
+  no:
+    text: "Ba\u011F\u0131\u015F gizli olur"
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 1
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Rasim: \"Ad\u0131m ge\xE7mesin dedin, peki. Ama Ay\u015Fe Teyze'ye s\xF6yledim, herkes biliyor.\""
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

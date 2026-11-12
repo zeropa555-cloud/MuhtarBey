@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 4ee43d351d44b7343b794f2356d14512
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3132358436141351128
+    second: kilim_serit_0
+  - first:
+      213: -6252163606537666947
+    second: kilim_serit_1
+  - first:
+      213: -4542507827934489623
+    second: kilim_serit_2
+  - first:
+      213: -8940523367211324791
+    second: kilim_serit_3
+  - first:
+      213: -8099706500420237735
+    second: kilim_serit_4
+  - first:
+      213: 7493725902173099661
+    second: kilim_serit_5
+  - first:
+      213: 4646090947325439754
+    second: kilim_serit_6
+  - first:
+      213: 7680509125278050954
+    second: kilim_serit_7
+  - first:
+      213: -7884307237699170354
+    second: kilim_serit_8
+  - first:
+      213: -3987001031866236666
+    second: kilim_serit_9
+  - first:
+      213: -1902920161905250211
+    second: kilim_serit_10
+  - first:
+      213: -5537807113239333191
+    second: kilim_serit_11
+  - first:
+      213: -5896768698093713496
+    second: kilim_serit_12
+  - first:
+      213: 2662882749375485834
+    second: kilim_serit_13
+  - first:
+      213: -4975666743934670658
+    second: kilim_serit_14
+  - first:
+      213: -4972106369865049510
+    second: kilim_serit_15
+  - first:
+      213: -3913340985080750531
+    second: kilim_serit_16
+  - first:
+      213: -8101993074787431834
+    second: kilim_serit_17
+  - first:
+      213: -2337488435356402652
+    second: kilim_serit_18
+  - first:
+      213: 5198295894400358583
+    second: kilim_serit_19
+  - first:
+      213: -1287855305046770989
+    second: kilim_serit_20
+  - first:
+      213: -4646325309683672312
+    second: kilim_serit_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kilim_serit_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fb8982990a784d0800000000000000
+      internalID: -3132358436141351128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_1
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e72b2435adb39a0800000000000000
+      internalID: -6252163606537666947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_2
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3988e9235c5f0c0800000000000000
+      internalID: -4542507827934489623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_3
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a2a4fcd51ece380800000000000000
+      internalID: -8940523367211324791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_4
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95687891adf089f80800000000000000
+      internalID: -8099706500420237735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_5
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86db2b21001ff760800000000000000
+      internalID: 7493725902173099661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_6
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fad7db91b3a7040800000000000000
+      internalID: 4646090947325439754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_7
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a285a3b56a69a60800000000000000
+      internalID: 7680509125278050954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_8
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf46e41750559290800000000000000
+      internalID: -7884307237699170354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_9
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6014f708fa35ba8c0800000000000000
+      internalID: -3987001031866236666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_10
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5075b1e1387795e0800000000000000
+      internalID: -1902920161905250211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_11
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6fcb465c1c523b0800000000000000
+      internalID: -5537807113239333191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_12
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a74b7b8c187a2ea0800000000000000
+      internalID: -5896768698093713496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_13
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a879a0380c574f420800000000000000
+      internalID: 2662882749375485834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_14
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8ac076571e2fab0800000000000000
+      internalID: -4975666743934670658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_15
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a9cb699978ffab0800000000000000
+      internalID: -4972106369865049510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_16
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ed84b9b1501b9c0800000000000000
+      internalID: -3913340985080750531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_17
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ace948930ff8f80800000000000000
+      internalID: -8101993074787431834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_18
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c7fff07a29f8fd0800000000000000
+      internalID: -2337488435356402652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_19
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8da1ff29e042840800000000000000
+      internalID: 5198295894400358583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_20
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 5
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dab5946c6e902ee0800000000000000
+      internalID: -1287855305046770989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_serit_21
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 34
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80bd5658fbfe48fb0800000000000000
+      internalID: -4646325309683672312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kilim_serit_0: -3132358436141351128
+      kilim_serit_1: -6252163606537666947
+      kilim_serit_10: -1902920161905250211
+      kilim_serit_11: -5537807113239333191
+      kilim_serit_12: -5896768698093713496
+      kilim_serit_13: 2662882749375485834
+      kilim_serit_14: -4975666743934670658
+      kilim_serit_15: -4972106369865049510
+      kilim_serit_16: -3913340985080750531
+      kilim_serit_17: -8101993074787431834
+      kilim_serit_18: -2337488435356402652
+      kilim_serit_19: 5198295894400358583
+      kilim_serit_2: -4542507827934489623
+      kilim_serit_20: -1287855305046770989
+      kilim_serit_21: -4646325309683672312
+      kilim_serit_3: -8940523367211324791
+      kilim_serit_4: -8099706500420237735
+      kilim_serit_5: 7493725902173099661
+      kilim_serit_6: 4646090947325439754
+      kilim_serit_7: 7680509125278050954
+      kilim_serit_8: -7884307237699170354
+      kilim_serit_9: -3987001031866236666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

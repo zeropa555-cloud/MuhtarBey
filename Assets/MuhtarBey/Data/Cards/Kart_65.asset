@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_65
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 67f897ef03926204c84cd142b511b9e2, type: 2}
+  text: "Reis, kar\u015F\u0131 sokaktan muhtarl\u0131\u011Fa aday varm\u0131\u015F. Takside yolculara seni anlatay\u0131m m\u0131?"
+  yes:
+    text: Anlat Kemal
+    effects:
+    - stat: 0
+      amount: 10
+    - stat: 3
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Kemal: \"Anlatt\u0131m reis. Yolcular ad\u0131n\u0131 duyunca '\u015Fu me\u015Fhur muhtar' diyor.\""
+  no:
+    text: Gerek yok
+    effects:
+    - stat: 0
+      amount: -5
+    - stat: 3
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Rasim: \"Kar\u015F\u0131n\u0131n aday\u0131 mahallede pasta da\u011F\u0131t\u0131yor. Ay\u015Fe Teyze iki tane ald\u0131.\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

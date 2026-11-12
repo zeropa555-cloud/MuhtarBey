@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_61
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 67f897ef03926204c84cd142b511b9e2, type: 2}
+  text: "Reis, bu soka\u011Fa tek y\xF6n laz\u0131m! Sabah sekizde kimse k\u0131p\u0131rdayam\u0131yor, korna korna."
+  yes:
+    text: "Tek y\xF6n olsun"
+    effects:
+    - stat: 3
+      amount: 10
+    - stat: 0
+      amount: -10
+    unlocks: {fileID: 11400000, guid: 7382ea433a1043043b0ca5af39d0e927, type: 2}
+    unlockAfterWeeks: 8
+    result: "Kemal: \"Tek y\xF6n oldu reis. Ama ben her sabah ters giriyorum, al\u0131\u015Fkanl\u0131k.\""
+  no:
+    text: "Herkes al\u0131\u015Fs\u0131n"
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 3
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Kemal: \"Reis bug\xFCn iki saat ayn\u0131 yerde durdum. Radyoda \xFC\xE7 ma\xE7 bitti.\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: aa7a48c557bcc07499c2769ae8b22078
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9199810962058488281
+    second: kilim_bordur_0
+  - first:
+      213: 3599205331901373091
+    second: kilim_bordur_1
+  - first:
+      213: -3527825410870095605
+    second: kilim_bordur_2
+  - first:
+      213: -5713086382148316283
+    second: kilim_bordur_3
+  - first:
+      213: 3616130059262056226
+    second: kilim_bordur_4
+  - first:
+      213: -8323358393649533118
+    second: kilim_bordur_5
+  - first:
+      213: -4153540974771009327
+    second: kilim_bordur_6
+  - first:
+      213: -2066161755331056860
+    second: kilim_bordur_7
+  - first:
+      213: 6397591488609835597
+    second: kilim_bordur_8
+  - first:
+      213: 5887692146688018231
+    second: kilim_bordur_9
+  - first:
+      213: 1545515462765604543
+    second: kilim_bordur_10
+  - first:
+      213: 7149175588573293250
+    second: kilim_bordur_11
+  - first:
+      213: -1473570606913594262
+    second: kilim_bordur_12
+  - first:
+      213: 1604771732781139599
+    second: kilim_bordur_13
+  - first:
+      213: 962067234574289617
+    second: kilim_bordur_14
+  - first:
+      213: -5029233792415662001
+    second: kilim_bordur_15
+  - first:
+      213: -3223123499021781233
+    second: kilim_bordur_16
+  - first:
+      213: -4092153003481833387
+    second: kilim_bordur_17
+  - first:
+      213: -1501332284558974053
+    second: kilim_bordur_18
+  - first:
+      213: -7048612269454499402
+    second: kilim_bordur_19
+  - first:
+      213: -2770266775406566653
+    second: kilim_bordur_20
+  - first:
+      213: -5710383402769501784
+    second: kilim_bordur_21
+  - first:
+      213: 7778835144184643046
+    second: kilim_bordur_22
+  - first:
+      213: 2240909813532171061
+    second: kilim_bordur_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kilim_bordur_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9ad3ac35b4caf70800000000000000
+      internalID: 9199810962058488281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_1
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa5ca11e22f2f130800000000000000
+      internalID: 3599205331901373091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_2
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01dd73ea75aa0fc0800000000000000
+      internalID: -3527825410870095605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_3
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5839de4643a07b0b0800000000000000
+      internalID: -5713086382148316283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_4
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2275deb31231f2230800000000000000
+      internalID: 3616130059262056226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_5
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fe048d3ad7d7c80800000000000000
+      internalID: -8323358393649533118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_6
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d88eb66d78ab56c0800000000000000
+      internalID: -4153540974771009327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_7
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42baefc94d48353e0800000000000000
+      internalID: -2066161755331056860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_8
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ad6a0209fc8c850800000000000000
+      internalID: 6397591488609835597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_9
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737423620d845b150800000000000000
+      internalID: 5887692146688018231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_10
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe6409ff16c27510800000000000000
+      internalID: 1545515462765604543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_11
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca2ec1e159f63360800000000000000
+      internalID: 7149175588573293250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_12
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c557f1753dc8be0800000000000000
+      internalID: -1473570606913594262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_13
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f860206736b454610800000000000000
+      internalID: 1604771732781139599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_14
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dac7d67d03f95d00800000000000000
+      internalID: 962067234574289617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_15
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f408ca60382943ab0800000000000000
+      internalID: -5029233792415662001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_16
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07b795214a2543d0800000000000000
+      internalID: -3223123499021781233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_17
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550eae44680c537c0800000000000000
+      internalID: -4092153003481833387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_18
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b936909dd323a2be0800000000000000
+      internalID: -1501332284558974053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_19
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b164bf6c7c4e2e90800000000000000
+      internalID: -7048612269454499402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_20
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30323d69b090e89d0800000000000000
+      internalID: -2770266775406566653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_21
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a133a2dc84a0c0b0800000000000000
+      internalID: -5710383402769501784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_22
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 5
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed337f7959f3fb60800000000000000
+      internalID: 7778835144184643046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kilim_bordur_23
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 25
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b95414a9f491f10800000000000000
+      internalID: 2240909813532171061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kilim_bordur_0: 9199810962058488281
+      kilim_bordur_1: 3599205331901373091
+      kilim_bordur_10: 1545515462765604543
+      kilim_bordur_11: 7149175588573293250
+      kilim_bordur_12: -1473570606913594262
+      kilim_bordur_13: 1604771732781139599
+      kilim_bordur_14: 962067234574289617
+      kilim_bordur_15: -5029233792415662001
+      kilim_bordur_16: -3223123499021781233
+      kilim_bordur_17: -4092153003481833387
+      kilim_bordur_18: -1501332284558974053
+      kilim_bordur_19: -7048612269454499402
+      kilim_bordur_2: -3527825410870095605
+      kilim_bordur_20: -2770266775406566653
+      kilim_bordur_21: -5710383402769501784
+      kilim_bordur_22: 7778835144184643046
+      kilim_bordur_23: 2240909813532171061
+      kilim_bordur_3: -5713086382148316283
+      kilim_bordur_4: 3616130059262056226
+      kilim_bordur_5: -8323358393649533118
+      kilim_bordur_6: -4153540974771009327
+      kilim_bordur_7: -2066161755331056860
+      kilim_bordur_8: 6397591488609835597
+      kilim_bordur_9: 5887692146688018231
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

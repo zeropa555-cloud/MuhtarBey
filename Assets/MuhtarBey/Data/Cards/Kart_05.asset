@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_05
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 5e67bc86bf51d544c80694e5c7279dd5, type: 2}
+  text: "Parka site yap\u0131yorlarm\u0131\u015F, do\u011Fru mu? Bizim torunlar nerede oynayacak \u015Fimdi?"
+  yes:
+    text: Sitede park var
+    effects:
+    - stat: 1
+      amount: -10
+    - stat: 0
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ay\u015Fe Teyze: \"Sitenin park\u0131 varm\u0131\u015F ama kartl\u0131 giri\u015F. Torunlar telin arkas\u0131ndan bak\u0131yor.\""
+  no:
+    text: "Site g\xFCzel olacak"
+    effects:
+    - stat: 0
+      amount: -10
+    - stat: 2
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Veletler: \"Abi site g\xFCzel oldu, bek\xE7isi de var. Bizi koval\u0131yor ama, yemin ederiz.\""
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

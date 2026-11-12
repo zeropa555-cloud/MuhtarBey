@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_41
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: b47c222c1b8b21743b8e525d1f42e2d0, type: 2}
+  text: "Kom\u015Funun k\u0131z\u0131 evleniyor, d\xFC\u011F\xFCnde muhtar olarak sen konu\u015Facakm\u0131\u015Fs\u0131n. Tak\u0131m\u0131n\u0131 \xFCt\xFCledim."
+  yes:
+    text: "Konu\u015Furum"
+    effects:
+    - stat: 0
+      amount: 10
+    - stat: 3
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Han\u0131m: \"G\xFCzel konu\u015Ftun ama damad\u0131n ad\u0131n\u0131 iki kere yanl\u0131\u015F s\xF6yledin. Gelin g\xFCld\xFC en az\u0131ndan.\""
+  no:
+    text: "Ben konu\u015Famam"
+    effects:
+    - stat: 0
+      amount: -10
+    - stat: 3
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Han\u0131m: \"Tak\u0131m dolapta kald\u0131. Annem 'yine mi giymedi' dedi.\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

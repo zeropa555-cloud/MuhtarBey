@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_62
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 67f897ef03926204c84cd142b511b9e2, type: 2}
+  text: "Reis tek y\xF6n yapt\u0131k ya, \u015Fimdi herkes bizim sokaktan bas\u0131p gidiyor. Kasis koysak?"
+  yes:
+    text: "Kasis koyal\u0131m"
+    effects:
+    - stat: 3
+      amount: 10
+    - stat: 1
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Kemal: \"Kasisler geldi reis. \u0130lk benim taksi ge\xE7ti, alt tak\u0131m gitti.\""
+  no:
+    text: "B\xF6yle kals\u0131n"
+    effects:
+    - stat: 3
+      amount: -10
+    - stat: 1
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ay\u015Fe Teyze: \"Evlad\u0131m sokak otoyol oldu. Kediler kar\u015F\u0131ya ge\xE7emiyor, ben de ge\xE7emiyorum.\""
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

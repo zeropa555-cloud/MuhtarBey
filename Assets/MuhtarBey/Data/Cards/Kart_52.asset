@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_52
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 2352f1ea4d141a14491fddbf9be8a855, type: 2}
+  text: "7 numaran\u0131n sahibi d\xF6nd\xFC muhtar\u0131m. Mektuplarda miras i\u015Fi varm\u0131\u015F, seni soruyor."
+  yes:
+    text: Hepsi burada
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 1
+      amount: 10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Rasim: \"Miras\xE7\u0131 muhtarl\u0131\u011Fa yeni \xE7aydanl\u0131k alm\u0131\u015F. Bir de ikinci el koltuk.\""
+  no:
+    text: "Biri a\xE7m\u0131\u015F ama..."
+    effects:
+    - stat: 0
+      amount: -10
+    - stat: 3
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ay\u015Fe Teyze: \"Evlad\u0131m mektubu a\xE7mad\u0131m, sadece \u0131\u015F\u0131\u011Fa tuttum. Bu kadar k\u0131zmas\u0131na gerek yok.\""
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

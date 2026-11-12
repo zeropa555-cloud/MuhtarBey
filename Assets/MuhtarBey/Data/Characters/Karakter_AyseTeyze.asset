@@ -13,7 +13,13 @@ MonoBehaviour:
   m_Name: Karakter_AyseTeyze
   m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CharacterData
   displayName: "Ay\u015Fe Teyze"
-  normal: {fileID: 0}
-  happy: {fileID: 0}
-  angry: {fileID: 0}
+  normal: {fileID: 21300000, guid: 1b4aa0017e6a5f6449564dbe5d93bea9, type: 3}
+  happy: {fileID: 21300000, guid: 1fa7624a846c77941be3f3436a3ec916, type: 3}
+  angry: {fileID: 21300000, guid: 9c67c718b5575f34aad753d1954e4733, type: 3}
+  blink: {fileID: 21300000, guid: 7be169163d9ec504caca456c0f450c05, type: 3}
+  happyMouth: {fileID: 21300000, guid: 1f9ff35d638a9eb4cba22bcbfedfb22e, type: 3}
+  angryMouth: {fileID: 21300000, guid: bbf2201ed236617408beb8e0bb2b32cb, type: 3}
+  angryBlink: {fileID: 21300000, guid: e5c246f8f8d87a04987dc53b5911d0cd, type: 3}
+  happyBlink: {fileID: 0}
+  idleGlance: {fileID: 0}
   writerNote: "Mahallenin bilgesi, dedikodu merkezi. \"Evlad\u0131m\" der. Kediler ve kom\u015Fu \u015Fik\xE2yetleri."

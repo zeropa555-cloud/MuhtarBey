@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_27
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 9a24fb5f3a85e774a8c665c2e6df18c7, type: 2}
+  text: "Muhtar Bey, belediye avludaki \xE7\u0131nar\u0131 kesecekmi\u015F. Y\xFCz y\u0131ll\u0131k a\u011Fa\xE7, yaz\u0131k de\u011Fil mi?"
+  yes:
+    text: "Kurtaral\u0131m"
+    effects:
+    - stat: 0
+      amount: 10
+    - stat: 2
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ece: \"\xC7\u0131nar kurtuldu! Foto\u011Fraf\u0131 payla\u015Ft\u0131m, be\u015F bin be\u011Feni. Belediye be\u011Fenmedi ama.\""
+  no:
+    text: Belediye bilir
+    effects:
+    - stat: 0
+      amount: -5
+    - stat: 2
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "\u0130mam Efendi: \"\xC7\u0131nar kesildi Muhtar Bey. Avluda g\xF6lge kalmad\u0131, cemaat de da\u011F\u0131ld\u0131.\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

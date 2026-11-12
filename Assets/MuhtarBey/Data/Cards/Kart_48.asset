@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_48
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 9a24fb5f3a85e774a8c665c2e6df18c7, type: 2}
+  text: "Muhtar Bey, k\u0131\u015F geliyor. Yaln\u0131z ya\u015Fayan ya\u015Fl\u0131lar\u0131m\u0131za odun k\xF6m\xFCr toplasak?"
+  yes:
+    text: "Toplayal\u0131m"
+    effects:
+    - stat: 0
+      amount: 10
+    - stat: 1
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Cemil: \"K\xF6m\xFCrleri ben ta\u015F\u0131d\u0131m muhtar\u0131m, d\xFCkk\xE2n kapal\u0131 kald\u0131. Sevap hanesine yaz\u0131yorum.\""
+  no:
+    text: "Belediye yard\u0131m eder"
+    effects:
+    - stat: 0
+      amount: -5
+    - stat: 2
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "\u0130mam Efendi: \"Belediyeden kimse gelmedi. Cemaat kendi toplad\u0131, sizi de sordular.\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

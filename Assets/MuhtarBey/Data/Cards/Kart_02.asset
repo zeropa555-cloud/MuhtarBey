@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_02
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 5e67bc86bf51d544c80694e5c7279dd5, type: 2}
+  text: "Mama haberi yay\u0131lm\u0131\u015F evlad\u0131m. Kedi geldi, akrabas\u0131 geldi, \u015Fimdi k\xF6pek de geldi!"
+  yes:
+    text: "Bar\u0131nak kural\u0131m"
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 3
+      amount: 10
+    - stat: 1
+      amount: -15
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ay\u015Fe Teyze: \"Bar\u0131na\u011Fa isim laz\u0131mm\u0131\u015F evlad\u0131m. 'Muhtar Bey Yuvas\u0131' dedim, be\u011Fendiler.\""
+  no:
+    text: "Belediyeyi arar\u0131m"
+    effects:
+    - stat: 0
+      amount: -10
+    - stat: 2
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Rasim: \"Belediye kedileri toplamaya geldi. Ay\u015Fe Teyze araban\u0131n \xF6n\xFCne yatt\u0131.\""
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

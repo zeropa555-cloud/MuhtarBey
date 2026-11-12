@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_55
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 2352f1ea4d141a14491fddbf9be8a855, type: 2}
+  text: "Muhtar\u0131m, sana bir zarf geldi. \u0130\xE7inde para var, g\xF6nderen yazm\u0131yor."
+  yes:
+    text: "Kasaya koyal\u0131m"
+    effects:
+    - stat: 1
+      amount: 15
+    - stat: 0
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Rasim: \"Zarf\u0131 Turgut g\xF6ndermi\u015F muhtar\u0131m. Arkas\u0131na k\xFC\xE7\xFCk\xE7e 'unutma' yazm\u0131\u015F.\""
+  no:
+    text: "Sahibini bulal\u0131m"
+    effects:
+    - stat: 0
+      amount: 10
+    - stat: 1
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Nuri: \"Sahibini bulamad\u0131k. Ama 'benimdi' diyen on iki ki\u015Fi \xE7\u0131kt\u0131.\""
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5
