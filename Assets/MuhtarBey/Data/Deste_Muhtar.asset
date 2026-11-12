@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8987977c2363fc9419d0cb869ddb7183, type: 3}
+  m_Name: Deste_Muhtar
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardDeck
+  cards:
+  - {fileID: 11400000, guid: f4f59c73e8b4c0f41a7f2ec10ed8aa9d, type: 2}
+  - {fileID: 11400000, guid: a863c4e7e6b48df408b85928b66f97cd, type: 2}
+  - {fileID: 11400000, guid: e0552a49667d157408c00a08545bf067, type: 2}
+  - {fileID: 11400000, guid: 9c5421b2b6c04234ebe0e780aeb482e6, type: 2}
+  - {fileID: 11400000, guid: 2f56401444e3a584c8fb90cd637c54f4, type: 2}
+  - {fileID: 11400000, guid: 0871a00f1374fe74ba97dbc5d39decb8, type: 2}
+  - {fileID: 11400000, guid: 1f725fae12930544a905184f20708f57, type: 2}
+  - {fileID: 11400000, guid: 4e5c28e29399d384db41496264d8fdba, type: 2}
+  - {fileID: 11400000, guid: 075c133b71b74e2409ca1c735f253e91, type: 2}
+  - {fileID: 11400000, guid: e1879914a3f2fab4492fcc6bd8734231, type: 2}
+  - {fileID: 11400000, guid: fbf5fe1370aa71244bca7c430fb90227, type: 2}

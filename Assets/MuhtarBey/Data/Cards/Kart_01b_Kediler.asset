@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_01b_Kediler
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 5e67bc86bf51d544c80694e5c7279dd5, type: 2}
+  text: "Evlad\u0131m, kediler \xE7o\u011Fald\u0131, \u015Fimdi de k\xF6pekler geldi..."
+  yes:
+    text: "Bar\u0131nak a\xE7al\u0131m"
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 1
+      amount: -15
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+  no:
+    text: Belediye ilgilensin
+    effects:
+    - stat: 2
+      amount: -5
+    - stat: 0
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

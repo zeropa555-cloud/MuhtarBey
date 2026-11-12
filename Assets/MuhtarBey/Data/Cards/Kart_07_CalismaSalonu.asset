@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_07_CalismaSalonu
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 6456aab998386d7458fca7f1cc65c7de, type: 2}
+  text: "Muhtarl\u0131\u011F\u0131 ak\u015Famlar\u0131 \xE7al\u0131\u015Fma salonu yapsak?"
+  yes:
+    text: Olur
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 1
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+  no:
+    text: "Buras\u0131 muhtarl\u0131k"
+    effects:
+    - stat: 0
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

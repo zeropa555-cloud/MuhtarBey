@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 908735d08a62f054098c3c188f35ebbf, type: 3}
+  m_Name: Karakter_KapiciRasim
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CharacterData
+  displayName: "Kap\u0131c\u0131 Rasim"
+  normal: {fileID: 0}
+  happy: {fileID: 0}
+  angry: {fileID: 0}
+  writerNote: "Apartman kap\u0131c\u0131s\u0131, her \u015Feyi bilir. Bah\u015Fi\u015F ve k\xFC\xE7\xFCk kay\u0131rmalar ister."
