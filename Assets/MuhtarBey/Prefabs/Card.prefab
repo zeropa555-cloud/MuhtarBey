@@ -482,7 +482,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.UI.SwipeController
   view: {fileID: 6873757467933576201}
-  commitDistance: 280
+  commitDistance: 200
   flickSpeed: 1800
   previewDistance: 40
   maxRotation: 12

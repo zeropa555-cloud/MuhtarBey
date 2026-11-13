@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"5 numaraya ceza gelmi\u015F. Adam \u015Fimdi seni turistlere k\xF6t\xFCl\xFCyor, \u0130ngilizce.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Adam ekmek yiyor
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Gece yine bavul sesi evlad\u0131m. Bir \u0130talyan kap\u0131m\u0131 \xE7ald\u0131, yol sordu.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

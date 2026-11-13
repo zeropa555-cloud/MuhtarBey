@@ -39,6 +39,8 @@ namespace MuhtarBey.EditorTools
                 c.angryBlink = Load(dir, "angry_blink") ?? c.angryBlink;
                 c.happyBlink = Load(dir, "happy_blink") ?? c.happyBlink;
                 c.idleGlance = Load(dir, "glance") ?? c.idleGlance;
+                if (c.autoCardColor && File.Exists($"{dir}/normal.png"))
+                    c.cardColor = EdgeColor($"{dir}/normal.png");
                 EditorUtility.SetDirty(c);
                 linked++;
                 log.AppendLine($"• {c.displayName}: {dir}");
@@ -50,6 +52,20 @@ namespace MuhtarBey.EditorTools
                 ? $"{linked} karakter bağlandı:\n\n{log}"
                 : $"Bağlanacak klasör bulunamadı.\nBeklenen: {ArtDir}/AyseTeyze/normal.png gibi.", "Tamam");
             return linked;
+        }
+
+        /// <summary>Portrenin sol ve sağ kenarından arka plan rengini alır, biraz koyulaştırır.</summary>
+        private static Color EdgeColor(string path)
+        {
+            var tex = new Texture2D(2, 2);
+            if (!tex.LoadImage(File.ReadAllBytes(path))) { Object.DestroyImmediate(tex); return new Color(0f, 0f, 0f, 0f); }
+            Color sum = Color.black; int n = 0;
+            for (int y = (int)(tex.height * 0.3f); y < (int)(tex.height * 0.7f); y += 4)
+                foreach (int x in new[] { 3, 6, tex.width - 4, tex.width - 7 })
+                { sum += tex.GetPixel(x, y); n++; }
+            Object.DestroyImmediate(tex);
+            Color avg = sum / n;
+            return new Color(avg.r * 0.85f, avg.g * 0.85f, avg.b * 0.85f, 1f);
         }
 
         private static Sprite Load(string dir, string name)

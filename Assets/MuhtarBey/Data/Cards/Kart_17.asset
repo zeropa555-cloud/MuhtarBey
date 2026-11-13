@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: e81f06750f32aef4aa275858d58ec26f, type: 2}
     unlockAfterWeeks: 6
     result: "Ece: \"\u0130lk reklam geldi muhtar\u0131m. Cemil'in ekme\u011Fi. \xD6demeyi de ekmekle yapacakm\u0131\u015F.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Hesap mahallenin
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Reklams\u0131z devam. Haftan\u0131n en \xE7ok be\u011Fenilen payla\u015F\u0131m\u0131: Ay\u015Fe Teyze'nin kedisi.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

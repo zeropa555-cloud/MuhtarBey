@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Cemil: \"Market yine de a\xE7\u0131ld\u0131. Ama mahalle veresiyeye h\xE2l\xE2 bana geliyor.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Rekabet g\xFCzeldir"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Cemil: \"Market a\xE7\u0131ld\u0131. Ben de kar\u015F\u0131s\u0131na 'Burada veresiye var' yazd\u0131m.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

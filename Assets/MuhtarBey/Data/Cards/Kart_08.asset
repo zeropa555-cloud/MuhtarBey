@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Aram\u0131zda kals\u0131n muhtar\u0131m, kalabal\u0131\u011F\u0131n yar\u0131s\u0131 pilav i\xE7in gelmi\u015F.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Kimse gelmez
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Serkan Bey: \"Ba\u015Fkan bo\u015F meydanda konu\u015Ftu. Foto\u011Frafta sadece Hasan Abi var, haberiniz olsun.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

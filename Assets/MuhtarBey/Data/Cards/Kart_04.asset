@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Cemil: \"Muhtar\u0131m, pankart\u0131 g\xF6r\xFCnce \xFC\xE7 teyze daha geldi. Herkesin torunu t\u0131p okuyor.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Her toruna m\u0131?"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Pankart\u0131 kendi balkonuma ast\u0131m evlad\u0131m. Seninkinden b\xFCy\xFCk oldu.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

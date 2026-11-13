@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Cemil: \"K\xF6m\xFCrleri ben ta\u015F\u0131d\u0131m muhtar\u0131m, d\xFCkk\xE2n kapal\u0131 kald\u0131. Sevap hanesine yaz\u0131yorum.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Belediye yard\u0131m eder"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "\u0130mam Efendi: \"Belediyeden kimse gelmedi. Cemaat kendi toplad\u0131, sizi de sordular.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Sitenin park\u0131 varm\u0131\u015F ama kartl\u0131 giri\u015F. Torunlar telin arkas\u0131ndan bak\u0131yor.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Site g\xFCzel olacak"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Veletler: \"Abi site g\xFCzel oldu, bek\xE7isi de var. Bizi koval\u0131yor ama, yemin ederiz.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

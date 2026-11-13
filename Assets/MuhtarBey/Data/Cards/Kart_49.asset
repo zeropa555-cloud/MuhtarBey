@@ -26,6 +26,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi denetim geldi, en temiz yer kahve \xE7\u0131kt\u0131. Masalar\u0131 ilk kez sildim.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Biz zaten temiziz
     effects:
@@ -36,6 +38,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Serkan Bey: \"Kar\u015F\u0131 mahalle kazand\u0131. \xD6d\xFCl bir \xE7\xF6p kovas\u0131, haberiniz olsun.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

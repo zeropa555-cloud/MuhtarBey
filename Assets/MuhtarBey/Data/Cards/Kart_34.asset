@@ -26,6 +26,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Han\u0131m: \"Muhtarl\u0131\u011F\u0131n \xF6n\xFC \xE7\xF6pl\xFCk oldu, koku eve kadar geliyor. Bir de sen geliyorsun.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "\u0130stemiyoruz"
     effects:
@@ -36,6 +38,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Serkan Bey: \"Konteynerleri kar\u015F\u0131 mahalleye verdik. Muhtarlar\u0131 \xE7ok te\u015Fekk\xFCr etti.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

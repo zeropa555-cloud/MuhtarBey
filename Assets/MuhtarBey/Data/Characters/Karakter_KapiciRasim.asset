@@ -15,11 +15,13 @@ MonoBehaviour:
   displayName: "Kap\u0131c\u0131 Rasim"
   normal: {fileID: 21300000, guid: 5195643543fafc64491d9787d26777f7, type: 3}
   happy: {fileID: 21300000, guid: a53c981bb9f043247ba79ceb8fff012e, type: 3}
-  angry: {fileID: 0}
+  angry: {fileID: 21300000, guid: 8956e3c5de821c640ae603f031bfe485, type: 3}
   blink: {fileID: 21300000, guid: a6dcd7d47953c8249aa516555e1ba589, type: 3}
   happyMouth: {fileID: 21300000, guid: 57548a87a79b09e4e9d107dcd384ea1c, type: 3}
-  angryMouth: {fileID: 0}
-  angryBlink: {fileID: 0}
+  angryMouth: {fileID: 21300000, guid: 4218759ec92a7044d96309e2b3b31978, type: 3}
+  angryBlink: {fileID: 21300000, guid: 078df7f0f86e98d448840bcea0e819d2, type: 3}
   happyBlink: {fileID: 21300000, guid: ff26e2f9a79918e45a80c40d82a8b30d, type: 3}
   idleGlance: {fileID: 21300000, guid: 81b62a46b2bf21f43a807d5314f08792, type: 3}
+  autoCardColor: 1
+  cardColor: {r: 0.44458547, g: 0.06834978, b: 0.10700596, a: 1}
   writerNote: "Apartman kap\u0131c\u0131s\u0131, her \u015Feyi bilir. Bah\u015Fi\u015F ve k\xFC\xE7\xFCk kay\u0131rmalar ister."

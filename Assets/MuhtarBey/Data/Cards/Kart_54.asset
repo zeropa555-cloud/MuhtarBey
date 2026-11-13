@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Nuri: \"Dilek\xE7e i\u015Fe yarad\u0131 muhtar\u0131m. M\xFCd\xFCr kahve \u0131smarlad\u0131, acelesi yokmu\u015F.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Biraz h\u0131zlan Nuri"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi yeni kuryeler paketi kap\u0131ya f\u0131rlat\u0131p gidiyor. Nuri'yi ar\u0131yoruz.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

@@ -26,6 +26,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Kemal: \"Durak a\xE7\u0131ld\u0131 reis. \xDC\xE7 taksi var, \xFC\xE7\xFC de benim akraba.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Kald\u0131r\u0131m yaya i\xE7in"
     effects:
@@ -36,6 +38,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Kemal: \"Kald\u0131r\u0131mdan indim reis. Hasan Abi'nin kahvesinde bekliyorum art\u0131k.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

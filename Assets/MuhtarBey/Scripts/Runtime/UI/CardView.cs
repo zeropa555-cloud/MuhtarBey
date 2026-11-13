@@ -34,6 +34,8 @@ namespace MuhtarBey.UI
         private BlinkAnimator glancer;
         private Color defaultColor = Color.white;
         private BlinkAnimator blinker;
+        private Image cardBg;
+        private Color cardBgDefault;
 
         public RectTransform Rect => (RectTransform)transform;
 
@@ -44,8 +46,16 @@ namespace MuhtarBey.UI
                 defaultSprite = portrait.sprite;
                 defaultColor = portrait.color;
             }
+            cardBg = GetComponent<Image>();
+            if (cardBg != null) cardBgDefault = cardBg.color;
             SetupBlinkLayer();
             HideAnswer();
+        }
+
+        /// <summary>Kartın zemin rengini karaktere göre değiştirir. Alfa 0 ise varsayılan renk.</summary>
+        public void SetCardColor(Color c)
+        {
+            if (cardBg != null) cardBg.color = c.a > 0f ? c : cardBgDefault;
         }
 
         public void Show(string characterName, string body, Sprite portraitSprite, Sprite blinkSprite = null, Sprite glanceSprite = null)
@@ -66,6 +76,7 @@ namespace MuhtarBey.UI
                 portrait.color = hasArt ? Color.white : defaultColor;
                 portrait.enabled = hasArt || !bigLayout;
             }
+            SetCardColor(Color.clear);
             if (blinker != null) blinker.SetSprite(portraitSprite != null ? blinkSprite : null);
             if (glancer != null) glancer.SetSprite(portraitSprite != null ? glanceSprite : null);
             ResetMood();

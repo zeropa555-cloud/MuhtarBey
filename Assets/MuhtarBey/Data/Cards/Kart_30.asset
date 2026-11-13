@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Sen tatildeyken muhtarl\u0131\u011Fa ben bakt\u0131m muhtar\u0131m. \xC7ay paras\u0131 sende kald\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Bir sene daha
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Han\u0131m: \"Bavullar\u0131 a\xE7mad\u0131m. Kap\u0131n\u0131n \xF6n\xFCnde duruyorlar. Bir sene daha duracaklar.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

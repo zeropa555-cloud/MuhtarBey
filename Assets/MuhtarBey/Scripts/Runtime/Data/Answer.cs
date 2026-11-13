@@ -25,6 +25,13 @@ namespace MuhtarBey
         [Tooltip("Bu cevaptan hemen sonra çıkan kısa sonuç kartı. Boş bırakılırsa sonuç kartı çıkmaz.")]
         public string result;
 
+        [Min(0)]
+        [Tooltip("Mahalle Grubu mesajı kaç hafta sonra gelsin. 0 = hemen. Gecikince mesajın üstünde \"N hafta önce ... demiştin\" yazar.")]
+        public int resultAfterWeeks;
+
+        [Tooltip("İsteğe bağlı gazete manşeti (yıl sonu MAHALLE POSTASI). Örnek: \"Muhtarın hapşırığı viral oldu!\" Boşsa mesajın kendisi manşet olur.")]
+        public string headline;
+
         /// <summary>Bu cevap verilirse değişecek göstergeler (yönü değil, sadece hangileri).</summary>
         public bool Affects(Stat stat)
         {

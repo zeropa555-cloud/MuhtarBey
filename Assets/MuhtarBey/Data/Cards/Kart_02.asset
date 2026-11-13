@@ -26,6 +26,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Bar\u0131na\u011Fa isim laz\u0131mm\u0131\u015F evlad\u0131m. 'Muhtar Bey Yuvas\u0131' dedim, be\u011Fendiler.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Belediyeyi arar\u0131m"
     effects:
@@ -36,6 +38,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Belediye kedileri toplamaya geldi. Ay\u015Fe Teyze araban\u0131n \xF6n\xFCne yatt\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

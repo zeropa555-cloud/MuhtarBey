@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Miras\xE7\u0131 muhtarl\u0131\u011Fa yeni \xE7aydanl\u0131k alm\u0131\u015F. Bir de ikinci el koltuk.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Biri a\xE7m\u0131\u015F ama..."
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m mektubu a\xE7mad\u0131m, sadece \u0131\u015F\u0131\u011Fa tuttum. Bu kadar k\u0131zmas\u0131na gerek yok.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

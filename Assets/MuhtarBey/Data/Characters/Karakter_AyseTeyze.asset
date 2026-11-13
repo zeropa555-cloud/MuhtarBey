@@ -22,4 +22,6 @@ MonoBehaviour:
   angryBlink: {fileID: 21300000, guid: e5c246f8f8d87a04987dc53b5911d0cd, type: 3}
   happyBlink: {fileID: 0}
   idleGlance: {fileID: 0}
+  autoCardColor: 1
+  cardColor: {r: 0.4519075, g: 0.07421533, b: 0.09631023, a: 1}
   writerNote: "Mahallenin bilgesi, dedikodu merkezi. \"Evlad\u0131m\" der. Kediler ve kom\u015Fu \u015Fik\xE2yetleri."

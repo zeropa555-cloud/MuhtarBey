@@ -26,6 +26,12 @@ namespace MuhtarBey
         [Tooltip("Boştayken ara sıra görünen katman (örn. gözleri yana kaydırma). Boşsa yok.")]
         public Sprite idleGlance;
 
+        [Header("Kart rengi")]
+        [Tooltip("Kartın zemin rengi (portrenin etrafındaki kenar). Açıksa 'Portreleri Bağla' bunu portrenin arka planından otomatik alır.")]
+        public bool autoCardColor = true;
+        [Tooltip("Alfa 0 ise varsayılan kart rengi (kökboya kırmızısı) kullanılır.")]
+        public Color cardColor = new Color(0f, 0f, 0f, 0f);
+
         [TextArea(2, 4)]
         [Tooltip("Yazarken akılda tutmak için: kim, nasıl konuşur. Oyunda görünmez.")]
         public string writerNote;

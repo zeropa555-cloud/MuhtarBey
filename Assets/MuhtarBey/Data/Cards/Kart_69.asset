@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Han\u0131m: \"Videonu annem izlemi\u015F. 'Bu ya\u015Fta bu ne' dedi, sonra on kere daha izledi.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Ece y\xF6netsin"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Hesab\u0131 ben ald\u0131m. Berk'le kavga ediyoruz ama takip\xE7i art\u0131yor, ciddiyim.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

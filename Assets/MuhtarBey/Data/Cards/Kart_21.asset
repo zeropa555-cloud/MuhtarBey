@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Veletler: \"Abi sa\u011F ol! Yeni cam \xE7ok sa\u011Flam, top sekti. Denedik yani.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Baban\u0131z \xF6desin"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Veletlerin babas\u0131 geldi, 'cam zaten \xE7atlakt\u0131' diyor. O da yemin ediyor.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

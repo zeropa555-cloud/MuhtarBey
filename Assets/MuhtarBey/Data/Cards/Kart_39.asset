@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Tabelada 'Hay\u0131rsever Rasim Efendi' yaz\u0131yor. Alt\u0131na biri 'kap\u0131c\u0131' eklemi\u015F.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Ba\u011F\u0131\u015F gizli olur"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Ad\u0131m ge\xE7mesin dedin, peki. Ama Ay\u015Fe Teyze'ye s\xF6yledim, herkes biliyor.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

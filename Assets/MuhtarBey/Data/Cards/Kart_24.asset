@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: 9002196449485444c81ca0c05743e310, type: 2}
     unlockAfterWeeks: 8
     result: "Ece: \"Muhtar\u0131m, park\u0131n yerinde 'Muhtar Bey Konaklar\u0131' yaz\u0131yor. Ciddiyim, ad\u0131n tabelada.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Park kals\u0131n"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Turgut: \"Peki muhtar\u0131m, park kals\u0131n. Kar\u015F\u0131 mahallenin muhtar\u0131 daha anlay\u0131\u015Fl\u0131ym\u0131\u015F ama.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

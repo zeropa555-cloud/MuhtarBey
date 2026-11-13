@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m, kale tam penceremin kar\u015F\u0131s\u0131nda. Her gol benim cama geliyor.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Arsa Turgut'un
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Turgut: \"Arsam\u0131 korumu\u015Fsun muhtar\u0131m. Bunu unutmam, sana ileride bir \u015Fey olur.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

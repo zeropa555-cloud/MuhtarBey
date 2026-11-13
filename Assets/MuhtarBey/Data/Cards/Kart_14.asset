@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi cumartesi sokaktan ne araba ge\xE7iyor ne kedi. \xC7ayc\u0131 bile ge\xE7emedi!\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Sokak dar Cemil
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Cemil: \"Pazar olmad\u0131, tamam. Ama ekme\u011Fi yar\u0131m saat ge\xE7 getiriyorum art\u0131k, haberin olsun.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

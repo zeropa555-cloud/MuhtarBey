@@ -26,6 +26,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"\u0130kinci cihaz da kayboldu muhtar\u0131m. Ay\u015Fe Teyze'nin evinde g\xF6rm\xFC\u015Fler.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "S\u0131ra beklesinler"
     effects:
@@ -36,6 +38,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Selma: \"S\u0131ra uzad\u0131 ama kimse \u015Fik\xE2yet etmiyor. Cihaz bahane, s\u0131rada sohbet ediyorlar.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

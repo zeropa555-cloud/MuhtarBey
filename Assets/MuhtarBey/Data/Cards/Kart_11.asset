@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: e18ac94a8567717458f943d88ba5d1b5, type: 2}
     unlockAfterWeeks: 4
     result: "Rasim: \"Bavulda ne vard\u0131 biliyor musun? Otel \xE7ar\u015Faf\u0131. Gerisi haftaya, \xE7ay paran haz\u0131r olsun.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Dedikodu yapma
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Peki muhtar\u0131m, susuyorum. Ama Ay\u015Fe Teyze'ye anlatt\u0131m, o sana anlat\u0131r.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

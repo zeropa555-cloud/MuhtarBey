@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Han\u0131m: \"Daire bu mu? Maket? Maketi salona m\u0131 koyay\u0131m \u015Fimdi?\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "G\xFCr\xFClt\xFC olmaz"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "\u0130mam Efendi: \"Mahalle huzurlu Muhtar Bey. Yaln\u0131z eski apartman\u0131n tavan\u0131 ak\u0131yormu\u015F.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

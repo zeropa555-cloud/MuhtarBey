@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Serkan Bey: \"Kald\u0131r\u0131mda y\xFCr\xFCyen kalmam\u0131\u015F diyorlar Muhtar Bey. Bilginiz olsun.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Kald\u0131r\u0131m yayan\u0131n"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi masalar\u0131 i\xE7eri ald\u0131m. Kahve dolmu\u015F gibi oldu, \xE7ay elden ele gidiyor.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

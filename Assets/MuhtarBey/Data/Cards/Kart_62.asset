@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Kemal: \"Kasisler geldi reis. \u0130lk benim taksi ge\xE7ti, alt tak\u0131m gitti.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "B\xF6yle kals\u0131n"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m sokak otoyol oldu. Kediler kar\u015F\u0131ya ge\xE7emiyor, ben de ge\xE7emiyorum.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

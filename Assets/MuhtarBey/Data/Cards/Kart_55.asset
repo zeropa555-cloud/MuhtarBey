@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Zarf\u0131 Turgut g\xF6ndermi\u015F muhtar\u0131m. Arkas\u0131na k\xFC\xE7\xFCk\xE7e 'unutma' yazm\u0131\u015F.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Sahibini bulal\u0131m"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Nuri: \"Sahibini bulamad\u0131k. Ama 'benimdi' diyen on iki ki\u015Fi \xE7\u0131kt\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

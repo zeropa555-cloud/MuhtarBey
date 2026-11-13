@@ -30,11 +30,32 @@ namespace MuhtarBey.UI
         private Color baseFillColor = Color.white;
         private Vector3 iconBaseScale = Vector3.one;
         private Coroutine anim;
+        private Image dotImage;
+        private Color dotBaseColor = Color.white;
+        private string baseLabel;
+        private bool showPercent;
+        private float amount;
+        private bool widthFill; // şerit görseli (yuvarlak uçlu) genişlikle dolar, Filled yerine
+
+        private void SetAmount(float a)
+        {
+            amount = Mathf.Clamp01(a);
+            if (fill == null) return;
+            if (!widthFill) { fill.fillAmount = amount; return; }
+            var rt = fill.rectTransform;
+            rt.anchorMin = Vector2.zero;
+            rt.anchorMax = new Vector2(amount, 1f);
+            rt.offsetMin = rt.offsetMax = Vector2.zero;
+            fill.enabled = amount > 0.005f;
+        }
 
         private void Awake()
         {
             if (fill != null) baseFillColor = fill.color; // prefabda verdiğin renk korunur
+            widthFill = fill != null && fill.type != Image.Type.Filled;
             if (icon != null) iconBaseScale = icon.rectTransform.localScale;
+            if (changeDot != null) { dotImage = changeDot.GetComponent<Image>(); if (dotImage != null) dotBaseColor = dotImage.color; }
+            if (label != null) baseLabel = label.text;
             ShowChangeHint(false);
         }
 
@@ -42,6 +63,7 @@ namespace MuhtarBey.UI
         public void SetValue(int value, bool animate = true)
         {
             value = Mathf.Clamp(value, 0, 100);
+            if (showPercent && label != null) label.text = $"%{value}";
             if (fill == null) return;
 
             if (!animate || current < 0 || !isActiveAndEnabled)
@@ -49,7 +71,7 @@ namespace MuhtarBey.UI
                 if (anim != null) StopCoroutine(anim);
                 anim = null;
                 current = value;
-                fill.fillAmount = value / 100f;
+                SetAmount(value / 100f);
                 fill.color = baseFillColor;
                 if (icon != null) icon.rectTransform.localScale = iconBaseScale;
                 return;
@@ -64,21 +86,35 @@ namespace MuhtarBey.UI
         }
 
         /// <summary>Kart sürüklenirken bu göstergenin değişeceğini işaretler (yönünü değil).</summary>
-        public void ShowChangeHint(bool show)
+        public void ShowChangeHint(bool show) => ShowChangeHint(show, 0);
+
+        /// <summary>sign: 0 = sadece değişecek (normal), +1 artacak (yeşil), -1 azalacak (kırmızı). Dedikodu eşyası için.</summary>
+        public void ShowChangeHint(bool show, int sign)
         {
             if (changeDot != null) changeDot.SetActive(show);
+            if (dotImage != null) dotImage.color = sign > 0 ? upColor : sign < 0 ? downColor : dotBaseColor;
+            if (changeDot != null) changeDot.transform.localScale = Vector3.one * (sign != 0 ? 1.5f : 1f);
+        }
+
+        /// <summary>Anket eşyası: gösterge adı yerine yüzde yazar.</summary>
+        public void ShowPercent(bool on)
+        {
+            showPercent = on;
+            if (label == null) return;
+            if (baseLabel == null) baseLabel = label.text;
+            label.text = on ? $"%{Mathf.Max(current, 0)}" : baseLabel;
         }
 
         private IEnumerator Animate(float target, bool up)
         {
-            float start = fill.fillAmount;
+            float start = amount;
             Color flash = up ? upColor : downColor;
             float total = Mathf.Max(fillDuration, flashDuration);
 
             for (float t = 0f; t < total; t += Time.unscaledDeltaTime)
             {
                 float f = Mathf.Clamp01(t / fillDuration);
-                fill.fillAmount = Mathf.Lerp(start, target, 1f - (1f - f) * (1f - f));
+                SetAmount(Mathf.Lerp(start, target, 1f - (1f - f) * (1f - f)));
 
                 float k = Mathf.Clamp01(t / flashDuration);
                 fill.color = Color.Lerp(flash, baseFillColor, k * k);
@@ -91,7 +127,7 @@ namespace MuhtarBey.UI
                 yield return null;
             }
 
-            fill.fillAmount = target;
+            SetAmount(target);
             fill.color = baseFillColor;
             if (icon != null) icon.rectTransform.localScale = iconBaseScale;
             anim = null;

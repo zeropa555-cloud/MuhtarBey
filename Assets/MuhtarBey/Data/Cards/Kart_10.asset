@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"\xC7at\u0131da art\u0131k full \xE7ekiyor muhtar\u0131m. Ak\u015Fam dizimi orada izliyorum, kimseye deme.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "S\xF6k\xFCn \u015Funu"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Baz gitti, \xE7ekim de gitti muhtar\u0131m. Mahalle \u015Fimdi sokakta telefon sall\u0131yor.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m, veletler okula gitti, sokak bombo\u015F. Can\u0131m s\u0131k\u0131l\u0131yor \u015Fimdi.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Kural kural
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Veletler okul duvar\u0131ndan atlam\u0131\u015F. 'Kural kural' dedin ya, onlar 'duvar duvar' diyor.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

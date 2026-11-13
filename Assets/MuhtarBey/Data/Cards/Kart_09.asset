@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Asans\xF6rdeki k\xE2\u011F\u0131d\u0131n alt\u0131na biri 'Ben de \xF6demiyorum' yazm\u0131\u015F muhtar\u0131m.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Ay\u0131p olur Rasim"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"3 numara te\u015Fekk\xFCr etti muhtar\u0131m. Aidat\u0131 yine vermedi ama, kibarca.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

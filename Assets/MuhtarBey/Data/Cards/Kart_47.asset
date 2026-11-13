@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Duvardaki resim bitti. Sen diyorlar ama b\u0131y\u0131k Hasan Abi'nin.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Duvar temiz kals\u0131n"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Veletler: \"Abi duvar\u0131 boyamad\u0131k. Senin arabay\u0131 boyad\u0131k ama, toz tutmas\u0131n diye.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

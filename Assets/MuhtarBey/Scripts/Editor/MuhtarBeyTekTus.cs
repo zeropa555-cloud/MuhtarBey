@@ -25,7 +25,8 @@ namespace MuhtarBey.EditorTools
                     "1. Kartlar CSV'den aktarılır (Data/Kartlar.csv)\n" +
                     "2. Karakter portreleri bağlanır (Art/Characters)\n" +
                     "3. Kart tasarımı, ikonlar ve kilim bordürü tamamlanır\n" +
-                    "4. Sahne kaydedilir\n\n" +
+                    "4. Mahalle Grubu mesajı ve yıl sonu gazetesi kurulur (yoksa)\n" +
+                    "5. Sahne kaydedilir\n\n" +
                     "Kartta elle yaptığın konum ayarları korunur.",
                     "Uygula", "İptal"))
                 return;
@@ -54,6 +55,13 @@ namespace MuhtarBey.EditorTools
                 EditorUtility.DisplayProgressBar("Muhtar Bey", "Tasarım tamamlanıyor...", 0.8f);
                 bool layout = MuhtarBeyTasarim.Uygula(false);
 
+                EditorUtility.DisplayProgressBar("Muhtar Bey", "Mahalle Grubu kuruluyor...", 0.9f);
+                bool haber = MuhtarBeyHaber.Kur(false);
+                bool gazete = MuhtarBeyHaber.GazeteKur(false);
+                bool serit = MuhtarBeyHaber.SeritleriUygula();
+                bool sonlar = MuhtarBeyHaber.SonlariBagla();
+                bool esya = MuhtarBeyHaber.EsyaKur(false);
+
                 EditorSceneManager.SaveOpenScenes();
                 AssetDatabase.SaveAssets();
 
@@ -62,6 +70,11 @@ namespace MuhtarBey.EditorTools
                     "Kartlar aktarıldı.\n" +
                     $"{portraits} karakterin portresi bağlandı.\n" +
                     (layout ? "Kart tasarımı uygulandı.\n" : "Kart tasarımı zaten vardı, ayarlarına dokunulmadı.\n") +
+                    (haber ? "Mahalle Grubu mesaj balonu kuruldu.\n" : "") +
+                    (gazete ? "Yıl sonu gazetesi kuruldu.\n" : "") +
+                    (serit ? "Gösterge şeritleri yenilendi.\n" : "") +
+                    (sonlar ? "Oyun sonu sahneleri bağlandı.\n" : "") +
+                    (esya ? "Eşya çubuğu kuruldu.\n" : "") +
                     "\nPlay'e basabilirsin.", "Tamam");
             }
             finally

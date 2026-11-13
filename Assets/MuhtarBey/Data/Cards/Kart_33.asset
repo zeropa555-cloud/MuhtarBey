@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Kamera geldi muhtar\u0131m. \u0130lk hafta tek kaydetti\u011Fi \u015Fey Ay\u015Fe Teyze'nin kedileri.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Sil ge\xE7 Cemil"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Cemil: \"Sildim. Ertesi sabah biri alt\u0131na 'do\u011Fru' yazm\u0131\u015F.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

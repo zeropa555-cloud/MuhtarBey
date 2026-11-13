@@ -13,7 +13,15 @@ MonoBehaviour:
   m_Name: Karakter_Veletler
   m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CharacterData
   displayName: Veletler
-  normal: {fileID: 0}
-  happy: {fileID: 0}
-  angry: {fileID: 0}
+  normal: {fileID: 21300000, guid: 4623c02b4fa46fe4dbc955c3c3d3de5f, type: 3}
+  happy: {fileID: 21300000, guid: bdec6caa04add2c46a03c4d7ca2963d7, type: 3}
+  angry: {fileID: 21300000, guid: 4829053924a2b7b4fa729ae493dbebd4, type: 3}
+  blink: {fileID: 21300000, guid: 016c1dbe0b8753445b0f6e6b9547cb35, type: 3}
+  happyMouth: {fileID: 21300000, guid: fe63af98b0089874c935e8c702deb984, type: 3}
+  angryMouth: {fileID: 21300000, guid: d172df0b312446f40ad64af9d11b44a5, type: 3}
+  angryBlink: {fileID: 21300000, guid: b5ac0230a63c4104ab29e096360a1fb3, type: 3}
+  happyBlink: {fileID: 21300000, guid: 43ea54c26447ecc4ea11e8bdfb817be5, type: 3}
+  idleGlance: {fileID: 21300000, guid: 3b1a596e9662f5249a51326ad513da82, type: 3}
+  autoCardColor: 1
+  cardColor: {r: 0.035720143, g: 0.49923393, b: 0.49324694, a: 1}
   writerNote: "Sokakta top oynayan \xE7ocuk \xE7etesi. Top sahas\u0131, k\u0131r\u0131lan camlar."

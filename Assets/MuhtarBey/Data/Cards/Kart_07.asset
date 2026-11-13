@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Veletler: \"Abi park\u0131 a\xE7t\u0131lar ama kayd\u0131rak \xE7ok k\u0131sa. Yine de sa\u011F ol abi.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Yol olsun
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Yol yap\u0131ld\u0131 evlad\u0131m, arabalar u\xE7arak ge\xE7iyor. Kedileri i\xE7eri ald\u0131m.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

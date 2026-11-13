@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m, sabaha kadar korna \xE7ald\u0131lar! Kim kazand\u0131, onu s\xF6yleyen yok.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Evde izlesinler
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi ma\xE7\u0131 benim telefondan izledik. 40 ki\u015Fi, tek ekran, vallahi.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

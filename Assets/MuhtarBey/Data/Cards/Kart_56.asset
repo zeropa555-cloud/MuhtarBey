@@ -26,6 +26,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Selma: \"Lamba yand\u0131. \u015Eimdi gece ila\xE7 de\u011Fil, yol soran geliyor.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Belediyeye yazar\u0131m"
     effects:
@@ -36,6 +38,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Selma: \"Belediye 'talebiniz al\u0131nm\u0131\u015Ft\u0131r' yazm\u0131\u015F. Lamba h\xE2l\xE2 yanm\u0131yor Muhtar Bey.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

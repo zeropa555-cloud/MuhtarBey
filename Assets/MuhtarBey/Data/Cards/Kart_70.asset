@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Yay\u0131n onda bitti muhtar\u0131m. Ama hoparl\xF6r h\xE2l\xE2 parkta, sahibi \xE7\u0131kmad\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Evinde yap
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Berk: \"Abi evden yapt\u0131m. Annem arkadan 'yemek so\u011Fudu' dedi, en \xE7ok o k\u0131s\u0131m izlendi.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

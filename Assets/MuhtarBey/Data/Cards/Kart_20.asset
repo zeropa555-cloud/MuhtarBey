@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi kupay\u0131 Ay\u015Fe Teyze ald\u0131! Kedilere su kab\u0131 yapm\u0131\u015F, vallahi.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Kumar kokuyor
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi turnuva yok ama her ak\u015Fam ma\xE7 var. Kaybeden \xE7ay \u0131smarl\u0131yor, o kadar.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

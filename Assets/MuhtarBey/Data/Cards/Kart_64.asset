@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Selma: \"Muhtar Bey, sabah \xFC\xE7e kadar korna \xE7ald\u0131lar. Tansiyonu en y\xFCksek \xE7\u0131kan bendim.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Sessiz ge\xE7sinler"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Kemal: \"Konvoy sessiz ge\xE7ti reis. Gelin 'd\xFC\u011F\xFCn m\xFCyd\xFC bu' diye a\u011Flad\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

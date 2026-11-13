@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Cemil: \"Muhtar\u0131m reklamdaki \xE7ay bende yok. Herkes gelip soruyor, utand\u0131m.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Sat\u0131l\u0131k de\u011Filiz"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Berk: \"Abi markay\u0131 reddettik ya, takip\xE7iler 'd\xFCr\xFCst muhtar' diye video yapt\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

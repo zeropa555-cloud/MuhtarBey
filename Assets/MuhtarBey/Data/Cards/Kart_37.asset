@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Torunlar muhtarl\u0131\u011F\u0131n m\xFChr\xFCyle b\xFCt\xFCn duvarlar\u0131 damgalam\u0131\u015F muhtar\u0131m.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Buras\u0131 kre\u015F de\u011Fil"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Torunlar bende kald\u0131 evlad\u0131m. Kediler balkona ta\u015F\u0131nd\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Turgut: \"Reklam\u0131m\u0131 kald\u0131rm\u0131\u015Fs\u0131n muhtar\u0131m. K\u0131r\u0131ld\u0131m ama bir \xE7ay i\xE7er bar\u0131\u015F\u0131r\u0131z.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Para parad\u0131r"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Yorumlarda biri 'muhtar sat\u0131ld\u0131' yazm\u0131\u015F, 300 be\u011Feni alm\u0131\u015F. Ciddiyim, silmedim.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 1
   oneTime: 1

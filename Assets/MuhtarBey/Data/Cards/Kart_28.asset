@@ -22,6 +22,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Han\u0131m: \"Annem sofrada '\xC7ok de\u011Fi\u015Fmi\u015Fsin' dedi. \xD6vd\xFC m\xFC, ben de anlamad\u0131m.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Mahalle bekler
     effects:
@@ -32,6 +34,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Han\u0131m: \"Annem 'damat yine yok' dedi. Ben de 'muhtarl\u0131k' dedim. \u0130nanmad\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

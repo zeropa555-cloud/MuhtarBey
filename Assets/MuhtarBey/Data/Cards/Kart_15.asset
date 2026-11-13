@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Cemil: \"Bor\xE7 kapand\u0131 muhtar\u0131m. Yeni defter a\xE7t\u0131m, ilk sayfaya yine seni yazd\u0131m.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Reklam\u0131 asar\u0131m"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi muhtarl\u0131\u011F\u0131n cam\u0131nda 'Cemil'in ekme\u011Fi taze' yaz\u0131yor. Buras\u0131 bakkal m\u0131?\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

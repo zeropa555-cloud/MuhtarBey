@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: 1712eb0dd8261c24287ab16d79010915, type: 2}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m, kedilere isim koydum. Sarman\u0131n ad\u0131 Muhtar, sana benziyor.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Belediye baks\u0131n"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Aram\u0131zda kals\u0131n, Ay\u015Fe Teyze seni g\xF6r\xFCnce kar\u015F\u0131 kald\u0131r\u0131ma ge\xE7iyormu\u015F.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

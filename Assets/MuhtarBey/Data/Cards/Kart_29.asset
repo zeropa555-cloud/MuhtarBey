@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Sen yokken kap\u0131ya biri 'Muhtar ka\xE7t\u0131' yazm\u0131\u015F. Sildim, aram\u0131zda kals\u0131n.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Seneye s\xF6z"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: bf91adc44bcd9df4d817ec2186376c47, type: 2}
     unlockAfterWeeks: 52
     result: "Han\u0131m: \"Seneye dedin, takvime yazd\u0131m. K\u0131rm\u0131z\u0131 kalemle. Alt\u0131n\u0131 iki kere \xE7izdim.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

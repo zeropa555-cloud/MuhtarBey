@@ -13,7 +13,15 @@ MonoBehaviour:
   m_Name: Karakter_PostaciNuri
   m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CharacterData
   displayName: "Postac\u0131 Nuri"
-  normal: {fileID: 0}
-  happy: {fileID: 0}
-  angry: {fileID: 0}
+  normal: {fileID: 21300000, guid: 78cd90820854f02488d12a723a8079ec, type: 3}
+  happy: {fileID: 21300000, guid: 418ebbb24311024439aac47794261313, type: 3}
+  angry: {fileID: 21300000, guid: 8cadfbc03056cd24098e0bcb10f12996, type: 3}
+  blink: {fileID: 21300000, guid: f2e3fa0c3d4138142bd842962354e65f, type: 3}
+  happyMouth: {fileID: 21300000, guid: b40493ea9a01fa549bf508041ce70762, type: 3}
+  angryMouth: {fileID: 21300000, guid: ee6621d09cbeab248bf22ea3af839cff, type: 3}
+  angryBlink: {fileID: 21300000, guid: f9e98ab7ec0d19141a7689aaba2b45c3, type: 3}
+  happyBlink: {fileID: 21300000, guid: 2305abba068fd1648b92c95917f92d14, type: 3}
+  idleGlance: {fileID: 21300000, guid: b9031686c85899a4890b1f39212e3330, type: 3}
+  autoCardColor: 1
+  cardColor: {r: 0.5386917, g: 0.21736106, b: 0.09359998, a: 1}
   writerNote: 

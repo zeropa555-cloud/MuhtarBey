@@ -13,7 +13,15 @@ MonoBehaviour:
   m_Name: Karakter_Ece
   m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CharacterData
   displayName: Ece
-  normal: {fileID: 0}
-  happy: {fileID: 0}
-  angry: {fileID: 0}
+  normal: {fileID: 21300000, guid: 5d73f513cc1336641a5d58bcba1d78f2, type: 3}
+  happy: {fileID: 21300000, guid: 41b5b583f38433444bf2033b2eaa00a6, type: 3}
+  angry: {fileID: 21300000, guid: 76de33b5b5092524d84b4cb2e348662a, type: 3}
+  blink: {fileID: 21300000, guid: f6a8f3a629a01334fa35fc643818d489, type: 3}
+  happyMouth: {fileID: 21300000, guid: dea95a7c34ee3d74fa8ce5fb083459ab, type: 3}
+  angryMouth: {fileID: 21300000, guid: f0357fb9b1aa63546929a1d2a6a5806c, type: 3}
+  angryBlink: {fileID: 21300000, guid: b43fe6838b4f3fa428c6a0c3928c64fb, type: 3}
+  happyBlink: {fileID: 21300000, guid: bca0f62c2c65940438c7ab9fd2c389cf, type: 3}
+  idleGlance: {fileID: 21300000, guid: b8130c95a93875147abf05d7e8776995, type: 3}
+  autoCardColor: 1
+  cardColor: {r: 0.24155208, g: 0.14313975, b: 0.27507377, a: 1}
   writerNote: "Kirada oturan \xFCniversiteli. Wi-Fi, k\xFCt\xFCphane, gece g\xFCr\xFClt\xFCs\xFC."

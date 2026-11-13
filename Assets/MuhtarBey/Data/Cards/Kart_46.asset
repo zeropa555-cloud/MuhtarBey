@@ -26,6 +26,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Veteriner geldi, k\u0131rk kedi a\u015F\u0131land\u0131. Biri h\xE2l\xE2 senin masan\u0131n alt\u0131nda.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Belediye a\u015F\u0131las\u0131n"
     effects:
@@ -36,6 +38,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Belediye iki ay sonra gelecekmi\u015F. Kediler o zamana kadar seni bekliyor.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

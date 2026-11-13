@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Selma: \"Kutu doldu. \u0130\xE7inden iki terlik ve bir kumanda \xE7\u0131kt\u0131, ila\xE7 yok.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Belediyenin i\u015Fi"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Veletler: \"Abi parktaki kutulardan kale yapt\u0131k. Selma Abla \xE7ok k\u0131zd\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

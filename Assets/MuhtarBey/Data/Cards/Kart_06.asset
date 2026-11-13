@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: f314899b31deb5047be494201d91d255, type: 2}
     unlockAfterWeeks: 5
     result: "Serkan Bey: \"Te\u015Fekk\xFCrler. Siz hi\xE7 merak etmeyin, yak\u0131nda anlars\u0131n\u0131z zaten.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "\xD6nce okurum"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Serkan Bey: \"Okudunuz demek. Peki. Bir daha sizden evrak istemeyece\u011Fim.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

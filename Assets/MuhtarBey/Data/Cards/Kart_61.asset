@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: 7382ea433a1043043b0ca5af39d0e927, type: 2}
     unlockAfterWeeks: 8
     result: "Kemal: \"Tek y\xF6n oldu reis. Ama ben her sabah ters giriyorum, al\u0131\u015Fkanl\u0131k.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Herkes al\u0131\u015Fs\u0131n"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Kemal: \"Reis bug\xFCn iki saat ayn\u0131 yerde durdum. Radyoda \xFC\xE7 ma\xE7 bitti.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

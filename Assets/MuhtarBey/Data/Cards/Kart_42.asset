@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Ankette mahalle y\xFCzde y\xFCz memnun \xE7\u0131km\u0131\u015F. Ben de memnunmu\u015Fum, haberim yok.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Ne g\xF6r\xFCrsem o"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Serkan Bey: \"Anket ba\u015Fkan\u0131n masas\u0131nda. Y\xFCz\xFC bir de\u011Fi\u015Fti, haberiniz olsun.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

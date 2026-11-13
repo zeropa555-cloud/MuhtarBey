@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: bb6c79c64dbbf97489d21816a6d67b94, type: 2}
     unlockAfterWeeks: 5
     result: "Hasan Abi: \"Abi piyangocu belli oldu, Rasim! Ba\u011F\u0131\u015F dedin, iki g\xFCnd\xFCr kahveye u\u011Fram\u0131yor.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Bize ne abi
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi kimse s\xF6ylemiyor ama Rasim'in aya\u011F\u0131nda yeni ayakkab\u0131 var.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

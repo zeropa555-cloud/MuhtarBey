@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: 1fa3c88c785d29349b75368fdd3a2c25, type: 2}
     unlockAfterWeeks: 6
     result: "Nuri: \"Mektuplar muhtarl\u0131kta birikti. Ay\u015Fe Teyze birini a\xE7m\u0131\u015F, 'yanl\u0131\u015Fl\u0131kla' diyor.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Geri g\xF6nder"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Nuri: \"Geri g\xF6nderdim. Adam ertesi g\xFCn geldi, 'mektubum nerede' diye ba\u011F\u0131rd\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

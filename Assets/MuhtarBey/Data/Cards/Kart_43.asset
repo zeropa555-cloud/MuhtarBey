@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m gruptan \xE7\u0131kard\u0131lar. Ben de sabah alt\u0131da kap\u0131lar\u0131 \xE7al\u0131p g\xFCnayd\u0131n diyorum.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Ats\u0131n, mutlu"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Grup 300 ki\u015Fi oldu. Yar\u0131s\u0131 g\xFCnayd\u0131n, yar\u0131s\u0131 'bu araba kimin'.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

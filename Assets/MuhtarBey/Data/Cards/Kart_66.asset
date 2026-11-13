@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 11400000, guid: f51f8705898228b4d8ca10f12dc5bf1a, type: 2}
     unlockAfterWeeks: 6
     result: "Berk: \"Abi video patlad\u0131! En \xE7ok izlenen k\u0131s\u0131m sen hap\u015F\u0131r\u0131rken, yorumlar kar\u0131\u015Ft\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Muhtarl\u0131k ciddi i\u015F"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Berk: \"Abi seni \xE7ekmedim ama arkada g\xF6r\xFCnd\xFCn. Yine en \xE7ok seni sordular.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

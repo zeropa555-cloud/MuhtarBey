@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Fi\u015Fek Ay\u015Fe Teyze'nin balkonuna d\xFC\u015Ft\xFC. Teyze kediyle birlikte soka\u011Fa indi.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Yasak abi
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi fi\u015Fek yok dedin, gen\xE7ler tencere \xE7ald\u0131. Daha \xE7ok ses \xE7\u0131kt\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

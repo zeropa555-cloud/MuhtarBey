@@ -13,7 +13,15 @@ MonoBehaviour:
   m_Name: Karakter_SerkanBey
   m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CharacterData
   displayName: Serkan Bey
-  normal: {fileID: 0}
-  happy: {fileID: 0}
-  angry: {fileID: 0}
+  normal: {fileID: 21300000, guid: 9367f983de31c954b8c0e85d15028f9e, type: 3}
+  happy: {fileID: 21300000, guid: 866e22a7079c98c4f834dd3a91c333c6, type: 3}
+  angry: {fileID: 21300000, guid: 56a549a6c29140a4ba75de200dca378d, type: 3}
+  blink: {fileID: 21300000, guid: cdaa3f178fd7b114485c2555fe299065, type: 3}
+  happyMouth: {fileID: 21300000, guid: e3587d4cf8c598046a932345d9d0d3b5, type: 3}
+  angryMouth: {fileID: 21300000, guid: 149f1c0ffeac51d469b762586e3a306b, type: 3}
+  angryBlink: {fileID: 21300000, guid: ccb3413c660df2c4980faf0ce3fc2c83, type: 3}
+  happyBlink: {fileID: 21300000, guid: d8fb73b2b60dfc44f9a4c995d64206c6, type: 3}
+  idleGlance: {fileID: 21300000, guid: 5dd91e109bda8544d9ec3138bcf0c385, type: 3}
+  autoCardColor: 1
+  cardColor: {r: 0.085396275, g: 0.13969293, b: 0.22897962, a: 1}
   writerNote: "Belediyeden, hep acelesi var. \"Acil\" der, \"\xFCstten emir\" der."

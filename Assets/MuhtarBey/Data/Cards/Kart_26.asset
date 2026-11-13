@@ -26,6 +26,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "\u0130mam Efendi: \"Kermes hay\u0131rl\u0131 oldu Muhtar Bey. B\xF6rekleri Hasan Efendi kahveye ta\u015F\u0131m\u0131\u015F ama.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Bu ay olmaz
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Kermes yokmu\u015F evlad\u0131m. Ben yine b\xF6rek a\xE7t\u0131m, kap\u0131 kap\u0131 da\u011F\u0131t\u0131yorum.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

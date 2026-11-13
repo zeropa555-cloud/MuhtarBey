@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"\xC7\u0131nar kurtuldu! Foto\u011Fraf\u0131 payla\u015Ft\u0131m, be\u015F bin be\u011Feni. Belediye be\u011Fenmedi ama.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: Belediye bilir
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "\u0130mam Efendi: \"\xC7\u0131nar kesildi Muhtar Bey. Avluda g\xF6lge kalmad\u0131, cemaat de da\u011F\u0131ld\u0131.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0

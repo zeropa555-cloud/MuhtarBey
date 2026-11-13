@@ -24,6 +24,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Muhtar\u0131m, senin masada biri uyuyakalm\u0131\u015F. Ciddiyim, final haftas\u0131 ya.\""
+    resultAfterWeeks: 0
+    headline: 
   no:
     text: "Buras\u0131 muhtarl\u0131k"
     effects:
@@ -34,6 +36,8 @@ MonoBehaviour:
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Peki muhtar\u0131m, kahvede \xE7al\u0131\u015F\u0131yoruz. Tavla sesinden kimse bir \u015Fey okuyam\u0131yor.\""
+    resultAfterWeeks: 0
+    headline: 
   evre: 0
   chainOnly: 0
   oneTime: 0
