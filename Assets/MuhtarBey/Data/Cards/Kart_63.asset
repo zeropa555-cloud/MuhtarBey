@@ -19,7 +19,7 @@ MonoBehaviour:
     effects:
     - stat: 1
       amount: 10
-    - stat: 3
+    - stat: 2
       amount: -5
     - stat: 0
       amount: -5

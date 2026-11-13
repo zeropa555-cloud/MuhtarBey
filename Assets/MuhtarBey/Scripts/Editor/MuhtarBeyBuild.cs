@@ -18,10 +18,18 @@ namespace MuhtarBey.EditorTools
         private const string OutDir = "Builds/Android";
 
         [MenuItem("Muhtar Bey/Build/Test APK Oluştur", priority = 200)]
-        public static void TestApk() => Build(false);
+        public static void TestApk() => Build(false, true);
 
         [MenuItem("Muhtar Bey/Build/Test APK Oluştur ve Telefona Yükle (USB)", priority = 201)]
-        public static void TestApkAndRun() => Build(true);
+        public static void TestApkAndRun() => Build(true, true);
+
+        /// <summary>Development'sız: köşede "Development Build" yazısı yok, profiler yok, gerçek hız.
+        /// Oyuncu ne görecekse onu görmek ve performansı ölçmek için.</summary>
+        [MenuItem("Muhtar Bey/Build/Gerçek Hız APK (Development'sız)", priority = 210)]
+        public static void ReleaseApk() => Build(false, false);
+
+        [MenuItem("Muhtar Bey/Build/Gerçek Hız APK ve Telefona Yükle (USB)", priority = 211)]
+        public static void ReleaseApkAndRun() => Build(true, false);
 
         [MenuItem("Muhtar Bey/Build/Build Klasörünü Aç", priority = 220)]
         public static void OpenFolder()
@@ -30,7 +38,7 @@ namespace MuhtarBey.EditorTools
             EditorUtility.RevealInFinder(Path.GetFullPath(OutDir));
         }
 
-        private static void Build(bool installToPhone)
+        private static void Build(bool installToPhone, bool development)
         {
             if (EditorUserBuildSettings.activeBuildTarget != BuildTarget.Android)
             {
@@ -65,7 +73,7 @@ namespace MuhtarBey.EditorTools
             EditorUserBuildSettings.buildAppBundle = false; // test için APK; Play Store'a AAB ayrıca çıkarılacak
 
             Directory.CreateDirectory(OutDir);
-            string path = Path.Combine(OutDir, $"MuhtarBey_{DateTime.Now:yyyyMMdd_HHmm}.apk");
+            string path = Path.Combine(OutDir, $"MuhtarBey_{(development ? "test" : "gercek")}_{DateTime.Now:yyyyMMdd_HHmm}.apk");
 
             var options = new BuildPlayerOptions
             {
@@ -73,7 +81,8 @@ namespace MuhtarBey.EditorTools
                 locationPathName = path,
                 target = BuildTarget.Android,
                 targetGroup = BuildTargetGroup.Android,
-                options = BuildOptions.Development | (installToPhone ? BuildOptions.AutoRunPlayer : BuildOptions.None)
+                options = (development ? BuildOptions.Development : BuildOptions.None)
+                          | (installToPhone ? BuildOptions.AutoRunPlayer : BuildOptions.None)
             };
 
             BuildReport report = BuildPipeline.BuildPlayer(options);
@@ -81,7 +90,7 @@ namespace MuhtarBey.EditorTools
 
             if (summary.result == BuildResult.Succeeded)
             {
-                Debug.Log($"[Muhtar Bey] Test APK hazır: {path} " +
+                Debug.Log($"[Muhtar Bey] {(development ? "Test" : "Gerçek hız")} APK hazır: {path} " +
                           $"({summary.totalSize / 1048576f:0.0} MB, {summary.totalTime.TotalSeconds:0} sn)" +
                           (installToPhone ? " — telefona yükleniyor." : ""));
                 if (!installToPhone) EditorUtility.RevealInFinder(Path.GetFullPath(path));

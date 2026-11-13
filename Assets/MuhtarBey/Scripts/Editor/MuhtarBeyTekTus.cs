@@ -61,6 +61,7 @@ namespace MuhtarBey.EditorTools
                 bool serit = MuhtarBeyHaber.SeritleriUygula();
                 bool sonlar = MuhtarBeyHaber.SonlariBagla();
                 bool esya = MuhtarBeyHaber.EsyaKur(false);
+                bool menu = MuhtarBeyMenu.MenuKur(false);
 
                 EditorSceneManager.SaveOpenScenes();
                 AssetDatabase.SaveAssets();
@@ -75,6 +76,7 @@ namespace MuhtarBey.EditorTools
                     (serit ? "Gösterge şeritleri yenilendi.\n" : "") +
                     (sonlar ? "Oyun sonu sahneleri bağlandı.\n" : "") +
                     (esya ? "Eşya çubuğu kuruldu.\n" : "") +
+                    (menu ? "Ana menü kuruldu.\n" : "") +
                     "\nPlay'e basabilirsin.", "Tamam");
             }
             finally

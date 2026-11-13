@@ -19,8 +19,10 @@ MonoBehaviour:
     effects:
     - stat: 1
       amount: 15
+    - stat: 2
+      amount: -5
     - stat: 3
-      amount: -10
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi cumartesi sokaktan ne araba ge\xE7iyor ne kedi. \xC7ayc\u0131 bile ge\xE7emedi!\""

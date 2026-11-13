@@ -31,6 +31,18 @@ namespace MuhtarBey.UI
         [SerializeField] private float flyOutDuration = 0.25f;
         [SerializeField] private float returnDuration = 0.18f;
         [SerializeField] private float enterDuration = 0.22f;
+        [Tooltip("Kartın dönüşünün yarı süresi (arka → yüz).")]
+        [SerializeField] private float flipHalf = 0.09f;
+
+        [Header("Deste (kartın arkasında üst üste kart arkaları)")]
+        [Range(0, 5)] [SerializeField] private int stackCount = 3;
+        [Tooltip("Her alt kart ne kadar aşağıda dursun (piksel).")]
+        [SerializeField] private float stackStep = 14f;
+        [Tooltip("Alt kartların hafif yamukluğu (derece).")]
+        [SerializeField] private float stackTilt = 1.6f;
+
+        private RectTransform[] stack;
+        private Vector3 homeLocal;
 
         [Header("Cevap yazıları (oyun yöneticisi her kartta değiştirir)")]
         [SerializeField] private string yesText = "Evet";
@@ -167,10 +179,88 @@ namespace MuhtarBey.UI
             busy = false;
         }
 
+        private void Start() => BuildStack();
+
+        /// <summary>Kartın arkasına üst üste kart arkaları koyar (görsel deste). Kart arkası yoksa bir şey yapmaz.</summary>
+        private void BuildStack()
+        {
+            if (view == null || !view.HasBack || stackCount <= 0 || rt.parent == null || stack != null) return;
+            homeLocal = rt.localPosition;
+            Vector2 size = rt.rect.size;
+            stack = new RectTransform[stackCount];
+            for (int i = stackCount - 1; i >= 0; i--) // en alttaki önce, böylece 0 kartın hemen arkasında kalır
+            {
+                var go = new GameObject("Deste_" + i, typeof(RectTransform), typeof(UnityEngine.UI.Image));
+                var r = (RectTransform)go.transform;
+                r.SetParent(rt.parent, false);
+                r.anchorMin = r.anchorMax = new Vector2(0.5f, 0.5f);
+                r.pivot = rt.pivot;
+                r.sizeDelta = size;
+                r.localPosition = homeLocal + new Vector3(0f, -stackStep * (i + 1), 0f);
+                r.localRotation = Quaternion.Euler(0f, 0f, (i % 2 == 0 ? 1f : -1f) * stackTilt * (i + 1));
+                var img = go.GetComponent<UnityEngine.UI.Image>();
+                img.sprite = view.BackSprite; img.raycastTarget = false;
+                float shade = 1f - 0.1f * (i + 1);
+                img.color = new Color(shade, shade, shade, 1f);
+                r.SetSiblingIndex(rt.GetSiblingIndex()); // kartın hemen arkası
+                stack[i] = r;
+            }
+        }
+
+        /// <summary>Kartı dışarıdan baştan girdirir (açılıştan sonra ilk kart dönerek gelsin).</summary>
+        public void PlayEnter()
+        {
+            if (!isActiveAndEnabled) return;
+            StartCoroutine(PlayEnterRoutine());
+        }
+
+        private IEnumerator PlayEnterRoutine()
+        {
+            busy = true;
+            yield return Enter();
+            busy = false;
+        }
+
         /// <summary>Yeni kart ortada hafif büyüyerek belirir.</summary>
         private IEnumerator Enter()
         {
             ApplyOffset(Vector2.zero);
+            if (view != null && view.HasBack)
+            {
+                // Reigns gibi: önce kart arkası gelir, sonra dönüp yüzü açılır
+                view.SetBack(true);
+                float grow = enterDuration * 0.7f;
+                bool fromStack = stack != null && stack.Length > 0 && stack[0] != null;
+                Vector3 from = fromStack ? stack[0].localPosition : rt.localPosition;
+                Quaternion fromRot = fromStack ? stack[0].localRotation : Quaternion.identity;
+                for (float t = 0f; t < 1f; t += Time.unscaledDeltaTime / grow)
+                {
+                    float e = EaseOut(t);
+                    if (fromStack)
+                    {
+                        // destenin en üstündeki kart yukarı kayıp yerine oturur
+                        rt.localPosition = Vector3.Lerp(from, homeLocal, e);
+                        rt.localRotation = Quaternion.Slerp(fromRot, Quaternion.identity, e);
+                        rt.localScale = Vector3.one * Mathf.Lerp(0.97f, 1f, e);
+                    }
+                    else rt.localScale = Vector3.one * Mathf.Lerp(0.85f, 1f, e);
+                    yield return null;
+                }
+                ApplyOffset(Vector2.zero);
+                for (float t = 0f; t < 1f; t += Time.unscaledDeltaTime / flipHalf)
+                {
+                    rt.localScale = new Vector3(Mathf.Lerp(1f, 0f, EaseIn(t)), 1f, 1f);
+                    yield return null;
+                }
+                view.SetBack(false);
+                for (float t = 0f; t < 1f; t += Time.unscaledDeltaTime / flipHalf)
+                {
+                    rt.localScale = new Vector3(Mathf.Lerp(0f, 1f, EaseOut(t)), 1f, 1f);
+                    yield return null;
+                }
+                rt.localScale = Vector3.one;
+                yield break;
+            }
             for (float t = 0f; t < 1f; t += Time.unscaledDeltaTime / enterDuration)
             {
                 rt.localScale = Vector3.one * Mathf.Lerp(0.85f, 1f, EaseOut(t));

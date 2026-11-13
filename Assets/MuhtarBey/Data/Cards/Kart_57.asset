@@ -18,8 +18,8 @@ MonoBehaviour:
     text: "A\xE7al\u0131m"
     effects:
     - stat: 0
-      amount: 10
-    - stat: 3
+      amount: 5
+    - stat: 1
       amount: -5
     unlocks: {fileID: 11400000, guid: 4b55e9f0d57cf7146891f57375d4a418, type: 2}
     unlockAfterWeeks: 5

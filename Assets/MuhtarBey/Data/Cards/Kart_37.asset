@@ -18,9 +18,9 @@ MonoBehaviour:
     text: Dursunlar
     effects:
     - stat: 0
-      amount: 10
+      amount: 5
     - stat: 3
-      amount: -5
+      amount: -10
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Torunlar muhtarl\u0131\u011F\u0131n m\xFChr\xFCyle b\xFCt\xFCn duvarlar\u0131 damgalam\u0131\u015F muhtar\u0131m.\""

@@ -18,7 +18,9 @@ MonoBehaviour:
     text: "Asal\u0131m, ma\u015Fallah"
     effects:
     - stat: 0
-      amount: 10
+      amount: 5
+    - stat: 1
+      amount: -5
     - stat: 2
       amount: -5
     unlocks: {fileID: 0}

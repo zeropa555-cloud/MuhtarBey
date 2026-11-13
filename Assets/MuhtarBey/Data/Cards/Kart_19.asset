@@ -18,7 +18,9 @@ MonoBehaviour:
     text: "Kur, ses k\u0131s\u0131k"
     effects:
     - stat: 0
-      amount: 10
+      amount: 5
+    - stat: 2
+      amount: -5
     - stat: 3
       amount: -10
     unlocks: {fileID: 0}

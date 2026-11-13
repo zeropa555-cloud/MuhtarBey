@@ -18,9 +18,11 @@ MonoBehaviour:
     text: Bir gece serbest
     effects:
     - stat: 0
-      amount: 10
+      amount: 5
     - stat: 3
       amount: -10
+    - stat: 2
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Selma: \"Muhtar Bey, sabah \xFC\xE7e kadar korna \xE7ald\u0131lar. Tansiyonu en y\xFCksek \xE7\u0131kan bendim.\""

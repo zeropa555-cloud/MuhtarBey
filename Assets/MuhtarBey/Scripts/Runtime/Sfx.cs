@@ -22,10 +22,13 @@ namespace MuhtarBey
 
         public static float MasterVolume = 0.9f;
 
+        /// <summary>Açılış ekranında true: hiçbir ses çalmaz (oyuncu dokunana kadar sessiz).</summary>
+        public static bool Hold;
+
         /// <param name="pitchJitter">Tekrar eden seslerde tonu hafifçe değiştirir, kulağa doğal gelir.</param>
         public static void Play(string name, float volume = 1f, float pitchJitter = 0.04f)
         {
-            if (!Enabled || string.IsNullOrEmpty(name)) return;
+            if (!Enabled || Hold || string.IsNullOrEmpty(name)) return;
             var clip = Load(name);
             if (clip == null) return;
             var src = Source();
@@ -42,7 +45,7 @@ namespace MuhtarBey
         /// <summary>Kart gelince karakterin kısa mırıltısı. Dosyalar: Resources/Sounds/Voices/ses_{KarakterAdı}_1..3.wav</summary>
         public static void PlayVoice(string displayName)
         {
-            if (!Enabled || string.IsNullOrEmpty(displayName)) return;
+            if (!Enabled || Hold || string.IsNullOrEmpty(displayName)) return;
             string slug = Slug(displayName);
             if (!voices.TryGetValue(slug, out var list))
             {
@@ -72,7 +75,7 @@ namespace MuhtarBey
         /// <summary>Kart sürüklenirken tepki: mood &gt; 0 neşeli (ses_X_mutlu), &lt; 0 kızgın (ses_X_kizgin).</summary>
         public static void PlayMood(string displayName, int mood)
         {
-            if (!Enabled || string.IsNullOrEmpty(displayName) || mood == 0) return;
+            if (!Enabled || Hold || string.IsNullOrEmpty(displayName) || mood == 0) return;
             string key = $"ses_{Slug(displayName)}_{(mood > 0 ? "mutlu" : "kizgin")}";
             if (!moods.TryGetValue(key, out var clip))
             {

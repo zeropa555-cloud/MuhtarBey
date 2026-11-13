@@ -27,6 +27,31 @@ namespace MuhtarBey.UI
         [Tooltip("Kızgınken söylenme hızı: ağzın saniyede kaç kez açılıp kapandığı.")]
         [SerializeField] private float grumbleRate = 3f;
 
+        [Header("Kart arkası (gelirken dönerek açılır)")]
+        [SerializeField] private Sprite backSprite;
+
+        private Image backFace;
+        public bool HasBack => backSprite != null;
+        public Sprite BackSprite => backSprite;
+
+        /// <summary>Kartın arkasını gösterir/gizler (yazı da arkadayken saklanır).</summary>
+        public void SetBack(bool on)
+        {
+            if (backSprite == null) return;
+            if (backFace == null)
+            {
+                var go = new GameObject("KartArkasi", typeof(RectTransform), typeof(Image));
+                var rt = (RectTransform)go.transform;
+                rt.SetParent(transform, false);
+                rt.anchorMin = Vector2.zero; rt.anchorMax = Vector2.one; rt.offsetMin = rt.offsetMax = Vector2.zero;
+                backFace = go.GetComponent<Image>();
+                backFace.sprite = backSprite; backFace.raycastTarget = false;
+            }
+            backFace.transform.SetAsLastSibling();
+            backFace.gameObject.SetActive(on);
+            if (bodyText != null) bodyText.enabled = !on;
+        }
+
         private Sprite defaultSprite;
         private int mood;
         private Coroutine moodRoutine;

@@ -35,6 +35,30 @@ namespace MuhtarBey
         [Tooltip("Göstergelerin altındaki eşya çubuğu.")]
         [SerializeField] private ItemBar itemBar;
 
+        [Header("Ana menü")]
+        [SerializeField] private MainMenu mainMenu;
+        [SerializeField] private Sprite menuScene;
+        [SerializeField] private Color menuCardColor = new Color(0.25f, 0.3f, 0.45f);
+        [SerializeField] private string menuName = "Muhtarlık";
+        [SerializeField] private string menuText = "Mahalle seni bekliyor muhtarım. Çay demlendi, kapı açık.";
+        [SerializeField] private string menuYes = "Göreve başla";
+        [SerializeField] private string menuNo = "Ayarlar";
+
+        [Header("İlk açılış (Reigns gibi: menüsüz, direkt oyuna girer)")]
+        [SerializeField] private string introSpeaker = "Hanım";
+        [SerializeField] private string[] introTexts =
+        {
+            "Seçimi kazandın ha? Muhtar Bey oldun yani. Hayırlı olsun bey.",
+            "Bak, bu mahalleyi dört şey ayakta tutar: halk, kasa, belediye, huzur.",
+            "Biri sıfıra düşerse muhtarlık biter. Ama biri tavana vurursa, o zaman bambaşka kapılar açılır bey.",
+            "Kartı sağa ya da sola kaydır, karar senin. Yalnız akşam yemeğine geç kalma.",
+        };
+        [SerializeField] private string[] introYes = { "Sağ ol hanım", "Anladım", "Ne kapısı hanım?", "Söz hanım" };
+        [SerializeField] private string[] introNo = { "Daha inanamadım", "Dördü de mi?", "Bana muhtarlık yeter", "Bakarız" };
+        [SerializeField] private string introEndText = "Muhtarlığın kapısı açılıyor. Mahallede ilk gün başlıyor.";
+        [SerializeField] private string introEndAnswer = "Göreve başla";
+        [SerializeField] private string firstTip = "Yavaş kaydır bey. Üstteki noktalar hangi göstergenin değişeceğini gösterir.";
+
         [Header("Eşyalar")]
         [SerializeField] private int gossipCards = 3;
         [SerializeField] private int pollCards = 5;
@@ -118,6 +142,11 @@ namespace MuhtarBey
         private CardData current;
         private bool showingResult;
         private int lastMoodDir;
+        private bool inMenu;
+        private int introStep; // 0 yok, 1..n tanıtım kartları
+        private bool giftCard; // eşyayı anlatan kart ekranda
+        private bool showFirstTip;
+        private const string IntroKey = "MuhtarBey.GirisTamam";
         private int endingStep; // 0 oyun sürüyor, 1 son kartı, 2 özet kartı
         private int specialStep; // 0 yok, 1 abartma, 2 fırsat, 3 "yakında" kartı
         private int specialStat;
@@ -154,11 +183,34 @@ namespace MuhtarBey
             if (newspaper == null) newspaper = FindFirstObjectByType<YearNewspaper>(FindObjectsInactive.Include);
             if (itemBar == null) itemBar = FindFirstObjectByType<ItemBar>(FindObjectsInactive.Include);
             if (itemBar != null) itemBar.Clicked += UseItem;
-            NewGame();
+            if (mainMenu == null) mainMenu = FindFirstObjectByType<MainMenu>(FindObjectsInactive.Include);
+            if (mainMenu != null)
+            {
+                mainMenu.SetCharacters(AllCharacters());
+                // Reigns gibi: ilk dönem bitene kadar menü yok, oyun direkt açılır
+                if (PlayerPrefs.GetInt(IntroKey, 0) == 0) { mainMenu.Hide(); StartIntro(); }
+                else if (MainMenu.Runs == 0) { mainMenu.Hide(); NewGame(); }
+                else ShowMenu();
+                // Açılışta ses yok; oyuncu dokunup yükleme bitince kart dönerek gelir, karakter konuşur
+                mainMenu.PlaySplash(() =>
+                {
+                    if (swipe != null) swipe.PlayEnter();
+                    if (inMenu) Music.Menu(); else Music.Game(); // tema yükleme bitince başlar
+                    if (introStep > 0 && introStep <= introTexts.Length)
+                    {
+                        var who = FindCharacter(introSpeaker);
+                        if (who != null) Sfx.PlayVoice(who.displayName);
+                    }
+                    else if (!inMenu && current != null && current.character != null) Sfx.PlayVoice(current.character.displayName);
+                    Sfx.Play("kart_gel", 0.5f, 0.1f);
+                });
+            }
+            else NewGame();
         }
 
         public void NewGame()
         {
+            if (mainMenu == null || mainMenu.SplashDone) Music.Game(); // açılış sürerken müzik başlamasın
             for (int i = 0; i < values.Length; i++) values[i] = startValue;
             week = 0;
             evre = Evre.Muhtar;
@@ -189,6 +241,7 @@ namespace MuhtarBey
         // Kart sürüklenirken: o yöndeki cevabın değiştireceği göstergelerde nokta yanar (yönü gösterilmez).
         private void OnPreview(int dir)
         {
+            if (inMenu || introStep > 0 || giftCard) return;
             if (endingStep > 0 || specialStep > 0)
             {
                 if (statViews != null) foreach (var v in statViews) if (v != null) v.ShowChangeHint(false);
@@ -224,9 +277,23 @@ namespace MuhtarBey
 
         private void OnDecided(bool yes)
         {
+            if (introStep > 0) { AdvanceIntro(); return; }
+            if (giftCard) { giftCard = false; ContinueAfterDecision(); return; }
+            if (inMenu)
+            {
+                if (yes) { inMenu = false; mainMenu.Hide(); Sfx.Play("kapi", 0.9f, 0f); Haptics.Light(); NewGame(); }
+                else { Sfx.Play("kart_at", 0.8f, 0.08f); ShowMenu(); mainMenu.OpenSettings(); }
+                return;
+            }
             if (specialStep > 0) { ResolveSpecial(yes); return; }
             if (endingStep == 1) { ShowSummaryCard(); return; }
-            if (endingStep == 2) { endingStep = 0; NewGame(); return; }
+            if (endingStep == 2)
+            {
+                endingStep = 0;
+                MainMenu.RecordRun(week);
+                if (mainMenu != null) ShowMenu(); else NewGame();
+                return;
+            }
             if (current == null) return;
 
             // Sonuç kartı okundu: hangi yöne atılırsa atılsın sıradaki karta geç
@@ -265,6 +332,12 @@ namespace MuhtarBey
                 foreach (var v in statViews) if (v != null) v.ShowPercent(false);
             TryNazar();
             RefreshStats(true);
+            if (showFirstTip && newsToast != null)
+            {
+                showFirstTip = false;
+                var h = FindCharacter(introSpeaker);
+                newsToast.Show(h != null ? h.displayName : introSpeaker, firstTip, h != null ? h.normal : null);
+            }
             if (anyUp) Sfx.Play("artti", 0.55f);
             if (anyDown) Sfx.Play("azaldi", 0.55f);
             OnPreview(0);
@@ -301,11 +374,19 @@ namespace MuhtarBey
             {
                 if (swipe != null) swipe.InputEnabled = false;
                 Sfx.Play("gazete", 0.9f, 0f);
-                Inventory.Add(ItemType.Dedikodu); // yıl ödülü
+                var gift = Inventory.AddRandom(); // yıl ödülü: rastgele bir eşya
                 Haptics.Medium();
                 newspaper.Show(week / weeksPerYear, PickHeadlines(), () =>
                 {
                     if (swipe != null) swipe.InputEnabled = true;
+                    if (itemBar != null) itemBar.Pulse(gift);
+                    if (ShowGiftCard(gift)) return; // ilk kez: veren karakter kartla anlatır
+                    if (newsToast != null)
+                    {
+                        var g = FindCharacter(GiftGiver(gift));
+                        newsToast.Show(g != null ? g.displayName : GiftGiver(gift),
+                            $"Yine {Inventory.Name(gift)} getirdim! Alttaki çubukta duruyor.", g != null ? g.normal : null);
+                    }
                     ContinueAfterDecision();
                 });
                 yearNews.Clear();
@@ -446,6 +527,7 @@ namespace MuhtarBey
             Sfx.Play("kart_gel", 0.5f, 0.1f);
 
             CharacterData character = current.character;
+            if (character != null) Unlocks.Unlock(character.displayName); // galeride açılır
             if (cardView != null)
                 cardView.Show(character != null ? character.displayName : "?", current.text,
                     character != null ? character.GetPortrait(0) : null,
@@ -686,7 +768,143 @@ namespace MuhtarBey
             return years > 0 ? $"{years} yıl {weeks} hafta" : $"{weeks} hafta";
         }
 
+        // ───── Eşya hediyesi: ilk kez gelince veren karakter ne işe yaradığını anlatır ─────
+        private static string GiftGiver(ItemType t) => t switch
+        {
+            ItemType.Dedikodu => "Kapıcı Rasim",
+            ItemType.Anket => "Ece",
+            ItemType.Nazar => "Ayşe Teyze",
+            _ => "Serkan Bey",
+        };
+
+        private static (string text, string yes, string no) GiftLines(ItemType t) => t switch
+        {
+            ItemType.Dedikodu => ("Yıl dönümün kutlu olsun muhtarım. Hediyem dedikodu: 3 kart boyunca neyin artıp azalacağını fısıldarım.", "Sağ ol Rasim", "Aramızda kalsın"),
+            ItemType.Anket => ("Mahalleye anket yaptım, ciddiyim. Kullanırsan 5 kart boyunca göstergelerin tam yüzdesini görürsün.", "Bravo Ece", "Anket mi yaptın?"),
+            ItemType.Nazar => ("Evladım, sana nazar boncuğu taktım. Bir gösterge sıfıra düşerse seni bir kere kurtarır, kendiliğinden.", "Sağ ol teyzem", "Maşallah de teyze"),
+            _ => ("Belediyeden size yedek mühür çıktı. Kullanırsanız son haftayı geri alırsınız, oyun bitse bile.", "Teşekkürler", "Kimse duymasın"),
+        };
+
+        /// <summary>Eşya ilk kez geldiyse anlatan kartı gösterir (true döner). Kaydırınca oyun devam eder.</summary>
+        private bool ShowGiftCard(ItemType t)
+        {
+            string key = "MuhtarBey.EsyaAnlatildi." + t;
+            if (PlayerPrefs.GetInt(key, 0) == 1 || cardView == null) return false;
+            PlayerPrefs.SetInt(key, 1); PlayerPrefs.Save();
+            var who = FindCharacter(GiftGiver(t));
+            var (text, yes, no) = GiftLines(t);
+            giftCard = true;
+            current = null;
+            cardView.Show(who != null ? who.displayName : GiftGiver(t), text,
+                who != null ? who.GetPortrait(1) : null, who != null ? who.happyBlink : null, null);
+            if (who != null) { cardView.SetCardColor(who.cardColor); Sfx.PlayVoice(who.displayName); }
+            if (swipe != null) { swipe.SetAnswers(yes, no); swipe.PlayEnter(); }
+            if (statViews != null) foreach (var v in statViews) if (v != null) v.ShowChangeHint(false);
+            return true;
+        }
+
+        // ───── İlk açılış: Hanım kuralları anlatır, sonra direkt oyun ─────
+        private void StartIntro()
+        {
+            // Sahnede eski yazı kaldıysa yenisine çevir (100 = bela değil, yeni kapılar: bizim evre sistemi)
+            if (introTexts != null && introTexts.Length > 2 && introTexts[2].Contains("belaya"))
+            {
+                introTexts[2] = "Biri sıfıra düşerse muhtarlık biter. Ama biri tavana vurursa, o zaman bambaşka kapılar açılır bey.";
+                if (introYes != null && introYes.Length > 2) introYes[2] = "Ne kapısı hanım?";
+                if (introNo != null && introNo.Length > 2) introNo[2] = "Bana muhtarlık yeter";
+            }
+            introStep = 1;
+            for (int i = 0; i < values.Length; i++) values[i] = startValue;
+            RefreshStats(false);
+            if (statViews != null) foreach (var v in statViews) if (v != null) v.ShowChangeHint(false);
+            ShowIntroCard();
+        }
+
+        private void AdvanceIntro()
+        {
+            introStep++;
+            if (introStep <= introTexts.Length + 1) { ShowIntroCard(); return; }
+            introStep = 0;
+            PlayerPrefs.SetInt(IntroKey, 1); PlayerPrefs.Save();
+            Sfx.Play("kapi", 0.9f, 0f); // muhtarlığın kapısı açılıyor
+            showFirstTip = true;
+            NewGame();
+        }
+
+        private void ShowIntroCard()
+        {
+            int i = introStep - 1;
+            if (weekText != null) weekText.text = "";
+            if (i < introTexts.Length)
+            {
+                var who = FindCharacter(introSpeaker);
+                if (cardView != null)
+                {
+                    int mood = i == 0 ? 1 : 0;
+                    cardView.Show(who != null ? who.displayName : introSpeaker, introTexts[i],
+                        who != null ? who.GetPortrait(mood) : null,
+                        who != null ? (mood > 0 ? who.happyBlink : who.blink) : null, null);
+                    if (who != null) cardView.SetCardColor(who.cardColor);
+                }
+                if (who != null) Sfx.PlayVoice(who.displayName);
+                if (swipe != null)
+                    swipe.SetAnswers(i < introYes.Length ? introYes[i] : "Tamam", i < introNo.Length ? introNo[i] : "Tamam");
+            }
+            else
+            {
+                // Anlatım kartı: muhtarlık sahnesi
+                if (cardView != null)
+                {
+                    cardView.Show(menuName, introEndText, menuScene, null, null);
+                    cardView.SetCardColor(menuCardColor);
+                }
+                if (swipe != null) swipe.SetAnswers(introEndAnswer, introEndAnswer);
+            }
+            if (i == 0) SetupHint();
+        }
+
+        // ───── Ana menü ─────
+        private void ShowMenu()
+        {
+            inMenu = true;
+            current = null; showingResult = false; endingStep = 0; specialStep = 0;
+            if (newsToast != null) newsToast.Clear();
+            if (gameOver != null) gameOver.Hide();
+            if (statViews != null) foreach (var v in statViews) if (v != null) v.ShowChangeHint(false);
+            mainMenu.Show();
+            if (cardView != null)
+            {
+                cardView.Show(menuName, menuText, menuScene, null, null);
+                cardView.SetCardColor(menuCardColor);
+            }
+            if (swipe != null) { swipe.SetAnswers(menuYes, menuNo); swipe.InputEnabled = true; }
+            if (weekText != null) weekText.text = "";
+            SetupHint();
+        }
+
+        /// <summary>Destedeki bütün karakterler (galeri için), tekrarsız.</summary>
+        public List<CharacterData> AllCharacters()
+        {
+            var list = new List<CharacterData>();
+            if (deck == null) return list;
+            foreach (var c in deck.cards)
+                if (c != null && c.character != null && !list.Contains(c.character)) list.Add(c.character);
+            return list;
+        }
+
         // Test: GameManager'a sağ tık (⋮) > Test: ... sonu. Play modunda çalışır, eşya harcamaz.
+        [ContextMenu("Test: İlk açılışı sıfırla (tanıtım + galeri + rekor)")]
+        private void TestResetFirstRun()
+        {
+            PlayerPrefs.DeleteKey(IntroKey);
+            Inventory.ResetAll();
+            foreach (ItemType t in System.Enum.GetValues(typeof(ItemType))) PlayerPrefs.DeleteKey("MuhtarBey.EsyaAnlatildi." + t);
+            PlayerPrefs.DeleteKey("MuhtarBey.Donem"); PlayerPrefs.DeleteKey("MuhtarBey.EnUzun");
+            foreach (var c in AllCharacters()) if (c != null) PlayerPrefs.DeleteKey("MuhtarBey.Tanisildi." + c.displayName);
+            PlayerPrefs.Save();
+            Debug.Log("[Muhtar Bey] İlk açılış sıfırlandı. Play'e basınca tanıtım kartları gelir.");
+        }
+
         [ContextMenu("Test: Halk sonu")] private void TestHalk() => TestEnding(Stat.Halk);
         [ContextMenu("Test: Kasa sonu")] private void TestKasa() => TestEnding(Stat.Kasa);
         [ContextMenu("Test: Belediye sonu")] private void TestBelediye() => TestEnding(Stat.Belediye);
@@ -697,8 +915,24 @@ namespace MuhtarBey
             values[(int)s] = 0; RefreshStats(true); GameOver(s);
         }
 
+        /// <summary>Denge için: her oyun sonu bir satır (tarih, hafta, biten gösterge, son değerler, ilk mi).</summary>
+        private void LogRun(Stat stat)
+        {
+            try
+            {
+                string path = System.IO.Path.Combine(Application.persistentDataPath, "oyun_kayitlari.csv");
+                if (!System.IO.File.Exists(path))
+                    System.IO.File.WriteAllText(path, "Tarih,Hafta,Sure,Biten,Halk,Kasa,Belediye,Huzur\n");
+                string line = $"{System.DateTime.Now:yyyy-MM-dd HH:mm},{week},{Served()},{stat},{values[0]},{values[1]},{values[2]},{values[3]}\n";
+                System.IO.File.AppendAllText(path, line);
+                Debug.Log($"[Muhtar Bey] Oyun bitti: {Served()} ({week} hafta), {stat} göstergesinden. Kayıt: {path}");
+            }
+            catch (System.Exception e) { Debug.LogWarning("[Muhtar Bey] Oyun kaydı yazılamadı: " + e.Message); }
+        }
+
         private void GameOver(Stat stat)
         {
+            LogRun(stat);
             Sfx.Play("oyun_bitti", 0.8f, 0f);
             Haptics.Heavy();
             if (newsToast != null) newsToast.Dismiss();

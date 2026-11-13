@@ -18,7 +18,7 @@ MonoBehaviour:
     text: "Konu\u015Furum"
     effects:
     - stat: 0
-      amount: 10
+      amount: 5
     - stat: 3
       amount: -5
     unlocks: {fileID: 0}

@@ -18,9 +18,11 @@ MonoBehaviour:
     text: "Yap\u0131n, yava\u015F"
     effects:
     - stat: 0
-      amount: 10
+      amount: 5
     - stat: 3
       amount: -10
+    - stat: 2
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m yar\u0131\u015F\u0131 benim kedi kazand\u0131. \xD6nlerinden ge\xE7ti, herkes durdu.\""

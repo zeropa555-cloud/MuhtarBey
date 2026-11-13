@@ -18,9 +18,9 @@ MonoBehaviour:
     text: "Boyay\u0131n"
     effects:
     - stat: 0
-      amount: 10
+      amount: 5
     - stat: 1
-      amount: -5
+      amount: -10
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Rasim: \"Duvardaki resim bitti. Sen diyorlar ama b\u0131y\u0131k Hasan Abi'nin.\""

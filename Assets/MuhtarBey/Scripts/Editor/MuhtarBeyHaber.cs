@@ -255,7 +255,7 @@ namespace MuhtarBey.EditorTools
             return true;
         }
 
-        private static readonly Vector2 BarBottomPos = new Vector2(0f, 0f); // CardArea altından, kart yazısının hemen altı
+        private static readonly Vector2 BarBottomPos = new Vector2(0f, -65f); // CardArea altından, kart yazısının hemen altı
 
         /// <summary>Bir kereye mahsus: eşya çubuğunu üstten alta (BottomBar) taşır, kartı biraz yukarı çeker.
         /// Elle yerini değiştirdiysen dokunmaz.</summary>
@@ -267,12 +267,12 @@ namespace MuhtarBey.EditorTools
             if (rt.parent == bottom)
             {
                 // 120'deki ilk yer kart yazısına biniyordu: bir kereye mahsus 0'a indir
-                if (Vector2.Distance(rt.anchoredPosition, new Vector2(0f, 120f)) < 0.5f)
+                if (Vector2.Distance(rt.anchoredPosition, new Vector2(0f, 120f)) < 0.5f || Vector2.Distance(rt.anchoredPosition, Vector2.zero) < 0.5f)
                 {
                     Undo.RecordObject(rt, "Eşya çubuğunu aşağı al");
                     rt.anchoredPosition = BarBottomPos; EditorUtility.SetDirty(rt);
                     UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(rt.gameObject.scene);
-                    Debug.Log("[Muhtar Bey] Eşya çubuğu biraz aşağı alındı (Pos Y 0).");
+                    Debug.Log("[Muhtar Bey] Eşya çubuğu biraz daha aşağı alındı (Pos Y -65).");
                 }
                 return;
             }

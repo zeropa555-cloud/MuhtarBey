@@ -19,8 +19,10 @@ MonoBehaviour:
     effects:
     - stat: 1
       amount: 10
+    - stat: 2
+      amount: -5
     - stat: 3
-      amount: -10
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m turistler kedilerimi \xE7ekti. Biri g\xF6t\xFCrmek istedi, vermedim.\""

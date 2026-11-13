@@ -18,9 +18,9 @@ MonoBehaviour:
     text: "Yazar\u0131m Nuri"
     effects:
     - stat: 0
-      amount: 10
+      amount: 5
     - stat: 2
-      amount: -5
+      amount: -10
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Nuri: \"Dilek\xE7e i\u015Fe yarad\u0131 muhtar\u0131m. M\xFCd\xFCr kahve \u0131smarlad\u0131, acelesi yokmu\u015F.\""
