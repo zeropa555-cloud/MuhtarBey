@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_86
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 40acdec9132fb4c4ea0275f757ef60be, type: 2}
+  text: "Abi mahalle i\xE7in dizi \xE7ekiyorum: 'Muhtar\u0131n Bir G\xFCn\xFC'. Ba\u015Frol sensin, b\xF6l\xFCm ba\u015F\u0131 para var!"
+  yes:
+    text: "Oynar\u0131m"
+    effects:
+    - stat: 1
+      amount: 15
+    - stat: 3
+      amount: -10
+    unlocks: {fileID: 11400000, guid: 46ae29808b568864681ac2d38ceb399f, type: 2}
+    unlockAfterWeeks: 8
+    result: "Berk: \"Abi ilk b\xF6l\xFCm 50 bin izlendi! Yorumlarda herkes b\u0131y\u0131\u011F\u0131n\u0131 soruyor, ciddi.\""
+    resultAfterWeeks: 0
+    headline: 
+  no:
+    text: "Oyuncu de\u011Filim"
+    effects:
+    - stat: 0
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Berk: \"Tamam abi, ba\u015Frole Rasim abiyi ald\u0131m. \xC7ok do\u011Fal oynuyor, aram\u0131zda kals\u0131n.\""
+    resultAfterWeeks: 0
+    headline: 
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

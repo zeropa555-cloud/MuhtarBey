@@ -36,10 +36,10 @@ namespace MuhtarBey.UI
 
         [Header("Deste (kartın arkasında üst üste kart arkaları)")]
         [Range(0, 5)] [SerializeField] private int stackCount = 3;
-        [Tooltip("Her alt kart ne kadar aşağıda dursun (piksel).")]
-        [SerializeField] private float stackStep = 14f;
+        [Tooltip("Her alt kart ne kadar yukarıda dursun (piksel). Yukarı: alttaki yazının üstüne binmesin.")]
+        [SerializeField] private float stackStep = 9f;
         [Tooltip("Alt kartların hafif yamukluğu (derece).")]
-        [SerializeField] private float stackTilt = 1.6f;
+        [SerializeField] private float stackTilt = 1.2f;
 
         private RectTransform[] stack;
         private Vector3 homeLocal;
@@ -196,7 +196,8 @@ namespace MuhtarBey.UI
                 r.anchorMin = r.anchorMax = new Vector2(0.5f, 0.5f);
                 r.pivot = rt.pivot;
                 r.sizeDelta = size;
-                r.localPosition = homeLocal + new Vector3(0f, -stackStep * (i + 1), 0f);
+                // Kartlar yukarı ve hafif yana taşar; aşağıdaki kart yazısını kapatmaz
+                r.localPosition = homeLocal + new Vector3((i % 2 == 0 ? 1f : -1f) * 5f * (i + 1), stackStep * (i + 1), 0f);
                 r.localRotation = Quaternion.Euler(0f, 0f, (i % 2 == 0 ? 1f : -1f) * stackTilt * (i + 1));
                 var img = go.GetComponent<UnityEngine.UI.Image>();
                 img.sprite = view.BackSprite; img.raycastTarget = false;

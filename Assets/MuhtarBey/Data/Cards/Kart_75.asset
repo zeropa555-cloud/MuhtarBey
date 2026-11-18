@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_75
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 6456aab998386d7458fca7f1cc65c7de, type: 2}
+  text: "Muhtar\u0131m, mahalle k\xFCt\xFCphanesi i\xE7in ba\u011F\u0131\u015F kampanyas\u0131 a\xE7al\u0131m m\u0131? Afi\u015Fi ben yapar\u0131m, ciddiyim."
+  yes:
+    text: "A\xE7al\u0131m Ece"
+    effects:
+    - stat: 0
+      amount: 10
+    - stat: 1
+      amount: 5
+    - stat: 3
+      amount: -5
+    unlocks: {fileID: 11400000, guid: a27077fa821eb264e8909e7d25cff375, type: 2}
+    unlockAfterWeeks: 6
+    result: "Ece: \"Afi\u015Fi ast\u0131m, ilk g\xFCn 40 kitap geldi. Yani bu mahalle okuyormu\u015F, kim bilirdi.\""
+    resultAfterWeeks: 0
+    headline: 
+  no:
+    text: Kim kitap okur?
+    effects:
+    - stat: 0
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ece: \"Kim kitap okur, dedin ya. Bu c\xFCmle grupta 3 g\xFCnd\xFCr konu\u015Fuluyor, haberin olsun.\""
+    resultAfterWeeks: 0
+    headline: 
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

@@ -25,7 +25,7 @@ namespace MuhtarBey.EditorTools
                     "1. Kartlar CSV'den aktarılır (Data/Kartlar.csv)\n" +
                     "2. Karakter portreleri bağlanır (Art/Characters)\n" +
                     "3. Kart tasarımı, ikonlar ve kilim bordürü tamamlanır\n" +
-                    "4. Mahalle Grubu mesajı ve yıl sonu gazetesi kurulur (yoksa)\n" +
+                    "4. Mahalle Grubu, gazete, eşyalar, ana menü ve Reigns menüsü kurulur (yoksa)\n" +
                     "5. Sahne kaydedilir\n\n" +
                     "Kartta elle yaptığın konum ayarları korunur.",
                     "Uygula", "İptal"))
@@ -62,6 +62,7 @@ namespace MuhtarBey.EditorTools
                 bool sonlar = MuhtarBeyHaber.SonlariBagla();
                 bool esya = MuhtarBeyHaber.EsyaKur(false);
                 bool menu = MuhtarBeyMenu.MenuKur(false);
+                bool reigns = MuhtarBeyReignsMenu.Kur(false);
 
                 EditorSceneManager.SaveOpenScenes();
                 AssetDatabase.SaveAssets();
@@ -77,6 +78,7 @@ namespace MuhtarBey.EditorTools
                     (sonlar ? "Oyun sonu sahneleri bağlandı.\n" : "") +
                     (esya ? "Eşya çubuğu kuruldu.\n" : "") +
                     (menu ? "Ana menü kuruldu.\n" : "") +
+                    (reigns ? "Reigns menüsü kuruldu (mahalle şeridi + hedef panosu).\n" : "") +
                     "\nPlay'e basabilirsin.", "Tamam");
             }
             finally

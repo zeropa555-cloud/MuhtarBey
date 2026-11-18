@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_89
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 9519ec0200421f749afeca17bf53c078, type: 2}
+  text: "Belediye mahallelere b\xFCt\xE7e da\u011F\u0131t\u0131yor. Proje yazarsan\u0131z al\u0131rs\u0131n\u0131z ama yar\u0131na kadar."
+  yes:
+    text: "Gece yazar\u0131m"
+    effects:
+    - stat: 1
+      amount: 15
+    - stat: 3
+      amount: -5
+    - stat: 0
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Serkan Bey: \"Projeniz kabul edildi. Yaln\u0131z sabah d\xF6rtte mail atm\u0131\u015Fs\u0131n\u0131z, merak ettik.\""
+    resultAfterWeeks: 0
+    headline: 
+  no:
+    text: "Yeti\u015Fmez"
+    effects:
+    - stat: 2
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Serkan Bey: \"B\xFCt\xE7e kar\u015F\u0131 mahalleye gitti. Onlar\u0131n muhtar\u0131 gece uyumam\u0131\u015F, biliyorsunuz.\""
+    resultAfterWeeks: 0
+    headline: 
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

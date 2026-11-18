@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_82
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: b47c222c1b8b21743b8e525d1f42e2d0, type: 2}
+  text: "Muhtarl\u0131\u011F\u0131n kombisi bozulmu\u015F, Rasim s\xF6yledi. Bu k\u0131\u015F evden mi \xE7al\u0131\u015Facaks\u0131n yine?"
+  yes:
+    text: Tamir ettiririm
+    effects:
+    - stat: 1
+      amount: -10
+    - stat: 3
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Han\u0131m: \"Kombi yand\u0131, sen de muhtarl\u0131kta oturdun. Ak\u015Fam yeme\u011Fine bari gel.\""
+    resultAfterWeeks: 0
+    headline: 
+  no:
+    text: "Evden \xE7al\u0131\u015F\u0131r\u0131m"
+    effects:
+    - stat: 0
+      amount: -10
+    - stat: 3
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Rasim: \"Muhtar evden \xE7al\u0131\u015F\u0131yor diye herkes kap\u0131na geliyor. Han\u0131m \xE7ay yeti\u015Ftiremiyor.\""
+    resultAfterWeeks: 0
+    headline: 
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

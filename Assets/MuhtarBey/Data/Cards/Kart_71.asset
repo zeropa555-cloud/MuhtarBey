@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_71
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 309fadd9ba97bb5458b534e19374772a, type: 2}
+  text: "Muhtar\u0131m, muhtarl\u0131\u011F\u0131n elektrik faturas\u0131 geldi. \xDC\xE7 ay birikmi\u015F, a\xE7\u0131nca bay\u0131lacaks\u0131n."
+  yes:
+    text: "\xD6de gitsin"
+    effects:
+    - stat: 1
+      amount: -15
+    - stat: 2
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Rasim: \"Faturay\u0131 \xF6dedin ya, \u015Fimdi de su faturas\u0131 geldi. Aram\u0131zda kals\u0131n, onu sakl\u0131yorum.\""
+    resultAfterWeeks: 0
+    headline: 
+  no:
+    text: "\u0130tiraz ederim"
+    effects:
+    - stat: 1
+      amount: 5
+    - stat: 2
+      amount: -5
+    unlocks: {fileID: 11400000, guid: 72a2752c7aea7524aabf87295bd2c86c, type: 2}
+    unlockAfterWeeks: 4
+    result: "Serkan Bey: \"\u0130tiraz\u0131n\u0131z\u0131 ald\u0131k. \u015Eu an de\u011Ferlendiriliyor. Ama elektrik idaresi bizi dinlemiyor.\""
+    resultAfterWeeks: 0
+    headline: 
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

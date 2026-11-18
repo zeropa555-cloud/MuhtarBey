@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_76
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 6456aab998386d7458fca7f1cc65c7de, type: 2}
+  text: "Kampanya patlad\u0131! O kadar kitap geldi ki muhtarl\u0131\u011Fa s\u0131\u011Fm\u0131yor. Ne yapal\u0131m?"
+  yes:
+    text: Okula verelim
+    effects:
+    - stat: 0
+      amount: 10
+    - stat: 2
+      amount: 5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ece: \"Okulun k\xFCt\xFCphanesi doldu. M\xFCd\xFCr sana te\u015Fekk\xFCr mektubu yazd\u0131, \xE7er\xE7eveletsene.\""
+    resultAfterWeeks: 0
+    headline: 
+  no:
+    text: "Sat\u0131p kasaya"
+    effects:
+    - stat: 1
+      amount: 15
+    - stat: 0
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Ece: \"Ba\u011F\u0131\u015F kitaplar\u0131n\u0131 satt\u0131n ha? Kampanyan\u0131n afi\u015Fini ben yapm\u0131\u015Ft\u0131m, yani... tamam.\""
+    resultAfterWeeks: 0
+    headline: 
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

@@ -20,7 +20,19 @@ namespace MuhtarBey
             set { PlayerPrefs.SetInt(PrefKey, value ? 1 : 0); PlayerPrefs.Save(); }
         }
 
-        public static float MasterVolume = 0.9f;
+        /// <summary>Efekt sesi seviyesi 0-1 (Ayarlar'dan değişir, kaydedilir).</summary>
+        public static float MasterVolume
+        {
+            get => PlayerPrefs.GetFloat("MuhtarBey.SesEfekt", 0.9f);
+            set { PlayerPrefs.SetFloat("MuhtarBey.SesEfekt", Mathf.Clamp01(value)); PlayerPrefs.Save(); }
+        }
+
+        /// <summary>Karakter mırıltıları açık mı (Ayarlar).</summary>
+        public static bool VoiceEnabled
+        {
+            get => PlayerPrefs.GetInt("MuhtarBey.SesKarakter", 1) == 1;
+            set { PlayerPrefs.SetInt("MuhtarBey.SesKarakter", value ? 1 : 0); PlayerPrefs.Save(); }
+        }
 
         /// <summary>Açılış ekranında true: hiçbir ses çalmaz (oyuncu dokunana kadar sessiz).</summary>
         public static bool Hold;
@@ -45,7 +57,7 @@ namespace MuhtarBey
         /// <summary>Kart gelince karakterin kısa mırıltısı. Dosyalar: Resources/Sounds/Voices/ses_{KarakterAdı}_1..3.wav</summary>
         public static void PlayVoice(string displayName)
         {
-            if (!Enabled || Hold || string.IsNullOrEmpty(displayName)) return;
+            if (!Enabled || Hold || !VoiceEnabled || string.IsNullOrEmpty(displayName)) return;
             string slug = Slug(displayName);
             if (!voices.TryGetValue(slug, out var list))
             {
@@ -75,7 +87,7 @@ namespace MuhtarBey
         /// <summary>Kart sürüklenirken tepki: mood &gt; 0 neşeli (ses_X_mutlu), &lt; 0 kızgın (ses_X_kizgin).</summary>
         public static void PlayMood(string displayName, int mood)
         {
-            if (!Enabled || Hold || string.IsNullOrEmpty(displayName) || mood == 0) return;
+            if (!Enabled || Hold || !VoiceEnabled || string.IsNullOrEmpty(displayName) || mood == 0) return;
             string key = $"ses_{Slug(displayName)}_{(mood > 0 ? "mutlu" : "kizgin")}";
             if (!moods.TryGetValue(key, out var clip))
             {

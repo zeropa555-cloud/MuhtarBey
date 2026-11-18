@@ -12,6 +12,13 @@ namespace MuhtarBey
         public static float MenuVolume = 0.6f;
         public static float GameVolume = 0.18f;
 
+        /// <summary>Ayarlardaki müzik seviyesi 0-1 (menü/oyun seviyesiyle çarpılır).</summary>
+        public static float UserVolume
+        {
+            get => PlayerPrefs.GetFloat("MuhtarBey.SesMuzik", 1f);
+            set { PlayerPrefs.SetFloat("MuhtarBey.SesMuzik", Mathf.Clamp01(value)); PlayerPrefs.Save(); Refresh(); }
+        }
+
         private static AudioSource source;
         private static MonoBehaviour runner;
         private static Coroutine fade;
@@ -40,7 +47,7 @@ namespace MuhtarBey
             target = volume;
             if (!source.isPlaying) source.Play();
             if (fade != null) runner.StopCoroutine(fade);
-            fade = runner.StartCoroutine(Fade(Sfx.Enabled ? volume : 0f, seconds));
+            fade = runner.StartCoroutine(Fade(Sfx.Enabled ? volume * UserVolume : 0f, seconds));
         }
 
         public static void Menu() => To(MenuVolume, 1.2f);
@@ -51,7 +58,7 @@ namespace MuhtarBey
         {
             if (source == null) return;
             if (fade != null) runner.StopCoroutine(fade);
-            fade = runner.StartCoroutine(Fade(Sfx.Enabled ? target : 0f, 0.3f));
+            fade = runner.StartCoroutine(Fade(Sfx.Enabled ? target * UserVolume : 0f, 0.3f));
         }
 
         private static IEnumerator Fade(float to, float seconds)

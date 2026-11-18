@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_87
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 40acdec9132fb4c4ea0275f757ef60be, type: 2}
+  text: "Abi dizi tuttu ama yorumlar kar\u0131\u015F\u0131k. Herkes 'muhtar hi\xE7 \xE7al\u0131\u015Fm\u0131yor' diyor, ne yapal\u0131m?"
+  yes:
+    text: "Devam \xE7ekelim"
+    effects:
+    - stat: 1
+      amount: 10
+    - stat: 0
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Berk: \"Yeni sezon \xE7\u0131kt\u0131 abi. Bu sefer seni masa ba\u015F\u0131nda \xE7ektik, yine \xE7al\u0131\u015Fm\u0131yor diyorlar.\""
+    resultAfterWeeks: 0
+    headline: 
+  no:
+    text: Diziyi bitir
+    effects:
+    - stat: 0
+      amount: 5
+    - stat: 1
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Berk: \"Dizi bitti abi, son b\xF6l\xFCmde a\u011Flad\u0131n. Takip\xE7iler seni \xF6zledi, bilgin olsun.\""
+    resultAfterWeeks: 0
+    headline: 
+  evre: 0
+  chainOnly: 1
+  oneTime: 1
+  minWeek: 0
+  weight: 5

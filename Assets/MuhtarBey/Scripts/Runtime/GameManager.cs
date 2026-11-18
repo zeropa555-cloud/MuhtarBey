@@ -40,6 +40,8 @@ namespace MuhtarBey
         [SerializeField] private Sprite menuScene;
         [SerializeField] private Color menuCardColor = new Color(0.25f, 0.3f, 0.45f);
         [SerializeField] private string menuName = "Muhtarlık";
+        [Tooltip("Menü kartında konuşan karakter (boşsa Menu Scene resmi gösterilir)")]
+        [SerializeField] private string menuSpeaker = "Hanım";
         [SerializeField] private string menuText = "Mahalle seni bekliyor muhtarım. Çay demlendi, kapı açık.";
         [SerializeField] private string menuYes = "Göreve başla";
         [SerializeField] private string menuNo = "Ayarlar";
@@ -63,6 +65,9 @@ namespace MuhtarBey
         [SerializeField] private int gossipCards = 3;
         [SerializeField] private int pollCards = 5;
         [SerializeField] private int nazarRestore = 15;
+        [Tooltip("Bir dönemde en fazla kaç Nazar boncuğu devreye girer (eşyalar dönemler arası birikiyor)")]
+        [SerializeField] private int nazarPerRun = 1;
+        private int nazarUsedThisRun;
 
         [Header("Oyun sonu kartları (Reigns tarzı, yazı ekranı yerine)")]
         [Tooltip("Sıra: Halk, Kasa, Belediye, Huzur. Karakterin kartta görünen adı.")]
@@ -90,8 +95,8 @@ namespace MuhtarBey
         [SerializeField] private string restartAnswer = "Yeniden başla";
 
         [Header("Gösterge 100: Abartma / Fırsat kartları")]
-        [Tooltip("Bu evrede bu kadar hafta dolmadan 100'e ulaşılırsa Abartma, dolduysa Fırsat kartı gelir (104 = 2 yıl).")]
-        [SerializeField] private int weeksForOpportunity = 104;
+        [Tooltip("Bu evrede bu kadar hafta dolmadan 100'e ulaşılırsa Abartma, dolduysa Fırsat kartı gelir (78 = 1,5 yıl). Simülasyon: 104'te oyuncuların ~%11'i, 78'de ~%29'u Fırsat'ı görüyor.")]
+        [SerializeField] private int weeksForOpportunity = 78;
         [SerializeField] private int afterExaggeration = 80;
         [SerializeField] private int afterRefusal = 70;
         [Tooltip("Sıra: Halk, Kasa, Belediye, Huzur.")]
@@ -220,6 +225,11 @@ namespace MuhtarBey
             pendingNews.Clear();
             yearNews.Clear();
             if (newsToast != null) newsToast.Clear();
+            Progress.EnsureRun(); // bu dönemin muhtarına ad
+            if (mainMenu != null && deck != null) mainMenu.SetCardTotal(deck.cards.Count);
+            if (mainMenu != null) mainMenu.SetEndingScenes(endingScenes);
+            lastEnding = -1;
+            nazarUsedThisRun = 0;
             current = null;
             showingResult = false;
             endingStep = 0;
@@ -291,6 +301,8 @@ namespace MuhtarBey
             {
                 endingStep = 0;
                 MainMenu.RecordRun(week);
+                Progress.EndRun(week, lastEnding);
+                // Reigns gibi: ayrı bir ekran yok, menüdeki zaman çizgisi biten dönemi kayarak gösterir
                 if (mainMenu != null) ShowMenu(); else NewGame();
                 return;
             }
@@ -325,6 +337,7 @@ namespace MuhtarBey
 
             if (answer.unlocks != null) pending.Add((answer.unlocks, week + answer.unlockAfterWeeks));
             if (current.oneTime) used.Add(current);
+            var goalFromCard = Progress.OnAnswer(Progress.CardNumber(current), yes);
 
             week++;
             if (peekLeft > 0) peekLeft--;
@@ -350,6 +363,7 @@ namespace MuhtarBey
                     return;
                 }
             }
+            GoalDone(goalFromCard ?? Progress.OnState(values, week));
 
             if (!string.IsNullOrWhiteSpace(answer.result) && UnityEngine.Random.value < resultChance)
             {
@@ -396,7 +410,7 @@ namespace MuhtarBey
             ContinueAfterDecision();
         }
 
-        // ───── Gösterge 100: Abartma (erken) / Fırsat (2 yıl dolunca) ─────
+        // ───── Gösterge 100: Abartma (erken) / Fırsat (1,5 yıl dolunca) ─────
         private void ContinueAfterDecision()
         {
             for (int i = 0; i < values.Length; i++)
@@ -424,7 +438,7 @@ namespace MuhtarBey
                 Haptics.Medium();
             }
             if (weekText != null)
-                weekText.text = $"{week / weeksPerYear + 1}. yıl · {week % weeksPerYear + 1}. hafta";
+                weekText.text = WeekLine();
             return true;
         }
 
@@ -438,6 +452,8 @@ namespace MuhtarBey
 
             if (step == 2 && yes)
             {
+                GoalDone(Progress.OnOpportunity());
+                lastEnding = 4; Progress.SeenEnding(4); // "Belediye başkanı oldu" sonu
                 Evre next = evre + 1;
                 bool hasCards = false;
                 if (deck != null) foreach (var c in deck.cards) if (c != null && c.evre == next) { hasCards = true; break; }
@@ -538,7 +554,7 @@ namespace MuhtarBey
             if (swipe != null) swipe.SetAnswers(current.yes.text, current.no.text);
 
             if (weekText != null)
-                weekText.text = $"{week / weeksPerYear + 1}. yıl · {week % weeksPerYear + 1}. hafta";
+                weekText.text = WeekLine();
         }
 
         // ───── Eşyalar ─────
@@ -555,8 +571,9 @@ namespace MuhtarBey
         {
             for (int i = 0; i < values.Length; i++)
             {
-                if (values[i] > 0 || Inventory.Count(ItemType.Nazar) <= 0) continue;
+                if (values[i] > 0 || Inventory.Count(ItemType.Nazar) <= 0 || nazarUsedThisRun >= nazarPerRun) continue;
                 Inventory.Use(ItemType.Nazar);
+                nazarUsedThisRun++;
                 Debug.Log($"[Muhtar Bey] Nazar boncuğu {(Stat)i} göstergesini 0'dan kurtardı ({nazarRestore}). Oyun sonu bu yüzden gelmedi.");
                 values[i] = nazarRestore;
                 if (itemBar != null) itemBar.Pulse(ItemType.Nazar);
@@ -863,6 +880,42 @@ namespace MuhtarBey
             if (i == 0) SetupHint();
         }
 
+        // ───── Hedefler / lakap ─────
+        private int lastEnding = -1;
+
+        [Tooltip("Hedef tamamlanınca bildirimi kim söyler (Kart karakter adı)")]
+        [SerializeField] private string goalSpeaker = "Hanım";
+
+        private string WeekLine() => $"{Progress.DisplayName} · {week / weeksPerYear + 1}. yıl {week % weeksPerYear + 1}. hafta";
+
+        /// <summary>Hedef bitti: lakap verilir, ödül eşya eklenir, Mahalle Grubu'na mesaj düşer.</summary>
+        private void GoalDone(Progress.Goal g)
+        {
+            if (g == null) return;
+            var item = Inventory.AddAdReward(); // hedef ödülü Nazar olmaz (Nazar sadece kartlardan/gazeteden)
+            Sfx.Play("artti", 0.8f, 0f);
+            Haptics.Medium();
+            if (newsToast != null)
+            {
+                var who = FindCharacter(goalSpeaker);
+                newsToast.Show(who != null ? who.displayName : goalSpeaker,
+                    $"Mahalle sana artık \"{g.title}\" diyor bey! {g.text} hedefi tamam. Hediyen: {Inventory.Name(item)}.",
+                    who != null ? who.happy : null);
+            }
+            if (weekText != null && current != null) weekText.text = WeekLine();
+            Debug.Log($"[Muhtar Bey] Hedef tamam: {g.title} → {Progress.DisplayName}");
+        }
+
+        /// <summary>Menüdeki "Göreve başla" butonu.</summary>
+        public void StartFromMenu()
+        {
+            if (!inMenu) return;
+            inMenu = false;
+            mainMenu.Hide();
+            Sfx.Play("kapi", 0.9f, 0f); Haptics.Light();
+            NewGame();
+        }
+
         // ───── Ana menü ─────
         private void ShowMenu()
         {
@@ -871,15 +924,27 @@ namespace MuhtarBey
             if (newsToast != null) newsToast.Clear();
             if (gameOver != null) gameOver.Hide();
             if (statViews != null) foreach (var v in statViews) if (v != null) v.ShowChangeHint(false);
-            mainMenu.Show();
-            if (cardView != null)
+            mainMenu.SetEndingScenes(endingScenes);
+            if (deck != null) mainMenu.SetCardTotal(deck.cards.Count);
+            if (cardView != null && cardView.isActiveAndEnabled)
             {
-                cardView.Show(menuName, menuText, menuScene, null, null);
-                cardView.SetCardColor(menuCardColor);
+                // Menü kartı: üstte mahalle şeridi olduğu için sahne yerine bir karakter (Reigns gibi)
+                var host = string.IsNullOrEmpty(menuSpeaker) ? null : FindCharacter(menuSpeaker);
+                if (host != null)
+                {
+                    cardView.Show(host.displayName, menuText, host.normal, host.blink, null);
+                    cardView.SetCardColor(host.cardColor);
+                }
+                else
+                {
+                    cardView.Show(menuName, menuText, menuScene, null, null);
+                    cardView.SetCardColor(menuCardColor);
+                }
             }
             if (swipe != null) { swipe.SetAnswers(menuYes, menuNo); swipe.InputEnabled = true; }
             if (weekText != null) weekText.text = "";
             SetupHint();
+            mainMenu.Show(); // en sonda: kart ve ipuçları kurulduktan sonra menü onları gizler
         }
 
         /// <summary>Destedeki bütün karakterler (galeri için), tekrarsız.</summary>
@@ -900,6 +965,7 @@ namespace MuhtarBey
             Inventory.ResetAll();
             foreach (ItemType t in System.Enum.GetValues(typeof(ItemType))) PlayerPrefs.DeleteKey("MuhtarBey.EsyaAnlatildi." + t);
             PlayerPrefs.DeleteKey("MuhtarBey.Donem"); PlayerPrefs.DeleteKey("MuhtarBey.EnUzun");
+            Progress.ResetAll();
             foreach (var c in AllCharacters()) if (c != null) PlayerPrefs.DeleteKey("MuhtarBey.Tanisildi." + c.displayName);
             PlayerPrefs.Save();
             Debug.Log("[Muhtar Bey] İlk açılış sıfırlandı. Play'e basınca tanıtım kartları gelir.");
@@ -933,6 +999,8 @@ namespace MuhtarBey
         private void GameOver(Stat stat)
         {
             LogRun(stat);
+            lastEnding = (int)stat;
+            Progress.SeenEnding(lastEnding);
             Sfx.Play("oyun_bitti", 0.8f, 0f);
             Haptics.Heavy();
             if (newsToast != null) newsToast.Dismiss();

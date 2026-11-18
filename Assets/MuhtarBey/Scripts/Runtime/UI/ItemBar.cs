@@ -144,6 +144,13 @@ namespace MuhtarBey.UI
         }
 
         /// <summary>Kullanılan eşyanın yuvası kısa zıplar.</summary>
+        /// <summary>Eşyanın simgesi (menüdeki Eşyalar sayfası için).</summary>
+        public Sprite IconOf(ItemType t)
+        {
+            foreach (var s in slots) if (s != null && s.type == t && s.icon != null) return s.icon.sprite;
+            return null;
+        }
+
         public void Pulse(ItemType t)
         {
             foreach (var s in slots)

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba25a1f3d70117478edb648d7bdee77, type: 3}
+  m_Name: Kart_85
+  m_EditorClassIdentifier: Assembly-CSharp::MuhtarBey.CardData
+  character: {fileID: 11400000, guid: 67f897ef03926204c84cd142b511b9e2, type: 2}
+  text: "Reis, taksiciler muhtarl\u0131\u011F\u0131n \xF6n\xFCne park etsin. Gece m\xFC\u015Fteri buradan \xE7\u0131kar, sana da pay."
+  yes:
+    text: Park edin
+    effects:
+    - stat: 1
+      amount: 10
+    - stat: 2
+      amount: -10
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Kemal: \"Reis, durak gibi oldu buras\u0131. Gece kim gelse ilk senin kap\u0131n\u0131 \xE7al\u0131yor, haberin olsun.\""
+    resultAfterWeeks: 0
+    headline: 
+  no:
+    text: Yer yok Kemal
+    effects:
+    - stat: 0
+      amount: -5
+    - stat: 1
+      amount: -5
+    unlocks: {fileID: 0}
+    unlockAfterWeeks: 10
+    result: "Kemal: \"Yer yok dedin, biz de kar\u015F\u0131 kald\u0131r\u0131ma ge\xE7tik. \u015Eimdi de bakkal k\u0131z\u0131yor reis.\""
+    resultAfterWeeks: 0
+    headline: 
+  evre: 0
+  chainOnly: 0
+  oneTime: 0
+  minWeek: 0
+  weight: 5

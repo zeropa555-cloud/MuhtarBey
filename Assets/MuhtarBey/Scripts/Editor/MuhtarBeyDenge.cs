@@ -21,6 +21,7 @@ namespace MuhtarBey.EditorTools
         private Vector2 scroll;
         private List<Result> results = new List<Result>();
         private string realLog;
+        private int firsatWeek = 78;
 
         private enum Player { HepEvet, HepHayir, Rastgele, Dusunen, Usta }
         private static readonly string[] PlayerNames =
@@ -32,7 +33,7 @@ namespace MuhtarBey.EditorTools
         {
             public string name;
             public float mean; public int median;
-            public float year1, year2;
+            public float year1, year2, firsat;
             public int[] deaths = new int[4]; public int survived;
         }
 
@@ -43,7 +44,13 @@ namespace MuhtarBey.EditorTools
         {
             if (deck != null) return;
             var gm = Object.FindFirstObjectByType<GameManager>(FindObjectsInactive.Include);
-            if (gm != null) deck = new SerializedObject(gm).FindProperty("deck").objectReferenceValue as CardDeck;
+            if (gm != null)
+            {
+                var so = new SerializedObject(gm);
+                deck = so.FindProperty("deck").objectReferenceValue as CardDeck;
+                var fw = so.FindProperty("weeksForOpportunity"); if (fw != null) firsatWeek = fw.intValue;
+                var sv = so.FindProperty("startValue"); if (sv != null) startValue = sv.intValue;
+            }
             if (deck == null)
             {
                 var g = AssetDatabase.FindAssets("t:CardDeck").FirstOrDefault();
@@ -59,6 +66,7 @@ namespace MuhtarBey.EditorTools
             startValue = EditorGUILayout.IntSlider("Başlangıç değeri", startValue, 10, 90);
             withNazar = EditorGUILayout.Toggle("Nazar boncuğu var", withNazar);
             exaggeration = EditorGUILayout.Toggle("100'de Abartma (80'e iner)", exaggeration);
+            firsatWeek = EditorGUILayout.IntField("Fırsat haftası (GameManager)", firsatWeek);
 
             using (new EditorGUI.DisabledScope(deck == null))
                 if (GUILayout.Button("Simülasyonu Çalıştır", GUILayout.Height(32))) Run();
@@ -73,7 +81,7 @@ namespace MuhtarBey.EditorTools
                     EditorGUILayout.BeginVertical("box");
                     EditorGUILayout.LabelField(r.name, EditorStyles.boldLabel);
                     EditorGUILayout.LabelField($"Ortalama {r.mean:0} hafta · ortanca {r.median} hafta");
-                    EditorGUILayout.LabelField($"1 yılı geçen %{r.year1 * 100:0} · 2 yılı geçen %{r.year2 * 100:0}");
+                    EditorGUILayout.LabelField($"1 yılı geçen %{r.year1 * 100:0} · Fırsat'a ulaşan ({firsatWeek}. hafta) %{r.firsat * 100:0} · 2 yılı geçen %{r.year2 * 100:0}");
                     int total = r.deaths.Sum() + r.survived;
                     string d = string.Join(" · ", new[] { "Halk", "Kasa", "Belediye", "Huzur" }
                         .Select((n, i) => $"{n} %{100f * r.deaths[i] / Mathf.Max(1, total):0}"));
@@ -124,6 +132,7 @@ namespace MuhtarBey.EditorTools
                 res.median = weeks[weeks.Count / 2];
                 res.year1 = weeks.Count(x => x >= 52) / (float)weeks.Count;
                 res.year2 = weeks.Count(x => x >= 104) / (float)weeks.Count;
+                res.firsat = weeks.Count(x => x >= firsatWeek) / (float)weeks.Count;
                 results.Add(res);
             }
         }
@@ -201,7 +210,7 @@ namespace MuhtarBey.EditorTools
             foreach (var r in results)
             {
                 int total = r.deaths.Sum() + r.survived;
-                s.AppendLine($"{r.name}: ort {r.mean:0} hf, ortanca {r.median}, 1 yıl %{r.year1 * 100:0}, 2 yıl %{r.year2 * 100:0} | " +
+                s.AppendLine($"{r.name}: ort {r.mean:0} hf, ortanca {r.median}, 1 yıl %{r.year1 * 100:0}, Fırsat({firsatWeek}) %{r.firsat * 100:0}, 2 yıl %{r.year2 * 100:0} | " +
                              $"Halk %{100f * r.deaths[0] / total:0} Kasa %{100f * r.deaths[1] / total:0} Belediye %{100f * r.deaths[2] / total:0} Huzur %{100f * r.deaths[3] / total:0}");
             }
             return s.ToString();
