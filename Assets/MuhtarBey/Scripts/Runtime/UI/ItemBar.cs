@@ -69,9 +69,9 @@ namespace MuhtarBey.UI
             Slot slot = null; foreach (var s in slots) if (s != null && s.type == t) slot = s;
             popIcon.sprite = slot?.icon != null ? slot.icon.sprite : null;
             popIcon.color = n > 0 ? Color.white : new Color(1f, 1f, 1f, 0.45f);
-            popTitle.text = Inventory.Name(t);
-            popDesc.text = Inventory.Description(t);
-            popCount.text = n > 0 ? $"Elinde: {n}" : "Elinde yok. " + Inventory.HowToEarn;
+            popTitle.text = L.T(Inventory.Name(t));
+            popDesc.text = L.T(Inventory.Description(t));
+            popCount.text = L.T(n > 0 ? $"Elinde: {n}" : "Elinde yok. " + Inventory.HowToEarn);
             bool passive = t == ItemType.Nazar;
             popUse.gameObject.SetActive(n > 0 && !passive);
             Sfx.Play("tik", 0.6f);
@@ -139,7 +139,7 @@ namespace MuhtarBey.UI
             var img = r.gameObject.AddComponent<Image>(); img.color = bg;
             var b = r.gameObject.AddComponent<Button>(); b.targetGraphic = img;
             var t = NewText(r, "Yazi", font, 38f, fg, FontStyles.Bold, new Vector2(300f, 96f), Vector2.zero);
-            t.text = label;
+            t.text = L.T(label);
             return b;
         }
 

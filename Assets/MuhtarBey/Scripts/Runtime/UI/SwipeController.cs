@@ -77,8 +77,8 @@ namespace MuhtarBey.UI
         /// <summary>Oyun yöneticisi her yeni kartta çağırır.</summary>
         public void SetAnswers(string yes, string no)
         {
-            yesText = yes;
-            noText = no;
+            yesText = L.T(yes);
+            noText = L.T(no);
         }
 
         public void OnBeginDrag(PointerEventData e)

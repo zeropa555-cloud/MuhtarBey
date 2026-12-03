@@ -51,7 +51,7 @@ namespace MuhtarBey.UI
         {
             var t = Rect(parent, "Yazi").gameObject.AddComponent<TextMeshProUGUI>();
             if (font != null) t.font = font;
-            t.text = text; t.fontSize = size * S; t.color = color; t.fontStyle = style; t.alignment = align;
+            t.text = L.T(text); t.fontSize = size * S; t.color = color; t.fontStyle = style; t.alignment = align;
             t.raycastTarget = false; t.richText = true;
             t.textWrappingMode = TextWrappingModes.Normal;
             t.overflowMode = TextOverflowModes.Truncate;

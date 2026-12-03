@@ -85,10 +85,10 @@ namespace MuhtarBey.UI
 
         public void Show(string characterName, string body, Sprite portraitSprite, Sprite blinkSprite = null, Sprite glanceSprite = null)
         {
-            if (nameText != null) nameText.text = characterName;
+            if (nameText != null) nameText.text = L.T(characterName);
             if (bodyText != null)
             {
-                bodyText.text = body;
+                bodyText.text = L.T(body);
                 bodyText.fontStyle = FontStyles.Normal;
             }
             if (portrait != null)
@@ -192,7 +192,7 @@ namespace MuhtarBey.UI
         {
             if (answerBanner == null) return;
             answerBanner.SetActive(true);
-            if (answerText != null) answerText.text = text;
+            if (answerText != null) answerText.text = L.T(text);
         }
 
         public void HideAnswer()

@@ -20,7 +20,7 @@ MonoBehaviour:
     - stat: 0
       amount: 5
     - stat: 1
-      amount: -10
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Muhtar\u0131m, senin masada biri uyuyakalm\u0131\u015F. Ciddiyim, final haftas\u0131 ya.\""

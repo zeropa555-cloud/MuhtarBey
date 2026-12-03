@@ -32,7 +32,7 @@ MonoBehaviour:
     - stat: 0
       amount: 10
     - stat: 2
-      amount: -15
+      amount: -10
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ece: \"Baz gitti, \xE7ekim de gitti muhtar\u0131m. Mahalle \u015Fimdi sokakta telefon sall\u0131yor.\""

@@ -1,0 +1,781 @@
+# Muhtar Bey · İngilizce çeviri. Biçim: Türkçe [TAB] İngilizce. \n = yeni satır. {0} {1} = kalıp (sayı/isim yerinde kalır).
+# Türkçe metni değiştirirsen buradaki satırı da güncelle, yoksa o yazı Türkçe görünür.
+# kart1
+Kapımda altı kedi var evladım, altısı da bana bakıyor. Bir çuval mama alsak ya?	Six cats at my door, dear, and all six look at me. Shall we buy them a sack of food?
+Alalım teyzem	Let's, auntie
+Ayşe Teyze: "Evladım, kedilere isim koydum. Sarmanın adı Muhtar, sana benziyor."	Ayşe Teyze: "Dear, I named the cats. The tabby is called Muhtar. He looks like you."
+Belediye baksın	City Hall's job
+Rasim: "Aramızda kalsın, Ayşe Teyze seni görünce karşı kaldırıma geçiyormuş."	Rasim: "Between us, Ayşe Teyze crosses the street when she sees you now."
+# kart2
+Mama haberi yayılmış evladım. Kedi geldi, akrabası geldi, şimdi köpek de geldi!	Word about the cat food got out, dear. Cats came, their cousins came, now a dog came too!
+Barınak kuralım	Build a shelter
+Ayşe Teyze: "Barınağa isim lazımmış evladım. 'Muhtar Bey Yuvası' dedim, beğendiler."	Ayşe Teyze: "The shelter needed a name, dear. I said 'Muhtar Bey's Nest.' They loved it."
+Belediyeyi ararım	I'll call City Hall
+Rasim: "Belediye kedileri toplamaya geldi. Ayşe Teyze arabanın önüne yattı."	Rasim: "City Hall came to collect the cats. Ayşe Teyze lay down in front of the van."
+# kart3
+Üst kattaki gelin yine halı silkeliyor ya! Çamaşırı yeni astım, hepsi toz oldu.	The bride upstairs is shaking out her rug again! I just hung my laundry, it's all dust now.
+Ben konuşurum	I'll talk to her
+Ayşe Teyze: "Gelinle konuştun ya, şimdi halıyı benim tarafa silkeliyor. Bilerek!"	Ayşe Teyze: "You talked to her, and now she shakes the rug on my side. On purpose!"
+Komşu bunlar teyze	They're neighbors
+Ayşe Teyze: "Komşuymuş! Ben de onların kapısında kilim silkeledim, komşuyuz ya."	Ayşe Teyze: "Neighbors, he says! So I shook my kilim at their door. We're neighbors, right?"
+# kart4
+Torunum tıbbı kazandı, tıbbı! Muhtarlığa bir pankart assak, bütün mahalle görse.	My grandson got into medical school, medical! Let's hang a banner on the office for all to see.
+Asalım, maşallah	Hang it, bless him
+Cemil: "Muhtarım, pankartı görünce üç teyze daha geldi. Herkesin torunu tıp okuyor."	Cemil: "Muhtar, three more aunties came after the banner. Everyone's grandson studies medicine."
+Her toruna mı?	For every grandson?
+Ayşe Teyze: "Pankartı kendi balkonuma astım evladım. Seninkinden büyük oldu."	Ayşe Teyze: "I hung the banner on my own balcony, dear. It came out bigger than yours."
+# kart5
+Parka site yapıyorlarmış, doğru mu? Bizim torunlar nerede oynayacak şimdi?	They're building flats on the park, is it true? Where will our grandkids play now?
+Sitede park var	The flats have a park
+Ayşe Teyze: "Sitenin parkı varmış ama kartlı giriş. Torunlar telin arkasından bakıyor."	Ayşe Teyze: "The flats do have a park. Keycard only. The kids watch it through the fence."
+Site güzel olacak	It'll be lovely
+Veletler: "Abi site güzel oldu, bekçisi de var. Bizi kovalıyor ama, yemin ederiz."	Veletler: "Mister, the flats are nice, there's a guard too. He chases us though, we swear."
+# kart6
+Bunu bugün imzalamanız lazım, yukarısı tepemde. Okumayın, standart şeyler.	You need to sign this today, the higher-ups are on my back. Don't read it, standard stuff.
+Ver imzalayayım	Give, I'll sign
+Serkan Bey: "Teşekkürler. Siz hiç merak etmeyin, yakında anlarsınız zaten."	Serkan Bey: "Thank you. Don't you worry, you'll understand soon enough."
+Önce okurum	I'll read it first
+Serkan Bey: "Okudunuz demek. Peki. Bir daha sizden evrak istemeyeceğim."	Serkan Bey: "So you read it. Fine. I won't bring you papers again."
+# kart7
+Para çıktı ama ya park ya yol, ikisine yetmiyor. Yarına kadar söylemeniz lazım.	The money came through, but it's either a park or a road. Not both. I need an answer by tomorrow.
+Park olsun	A park
+Veletler: "Abi parkı açtılar ama kaydırak çok kısa. Yine de sağ ol abi."	Veletler: "Mister, they opened the park, but the slide is way too short. Thanks anyway."
+Yol olsun	A road
+Ayşe Teyze: "Yol yapıldı evladım, arabalar uçarak geçiyor. Kedileri içeri aldım."	Ayşe Teyze: "They built the road, dear. Cars fly past now. I took the cats inside."
+# kart8
+Başkan cumartesi geliyor, meydan boş kalmasın. Siz bir otuz kişi toplarsınız artık.	The Mayor is coming Saturday, the square can't be empty. Round up thirty people or so.
+Toplarım	I'll gather them
+Rasim: "Aramızda kalsın muhtarım, kalabalığın yarısı pilav için gelmiş."	Rasim: "Between us, boss, half the crowd came for the free pilaf."
+Kimse gelmez	Nobody will come
+Serkan Bey: "Başkan boş meydanda konuştu. Fotoğrafta sadece Hasan Abi var, haberiniz olsun."	Serkan Bey: "The Mayor spoke to an empty square. Only Hasan Abi is in the photo. Just so you know."
+# kart9
+3 numara altı aydır aidat vermiyor muhtarım. Asansöre adını yazsam, utanır belki?	Number 3 hasn't paid dues in six months, boss. If I post his name in the lift, maybe he'll be ashamed?
+Yapıştır Rasim	Post it, Rasim
+Rasim: "Asansördeki kâğıdın altına biri 'Ben de ödemiyorum' yazmış muhtarım."	Rasim: "Under the note in the lift someone wrote 'I don't pay either,' boss."
+Ayıp olur Rasim	That's rude, Rasim
+Rasim: "3 numara teşekkür etti muhtarım. Aidatı yine vermedi ama, kibarca."	Rasim: "Number 3 thanked you, boss. Still didn't pay. But very politely."
+# kart10
+Hani imzaladığın kâğıt vardı ya? Baz istasyonuymuş! Adamlar çatıda şu an.	Remember that paper you signed? It was a cell tower! The guys are on the roof right now.
+Kurulsun, çekmiyor	Let it be, no signal
+Rasim: "Çatıda artık full çekiyor muhtarım. Akşam dizimi orada izliyorum, kimseye deme."	Rasim: "Full bars on the roof now, boss. I watch my soap up there at night. Don't tell anyone."
+Sökün şunu	Take it down
+Ece: "Baz gitti, çekim de gitti muhtarım. Mahalle şimdi sokakta telefon sallıyor."	Ece: "The tower's gone, and so is the signal. The whole street is waving phones in the air now."
+# kart11
+Dün gece 5 numara elinde bavulla çıktı. Bir çay parası, gerisini anlatırım.	Number 5 left last night with a suitcase. Tea money, and I'll tell you the rest.
+Al, anlat	Here, spill it
+Rasim: "Bavulda ne vardı biliyor musun? Otel çarşafı. Gerisi haftaya, çay paran hazır olsun."	Rasim: "Know what was in the suitcase? Hotel sheets. Rest next week. Have the tea money ready."
+Dedikodu yapma	No gossip
+Rasim: "Peki muhtarım, susuyorum. Ama Ayşe Teyze'ye anlattım, o sana anlatır."	Rasim: "Fine, boss, my lips are sealed. But I told Ayşe Teyze. She'll tell you."
+# kart12
+5 numara evi turiste vermiş. Gece ikide merdivende bavul tıkırtısı, bıktık.	Number 5 rents his flat to tourists. Suitcases rattling on the stairs at 2 a.m., we're sick of it.
+Belediyeye bildir	Report to City Hall
+Rasim: "5 numaraya ceza gelmiş. Adam şimdi seni turistlere kötülüyor, İngilizce."	Rasim: "Number 5 got fined. Now he badmouths you to the tourists. In English."
+Adam ekmek yiyor	He's earning a living
+Ayşe Teyze: "Gece yine bavul sesi evladım. Bir İtalyan kapımı çaldı, yol sordu."	Ayşe Teyze: "Suitcases again last night, dear. An Italian knocked on my door asking for directions."
+# kart13
+Yine biri kapının önüne park etmiş, müşteri giremiyor. Şuraya bir levha assak?	Someone parked in front of my shop again, customers can't get in. Let's put up a sign?
+As levhayı	Put up the sign
+Rasim: "Aramızda kalsın, levhanın önüne park eden ilk araba Cemil'in kamyoneti."	Rasim: "Between us, the first car parked in front of the sign was Cemil's own van."
+Yol herkesin Cemil	Road's for all, Cemil
+Cemil: "Muhtarım, veresiye defterindeki sayfanı kapattım. Kalın kalemle."	Cemil: "Muhtar, I closed your page in my tab book. With a thick pen."
+# kart14
+Cumartesi pazar kuralım diyorum. Tezgâh başı üç kuruş alırız, kasa güler.	Let's set up a market on Saturday. Three coins a stall, and the treasury smiles.
+Kuralım	Let's do it
+Hasan Abi: "Abi cumartesi sokaktan ne araba geçiyor ne kedi. Çaycı bile geçemedi!"	Hasan Abi: "Brother, on Saturday not a car or a cat got through the street. Not even the tea boy!"
+Sokak dar Cemil	Street's too narrow
+Cemil: "Pazar olmadı, tamam. Ama ekmeği yarım saat geç getiriyorum artık, haberin olsun."	Cemil: "No market, fine. But the bread comes half an hour late from now on. Just so you know."
+# kart15
+Muhtarım, çay borcun defterde iki sayfa oldu. Ya öde ya camına benim reklamı as.	Muhtar, your tea tab is two pages long. Either pay up or hang my ad in your window.
+Borcu öderim	I'll pay the tab
+Cemil: "Borç kapandı muhtarım. Yeni defter açtım, ilk sayfaya yine seni yazdım."	Cemil: "Tab's closed, Muhtar. I opened a new book. Your name is on page one again."
+Reklamı asarım	I'll hang the ad
+Hasan Abi: "Abi muhtarlığın camında 'Cemil'in ekmeği taze' yazıyor. Burası bakkal mı?"	Hasan Abi: "Brother, the office window says 'Cemil's bread is fresh.' Is this a grocery now?"
+# kart16
+Akşamları muhtarlık boş boş duruyor ya. Gelip ders çalışsak? Çayı ben getiririm.	The office sits empty in the evenings. Can we come study there? I'll bring the tea.
+Olur, ışık senden	Sure, lights on you
+Ece: "Muhtarım, senin masada biri uyuyakalmış. Ciddiyim, final haftası ya."	Ece: "Muhtar, someone fell asleep at your desk. Seriously, it's finals week."
+Burası muhtarlık	This is an office
+Ece: "Peki muhtarım, kahvede çalışıyoruz. Tavla sesinden kimse bir şey okuyamıyor."	Ece: "Fine, we study at the teahouse. Nobody can read a word over the backgammon."
+# kart17
+Mahallenin Instagram'ını açtım, iki bin takipçi oldu bile! Reklam alsak mı?	I opened the neighborhood's Instagram, two thousand followers already! Should we take ads?
+Alalım	Let's take ads
+Ece: "İlk reklam geldi muhtarım. Cemil'in ekmeği. Ödemeyi de ekmekle yapacakmış."	Ece: "First ad is in, Muhtar. Cemil's bread. He's paying in bread."
+Hesap mahallenin	It's the people's
+Ece: "Reklamsız devam. Haftanın en çok beğenilen paylaşımı: Ayşe Teyze'nin kedisi."	Ece: "No ads. Most liked post of the week: Ayşe Teyze's cat."
+# kart18
+Turgut'un reklamını koyduk ya, yorumlar karıştı. Herkes birbirine giriyor.	Remember Turgut's ad we posted? The comments blew up. Everyone's at each other's throats.
+Kaldır	Take it down
+Turgut: "Reklamımı kaldırmışsın muhtarım. Kırıldım ama bir çay içer barışırız."	Turgut: "You took my ad down, Muhtar. I'm hurt, but a tea will patch it up."
+Para paradır	Money is money
+Ece: "Yorumlarda biri 'muhtar satıldı' yazmış, 300 beğeni almış. Ciddiyim, silmedim."	Ece: "Someone commented 'the muhtar sold out.' 300 likes. Seriously, I didn't delete it."
+# kart19
+Abi cumartesi derbi var! Kahvenin önüne dev ekran kursak, bütün mahalle gelir.	Brother, derby on Saturday! Let's put a big screen outside the teahouse, the whole street will come.
+Kur, ses kısık	Do it, keep it down
+Ayşe Teyze: "Evladım, sabaha kadar korna çaldılar! Kim kazandı, onu söyleyen yok."	Ayşe Teyze: "Dear, they honked until morning! Nobody even told me who won."
+Evde izlesinler	Watch it at home
+Hasan Abi: "Abi maçı benim telefondan izledik. 40 kişi, tek ekran, vallahi."	Hasan Abi: "Brother, we watched it on my phone. 40 people, one screen, I swear."
+# kart20
+Abi kahvede tavla turnuvası yapalım diyorum. Kazanana da muhtarlıktan kupa, ne dersin?	Brother, let's do a backgammon tournament at the teahouse. A trophy from the office for the winner?
+Kupa benden	Trophy's on me
+Hasan Abi: "Abi kupayı Ayşe Teyze aldı! Kedilere su kabı yapmış, vallahi."	Hasan Abi: "Brother, Ayşe Teyze won the trophy! She turned it into a water bowl for the cats."
+Kumar kokuyor	Smells like gambling
+Hasan Abi: "Abi turnuva yok ama her akşam maç var. Kaybeden çay ısmarlıyor, o kadar."	Hasan Abi: "No tournament, but there's a match every night. Loser buys the tea, that's all."
+# kart21
+Abi cam kendi kırıldı, yemin ederiz! Top yanından geçti sadece. Sen ödesen?	Mister, the window broke by itself, we swear! The ball just went past it. Can you pay?
+Öderim, son kez	I'll pay, last time
+Veletler: "Abi sağ ol! Yeni cam çok sağlam, top sekti. Denedik yani."	Veletler: "Thanks, Mister! The new glass is super strong, the ball bounced off. We checked."
+Babanız ödesin	Your dad pays
+Rasim: "Veletlerin babası geldi, 'cam zaten çatlaktı' diyor. O da yemin ediyor."	Rasim: "The kids' father came by. Says the glass was cracked already. He swears too."
+# kart22
+Abi boş arsaya kale diksek? Annemiz zaten akşama kadar eve gelmeyin diyor.	Mister, can we put goals on the empty lot? Our mom says don't come home till dinner anyway.
+Dikelim	Put them up
+Ayşe Teyze: "Evladım, kale tam penceremin karşısında. Her gol benim cama geliyor."	Ayşe Teyze: "Dear, the goal is right across from my window. Every shot hits my glass."
+Arsa Turgut'un	Lot is Turgut's
+Turgut: "Arsamı korumuşsun muhtarım. Bunu unutmam, sana ileride bir şey olur."	Turgut: "You protected my lot, Muhtar. I won't forget it. Something nice will come your way."
+# kart23
+Abi okulun bahçesi yazın kilitli. Bir açtırsan, söz sokakta top oynamayız!	Mister, the school yard is locked all summer. Get it opened and we promise no more ball in the street!
+Açtırırım	I'll get it opened
+Ayşe Teyze: "Evladım, veletler okula gitti, sokak bomboş. Canım sıkılıyor şimdi."	Ayşe Teyze: "Dear, the kids went to the school yard, the street is empty. Now I'm bored."
+Kural kural	Rules are rules
+Rasim: "Veletler okul duvarından atlamış. 'Kural kural' dedin ya, onlar 'duvar duvar' diyor."	Rasim: "The kids jumped the school wall. You said rules are rules, they say walls are walls."
+# kart24
+Muhtarım şu park boşa duruyor ya. Bir site yapalım, adını da sen koy, olur mu?	Muhtar, that park just sits there. Let's build flats, and you name them. Deal?
+Anlaştık	Deal
+Ece: "Muhtarım, parkın yerinde 'Muhtar Bey Konakları' yazıyor. Ciddiyim, adın tabelada."	Ece: "Muhtar, the park now has a sign: 'Muhtar Bey Residences.' Seriously, your name's on it."
+Park kalsın	The park stays
+Turgut: "Peki muhtarım, park kalsın. Karşı mahallenin muhtarı daha anlayışlıymış ama."	Turgut: "Fine, Muhtar, the park stays. The muhtar next door was more understanding, though."
+# kart25
+Eski apartmanı yıkıp yapıyoruz. Üç ay biraz ses olur, ama sana da bir daire ayırdım.	We're tearing down the old building and rebuilding. Three months of noise, but I saved a flat for you.
+Daireyi alırım	I'll take the flat
+Hanım: "Daire bu mu? Maket? Maketi salona mı koyayım şimdi?"	Hanım: "This is the flat? A model? Should I put the model in the living room now?"
+Gürültü olmaz	No noise
+İmam Efendi: "Mahalle huzurlu Muhtar Bey. Yalnız eski apartmanın tavanı akıyormuş."	İmam Efendi: "The street is peaceful, Muhtar Bey. Though the old building's ceiling is leaking."
+# kart26
+Muhtar Bey, ihtiyacı olan aileler için bir kermes yapsak? Hanımlar börek açar.	Muhtar Bey, shall we hold a charity bazaar for families in need? The ladies will make börek.
+Yapalım	Let's do it
+İmam Efendi: "Kermes hayırlı oldu Muhtar Bey. Börekleri Hasan Efendi kahveye taşımış ama."	İmam Efendi: "The bazaar was a blessing, Muhtar Bey. Though Hasan carried the börek off to the teahouse."
+Bu ay olmaz	Not this month
+Ayşe Teyze: "Kermes yokmuş evladım. Ben yine börek açtım, kapı kapı dağıtıyorum."	Ayşe Teyze: "No bazaar, they say. I made börek anyway, dear. I'm handing it out door to door."
+# kart27
+Muhtar Bey, belediye avludaki çınarı kesecekmiş. Yüz yıllık ağaç, yazık değil mi?	Muhtar Bey, City Hall wants to cut the plane tree in the courtyard. A hundred years old. Isn't it a shame?
+Kurtaralım	Let's save it
+Ece: "Çınar kurtuldu! Fotoğrafı paylaştım, beş bin beğeni. Belediye beğenmedi ama."	Ece: "The tree is saved! I posted a photo, five thousand likes. City Hall didn't like it though."
+Belediye bilir	City Hall knows
+İmam Efendi: "Çınar kesildi Muhtar Bey. Avluda gölge kalmadı, cemaat de dağıldı."	İmam Efendi: "The tree was cut, Muhtar Bey. No shade left in the courtyard, and the congregation scattered."
+# kart28
+Yine mi mahalle? Akşam annemler geliyor, sen de evdesin. Bu sefer tartışmıyorum.	The neighborhood again? My parents come tonight, and you'll be home. I'm not arguing this time.
+Tamam, evdeyim	Fine, I'll be home
+Hanım: "Annem sofrada 'Çok değişmişsin' dedi. Övdü mü, ben de anlamadım."	Hanım: "At dinner my mother said 'you've changed a lot.' Was that a compliment? I couldn't tell."
+Mahalle bekler	The street awaits
+Hanım: "Annem 'damat yine yok' dedi. Ben de 'muhtarlık' dedim. İnanmadı."	Hanım: "Mother said 'no son-in-law again.' I said 'muhtar duty.' She didn't believe me."
+# kart29
+Bir kere de tatile gidelim ya. Bir hafta, telefon kapalı, muhtarlık kapalı.	For once, let's take a holiday. One week, phones off, office closed.
+Gidelim hanım	Let's go, dear
+Rasim: "Sen yokken kapıya biri 'Muhtar kaçtı' yazmış. Sildim, aramızda kalsın."	Rasim: "While you were away someone wrote 'The muhtar ran off' on the door. I wiped it. Between us."
+Seneye söz	Next year, promise
+Hanım: "Seneye dedin, takvime yazdım. Kırmızı kalemle. Altını iki kere çizdim."	Hanım: "You said next year. I wrote it on the calendar. In red. Underlined twice."
+# kart30
+Seneye demiştin, seneye geldi. Bavullar kapıda, biletleri de aldım. Hadi bakalım.	You said next year. Well, next year is here. Bags are at the door, tickets bought. Come on.
+Gidiyoruz	We're going
+Rasim: "Sen tatildeyken muhtarlığa ben baktım muhtarım. Çay parası sende kaldı."	Rasim: "I minded the office while you were away, boss. You still owe me tea money."
+Bir sene daha	One more year
+Hanım: "Bavulları açmadım. Kapının önünde duruyorlar. Bir sene daha duracaklar."	Hanım: "I didn't unpack. The bags stay by the door. For one more year."
+# kart31
+Abi kahvenin önüne iki masa daha atsam? Belediye ceza keser ama sen bir laf edersen...	Brother, can I put two more tables outside the teahouse? City Hall will fine me, but if you put in a word...
+At masaları	Put the tables out
+Serkan Bey: "Kaldırımda yürüyen kalmamış diyorlar Muhtar Bey. Bilginiz olsun."	Serkan Bey: "They say nobody can walk the sidewalk anymore, Muhtar Bey. For your information."
+Kaldırım yayanın	Sidewalk's for feet
+Hasan Abi: "Abi masaları içeri aldım. Kahve dolmuş gibi oldu, çay elden ele gidiyor."	Hasan Abi: "Brother, I took the tables inside. It's packed like a minibus, tea passes hand to hand."
+# kart32
+Muhtarım, kütüphane kapandı ya. Muhtarlığın arkasına bir kitap dolabı koysak?	Muhtar, the library closed. Can we put a bookshelf behind the office?
+Koyalım	Let's do it
+Ayşe Teyze: "Evladım dolaba yemek tarifi defterimi koydum. En çok o okunuyor."	Ayşe Teyze: "Dear, I put my recipe notebook on the shelf. It's the most read book there."
+Yer yok Ece	No room, Ece
+Ece: "Kitapları kahveye koyduk. Hasan Abi ikisini tavla kutusunun altına sıkıştırmış."	Ece: "We put the books in the teahouse. Hasan Abi wedged two under the backgammon box."
+# kart33
+Gece biri camıma 'veresiye yok' yazmış! Muhtarlıktan bir kamera taksak şuraya?	Someone wrote 'no credit' on my window last night! Can the office put a camera up here?
+Takalım	Put one up
+Rasim: "Kamera geldi muhtarım. İlk hafta tek kaydettiği şey Ayşe Teyze'nin kedileri."	Rasim: "The camera is up, boss. First week it only recorded Ayşe Teyze's cats."
+Sil geç Cemil	Wipe it, Cemil
+Cemil: "Sildim. Ertesi sabah biri altına 'doğru' yazmış."	Cemil: "I wiped it. Next morning someone wrote 'true' under it."
+# kart34
+Belediye mahalleye çöp konteyneri veriyor. Yalnız nereye koyacağınızı siz söyleyeceksiniz.	City Hall is giving the neighborhood a dumpster. But you have to say where it goes.
+Muhtarlığın önüne	Outside the office
+Hanım: "Muhtarlığın önü çöplük oldu, koku eve kadar geliyor. Bir de sen geliyorsun."	Hanım: "The office front is a dump now, the smell reaches home. And then you come home too."
+İstemiyoruz	We don't want it
+Serkan Bey: "Konteynerleri karşı mahalleye verdik. Muhtarları çok teşekkür etti."	Serkan Bey: "We gave the dumpsters to the next neighborhood. Their muhtar was very grateful."
+# kart35
+Karşı mahallede asansör yaptım, buraya da yapalım. Sana bedava, kalanlar öder.	I built a lift in the next neighborhood, let's do one here too. Free for you, the rest pay.
+Kabul	Deal
+Rasim: "Asansör çalışıyor ama ara ara iki kat arasında duruyor. Turgut 'özellik' diyor."	Rasim: "The lift works, but now and then it stops between floors. Turgut calls it a 'feature.'"
+Herkes ödemez	Not everyone pays
+Turgut: "Peki muhtarım. Merdiven de spor, ben hep derim."	Turgut: "Fine, Muhtar. Stairs are exercise too, I always say."
+# kart36
+Abi sokakta bisiklet yarışı yapalım mı? Ödül de senden, bir dondurma yeter!	Mister, can we do a bike race in the street? The prize is on you, one ice cream is enough!
+Yapın, yavaş	Go, but slowly
+Ayşe Teyze: "Evladım yarışı benim kedi kazandı. Önlerinden geçti, herkes durdu."	Ayşe Teyze: "Dear, my cat won the race. She walked in front of them and everyone stopped."
+Sokak pist değil	Street's no racetrack
+Veletler: "Abi yarışı karşı sokakta yaptık. Dondurmayı onların muhtarı aldı."	Veletler: "Mister, we raced on the next street. Their muhtar bought the ice cream."
+# kart37
+Gelinim torunları bana bırakıp tatile gitti. Bir saat muhtarlıkta dursalar olur mu?	My daughter-in-law left the grandkids with me and went on holiday. Can they stay at the office an hour?
+Dursunlar	Let them stay
+Rasim: "Torunlar muhtarlığın mührüyle bütün duvarları damgalamış muhtarım."	Rasim: "The grandkids stamped every wall with the official seal, boss."
+Burası kreş değil	This isn't a nursery
+Ayşe Teyze: "Torunlar bende kaldı evladım. Kediler balkona taşındı."	Ayşe Teyze: "The grandkids stayed with me, dear. The cats moved to the balcony."
+# kart38
+Abi mahalleden biri piyango vurmuş diyorlar! Kahvede herkes birbirine bakıyor.	Brother, they say someone in the neighborhood won the lottery! Everyone at the teahouse is eyeing each other.
+Bağış isteriz	We'll ask a donation
+Hasan Abi: "Abi piyangocu belli oldu, Rasim! Bağış dedin, iki gündür kahveye uğramıyor."	Hasan Abi: "Brother, we know who won. Rasim! You said donation, he hasn't come by in two days."
+Bize ne abi	None of our business
+Hasan Abi: "Abi kimse söylemiyor ama Rasim'in ayağında yeni ayakkabı var."	Hasan Abi: "Brother, nobody says a word, but Rasim has new shoes."
+# kart39
+Duymuşsundur muhtarım... Bağış yaparım ama adım bir yerde yazsın. Tabela falan.	You must have heard, boss... I'll donate, but my name has to be written somewhere. A sign or something.
+Tabelası benden	Sign's on me
+Ece: "Tabelada 'Hayırsever Rasim Efendi' yazıyor. Altına biri 'kapıcı' eklemiş."	Ece: "The sign says 'Benefactor Rasim Efendi.' Someone added 'doorman' under it."
+Bağış gizli olur	Donations are quiet
+Rasim: "Adım geçmesin dedin, peki. Ama Ayşe Teyze'ye söyledim, herkes biliyor."	Rasim: "You said keep my name out, fine. But I told Ayşe Teyze. Everyone knows."
+# kart40
+Muhtar Bey, caminin önüne bir bank koysak? Yaşlılarımız yolda bir soluklansın.	Muhtar Bey, shall we put a bench outside the mosque? So our elders can catch their breath.
+Koyalım	Let's do it
+Hasan Abi: "Abi emekliler banka oturuyor, kahveye gelmiyorlar. Çayı oraya taşıyorum."	Hasan Abi: "Brother, the retirees sit on the bench and skip the teahouse. I carry the tea out to them now."
+Bütçe yok	No budget
+İmam Efendi: "Yaşlılar cami basamağına oturuyor Muhtar Bey. Hayırlısı."	İmam Efendi: "The elders sit on the mosque steps, Muhtar Bey. God knows best."
+# kart41
+Komşunun kızı evleniyor, düğünde muhtar olarak sen konuşacakmışsın. Takımını ütüledim.	The neighbor's daughter is getting married, and you're giving the muhtar's speech. I ironed your suit.
+Konuşurum	I'll speak
+Hanım: "Güzel konuştun ama damadın adını iki kere yanlış söyledin. Gelin güldü en azından."	Hanım: "Nice speech, but you got the groom's name wrong twice. At least the bride laughed."
+Ben konuşamam	I can't do speeches
+Hanım: "Takım dolapta kaldı. Annem 'yine mi giymedi' dedi."	Hanım: "The suit stayed in the wardrobe. Mother said 'he didn't wear it again?'"
+# kart42
+Başkan mahalle anketi istiyor. 'Memnun' yazsanız yeter, uzatmayalım.	The Mayor wants a neighborhood survey. Just write 'satisfied,' let's not drag it out.
+Memnun yazarım	I'll write satisfied
+Ece: "Ankette mahalle yüzde yüz memnun çıkmış. Ben de memnunmuşum, haberim yok."	Ece: "The survey says the street is 100% satisfied. Apparently I'm satisfied too. News to me."
+Ne görürsem o	I'll write the truth
+Serkan Bey: "Anket başkanın masasında. Yüzü bir değişti, haberiniz olsun."	Serkan Bey: "The survey is on the Mayor's desk. His face changed. Just so you know."
+# kart43
+Mahalle WhatsApp grubu açtım. Ayşe Teyze sabah altıda günaydın resmi atıyor.	I opened a neighborhood WhatsApp group. Ayşe Teyze posts 'good morning' pictures at six a.m.
+Kural koy Ece	Set some rules, Ece
+Ayşe Teyze: "Evladım gruptan çıkardılar. Ben de sabah altıda kapıları çalıp günaydın diyorum."	Ayşe Teyze: "Dear, they kicked me out of the group. So now I knock on doors at six and say good morning."
+Atsın, mutlu	Let her, she's happy
+Ece: "Grup 300 kişi oldu. Yarısı günaydın, yarısı 'bu araba kimin'."	Ece: "The group has 300 people now. Half say good morning, half ask 'whose car is this.'"
+# kart44
+Köşeye zincir market açılıyor muhtarım. Beni bitirirler. Bir şey yapamaz mısın?	A chain store is opening on the corner, Muhtar. They'll finish me. Can't you do something?
+Dilekçe veririm	I'll file a petition
+Cemil: "Market yine de açıldı. Ama mahalle veresiyeye hâlâ bana geliyor."	Cemil: "The store opened anyway. But the street still comes to me for credit."
+Rekabet güzeldir	Competition is good
+Cemil: "Market açıldı. Ben de karşısına 'Burada veresiye var' yazdım."	Cemil: "The store opened. So I put up a sign across from it: 'Credit available here.'"
+# kart45
+Abi maçtan sonra gençler meydanda havai fişek atmak istiyor. Bir kere, söz veriyorlar.	Brother, the youngsters want fireworks in the square after the match. Just once, they promise.
+Bir kere	Just once
+Rasim: "Fişek Ayşe Teyze'nin balkonuna düştü. Teyze kediyle birlikte sokağa indi."	Rasim: "A firework landed on Ayşe Teyze's balcony. She ran down to the street holding her cat."
+Yasak abi	Not allowed
+Hasan Abi: "Abi fişek yok dedin, gençler tencere çaldı. Daha çok ses çıktı."	Hasan Abi: "Brother, you said no fireworks, so they banged pots. Even louder."
+# kart46
+Kedilerin aşı zamanı gelmiş evladım. Veterineri muhtarlığa çağırsak, herkes getirir.	It's time for the cats' vaccines, dear. If we invite the vet to the office, everyone will bring theirs.
+Çağıralım	Let's invite him
+Ayşe Teyze: "Veteriner geldi, kırk kedi aşılandı. Biri hâlâ senin masanın altında."	Ayşe Teyze: "The vet came, forty cats vaccinated. One is still under your desk."
+Belediye aşılasın	City Hall can do it
+Ayşe Teyze: "Belediye iki ay sonra gelecekmiş. Kediler o zamana kadar seni bekliyor."	Ayşe Teyze: "City Hall will come in two months. The cats are waiting for you till then."
+# kart47
+Abi muhtarlığın duvarını boyayalım mı? Resim yaparız, sen de olursun içinde!	Mister, can we paint the office wall? We'll do a mural, and you'll be in it!
+Boyayın	Paint away
+Rasim: "Duvardaki resim bitti. Sen diyorlar ama bıyık Hasan Abi'nin."	Rasim: "The mural is done. They say it's you, but the mustache is Hasan Abi's."
+Duvar temiz kalsın	Keep the wall clean
+Veletler: "Abi duvarı boyamadık. Senin arabayı boyadık ama, toz tutmasın diye."	Veletler: "Mister, we didn't paint the wall. We painted your car though, so it won't get dusty."
+# kart48
+Muhtar Bey, kış geliyor. Yalnız yaşayan yaşlılarımıza odun kömür toplasak?	Muhtar Bey, winter is coming. Shall we gather firewood and coal for our elders who live alone?
+Toplayalım	Let's gather some
+Cemil: "Kömürleri ben taşıdım muhtarım, dükkân kapalı kaldı. Sevap hanesine yazıyorum."	Cemil: "I carried the coal, Muhtar, the shop stayed closed. I'm writing it in the good deeds column."
+Belediye yardım eder	City Hall will help
+İmam Efendi: "Belediyeden kimse gelmedi. Cemaat kendi topladı, sizi de sordular."	İmam Efendi: "Nobody came from City Hall. The congregation gathered it themselves. They asked about you."
+# kart49
+Belediyenin 'en temiz sokak' yarışması var, ödüllü. Katılırsanız denetim gelir.	City Hall has a 'cleanest street' contest, with a prize. If you enter, inspectors will come.
+Katılalım	Let's enter
+Hasan Abi: "Abi denetim geldi, en temiz yer kahve çıktı. Masaları ilk kez sildim."	Hasan Abi: "Brother, the inspectors came. Cleanest spot was the teahouse. I wiped the tables for the first time."
+Biz zaten temiziz	We're clean already
+Serkan Bey: "Karşı mahalle kazandı. Ödül bir çöp kovası, haberiniz olsun."	Serkan Bey: "The next neighborhood won. The prize is a trash can, just so you know."
+# kart50
+Yarın doğum günün. Mahalleye söylemedim, sen de söyleme. Baş başa yiyelim.	Your birthday is tomorrow. I didn't tell the neighborhood, don't you tell them either. Just us two.
+Söz, baş başa	Promise, just us
+Rasim: "Doğum günün kutlu olsun muhtarım. Kimse bilmiyor merak etme. Ayşe Teyze pasta yapıyor."	Rasim: "Happy birthday, boss. Don't worry, nobody knows. Ayşe Teyze is baking a cake."
+Mahalle gelsin	Invite everyone
+Hanım: "Mahalle geldi, pasta yetmedi. Sen pastayı görmedin bile."	Hanım: "The whole street came, the cake wasn't enough. You didn't even see the cake."
+# kart51
+Muhtarım, 7 numaraya üç aydır mektup geliyor, kapıyı açan yok. Sende bırakayım mı?	Muhtar, letters have been coming to number 7 for three months, nobody opens the door. Leave them with you?
+Bırak, bakarım	Leave them, I'll see
+Nuri: "Mektuplar muhtarlıkta birikti. Ayşe Teyze birini açmış, 'yanlışlıkla' diyor."	Nuri: "The letters piled up at the office. Ayşe Teyze opened one. 'By accident,' she says."
+Geri gönder	Send it back
+Nuri: "Geri gönderdim. Adam ertesi gün geldi, 'mektubum nerede' diye bağırdı."	Nuri: "I sent them back. The man showed up next day yelling 'where are my letters.'"
+# kart52
+7 numaranın sahibi döndü muhtarım. Mektuplarda miras işi varmış, seni soruyor.	The owner of number 7 is back, Muhtar. The letters were about an inheritance, he's asking for you.
+Hepsi burada	They're all here
+Rasim: "Mirasçı muhtarlığa yeni çaydanlık almış. Bir de ikinci el koltuk."	Rasim: "The heir bought the office a new teapot. And a secondhand armchair."
+Biri açmış ama...	One was opened...
+Ayşe Teyze: "Evladım mektubu açmadım, sadece ışığa tuttum. Bu kadar kızmasına gerek yok."	Ayşe Teyze: "Dear, I didn't open the letter, I only held it up to the light. No need to be so angry."
+# kart53
+Bayram geliyor muhtarım, herkes kart bekler. Muhtarlık adına bir tebrik atsak?	The holiday is coming, Muhtar, everyone expects a card. Shall we send greetings from the office?
+Atalım	Let's send them
+Nuri: "Kartları dağıttım. Yarısında 'Muhtar Bay' yazıyor, matbaa hatası."	Nuri: "I delivered the cards. Half say 'Muhtar Bay,' printer's mistake."
+Telefondan atarız	We'll text them
+Ece: "Telefondan attık. Ayşe Teyze'ye üç kere gitti, üçüne de cevap yazdı."	Ece: "We texted them. It went to Ayşe Teyze three times. She replied to all three."
+# kart54
+Kargo şirketi beni çıkarmak istiyor, 'yavaşsın' diyorlar. Bir dilekçe yazsan muhtarım?	The courier company wants to fire me, says I'm slow. Could you write a petition, Muhtar?
+Yazarım Nuri	I'll write it, Nuri
+Nuri: "Dilekçe işe yaradı muhtarım. Müdür kahve ısmarladı, acelesi yokmuş."	Nuri: "The petition worked, Muhtar. The manager bought me a coffee. Said there's no rush."
+Biraz hızlan Nuri	Speed up a bit, Nuri
+Hasan Abi: "Abi yeni kuryeler paketi kapıya fırlatıp gidiyor. Nuri'yi arıyoruz."	Hasan Abi: "Brother, the new couriers throw the parcel at the door and run. We miss Nuri."
+# kart55
+Muhtarım, sana bir zarf geldi. İçinde para var, gönderen yazmıyor.	Muhtar, an envelope came for you. There's money inside, no sender.
+Kasaya koyalım	Into the treasury
+Rasim: "Zarfı Turgut göndermiş muhtarım. Arkasına küçükçe 'unutma' yazmış."	Rasim: "Turgut sent the envelope, boss. On the back, in tiny letters: 'don't forget.'"
+Sahibini bulalım	Let's find the owner
+Nuri: "Sahibini bulamadık. Ama 'benimdi' diyen on iki kişi çıktı."	Nuri: "We couldn't find the owner. But twelve people said 'it's mine.'"
+# kart56
+Muhtar Bey, bu gece nöbetçi eczane biziz ama sokak lambası yanmıyor. Kimse bulamıyor.	Muhtar Bey, we're the on-duty pharmacy tonight, but the street lamp is out. Nobody can find us.
+Lambayı yaptırırım	I'll fix the lamp
+Selma: "Lamba yandı. Şimdi gece ilaç değil, yol soran geliyor."	Selma: "The lamp is on. Now people come at night asking for directions, not medicine."
+Belediyeye yazarım	I'll write City Hall
+Selma: "Belediye 'talebiniz alınmıştır' yazmış. Lamba hâlâ yanmıyor Muhtar Bey."	Selma: "City Hall replied 'your request has been received.' The lamp is still out, Muhtar Bey."
+# kart57
+Herkes bana tansiyon ölçtürmeye geliyor, kapıda kuyruk var. Muhtarlıkta bir köşe açsak?	Everyone comes to me for blood pressure checks, there's a queue at the door. Can we open a corner at the office?
+Açalım	Let's open one
+Hasan Abi: "Abi muhtarlık hastane gibi oldu. Tansiyonu en yüksek çıkan sensin bu arada."	Hasan Abi: "Brother, the office is like a hospital now. By the way, you had the highest blood pressure."
+Eczanede kalsın	Pharmacy only
+Selma: "Kuyruk devam ediyor. Hasan Abi sıradakilere çay satmaya başladı."	Selma: "The queue goes on. Hasan Abi started selling tea to the people in line."
+# kart58
+Ölçüm köşesi çok tuttu ama cihazı herkes eve götürmek istiyor. Bir tane daha alsak?	The check-up corner is a hit, but everyone wants to take the device home. Shall we buy another?
+Bir tane daha	Buy one more
+Rasim: "İkinci cihaz da kayboldu muhtarım. Ayşe Teyze'nin evinde görmüşler."	Rasim: "The second device went missing too, boss. Someone saw it at Ayşe Teyze's."
+Sıra beklesinler	Let them wait
+Selma: "Sıra uzadı ama kimse şikâyet etmiyor. Cihaz bahane, sırada sohbet ediyorlar."	Selma: "The line got longer, but nobody complains. The device is an excuse, they just chat in line."
+# kart59
+Eski ilaç kutularını parka atıyorlar. Muhtarlığın önüne bir toplama kutusu koysak?	People dump old medicine boxes in the park. Shall we put a collection box outside the office?
+Koyalım	Let's do it
+Selma: "Kutu doldu. İçinden iki terlik ve bir kumanda çıktı, ilaç yok."	Selma: "The box is full. Inside: two slippers and a TV remote. No medicine."
+Belediyenin işi	City Hall's job
+Veletler: "Abi parktaki kutulardan kale yaptık. Selma Abla çok kızdı."	Veletler: "Mister, we built a fort from the boxes in the park. Selma Abla got really mad."
+# kart60
+Biri eczanenin önüne motor bağlıyor, kapı açılmıyor. Siz bir konuşur musunuz?	Someone keeps chaining a motorbike outside the pharmacy, the door won't open. Will you have a word?
+Konuşurum	I'll speak
+Rasim: "Motor Kemal'in yeğeninin çıktı muhtarım. Kemal şimdi sana küs."	Rasim: "The bike belongs to Kemal's nephew, boss. Now Kemal isn't speaking to you."
+Kendiniz söyleyin	Tell them yourself
+Selma: "Kendim söyledim. Motoru yarım metre çekti, teşekkürler."	Selma: "I told them myself. He moved the bike half a meter. Thanks."
+# kart61
+Reis, bu sokağa tek yön lazım! Sabah sekizde kimse kıpırdayamıyor, korna korna.	Chief, this street needs to be one-way! At eight a.m. nobody can move, it's horns horns horns.
+Tek yön olsun	Make it one-way
+Kemal: "Tek yön oldu reis. Ama ben her sabah ters giriyorum, alışkanlık."	Kemal: "It's one-way now, chief. But I still drive in the wrong way every morning. Habit."
+Herkes alışsın	They'll get used to it
+Kemal: "Reis bugün iki saat aynı yerde durdum. Radyoda üç maç bitti."	Kemal: "Chief, today I sat in the same spot for two hours. Three matches ended on the radio."
+# kart62
+Reis tek yön yaptık ya, şimdi herkes bizim sokaktan basıp gidiyor. Kasis koysak?	Chief, since we made it one-way, everyone speeds down our street. Speed bumps?
+Kasis koyalım	Add speed bumps
+Kemal: "Kasisler geldi reis. İlk benim taksi geçti, alt takım gitti."	Kemal: "The bumps are in, chief. My taxi went over first. Lost the undercarriage."
+Böyle kalsın	Leave it as is
+Ayşe Teyze: "Evladım sokak otoyol oldu. Kediler karşıya geçemiyor, ben de geçemiyorum."	Ayşe Teyze: "Dear, the street is a highway now. The cats can't cross, and neither can I."
+# kart63
+Reis mahallede taksi durağı yok, kaldırımda bekliyorum. Bir durak açsak?	Chief, there's no taxi stand here, I wait on the sidewalk. Shall we open a stand?
+Durak açalım	Open a stand
+Kemal: "Durak açıldı reis. Üç taksi var, üçü de benim akraba."	Kemal: "The stand is open, chief. Three taxis. All three are my relatives."
+Kaldırım yaya için	Sidewalk's for feet
+Kemal: "Kaldırımdan indim reis. Hasan Abi'nin kahvesinde bekliyorum artık."	Kemal: "I got off the sidewalk, chief. I wait at Hasan Abi's teahouse now."
+# kart64
+Reis bu akşam düğün konvoyu geçecek. Korna serbest mi, yoksa yine şikâyet mi?	Chief, a wedding convoy passes tonight. Are horns allowed, or more complaints again?
+Bir gece serbest	Allowed, one night
+Selma: "Muhtar Bey, sabah üçe kadar korna çaldılar. Tansiyonu en yüksek çıkan bendim."	Selma: "Muhtar Bey, they honked until three a.m. My blood pressure was the highest in town."
+Sessiz geçsinler	Quietly, please
+Kemal: "Konvoy sessiz geçti reis. Gelin 'düğün müydü bu' diye ağladı."	Kemal: "The convoy went by in silence, chief. The bride cried 'was that even a wedding?'"
+# kart65
+Reis, karşı sokaktan muhtarlığa aday varmış. Takside yolculara seni anlatayım mı?	Chief, someone from the next street is running for muhtar. Shall I talk you up to my passengers?
+Anlat Kemal	Talk me up, Kemal
+Kemal: "Anlattım reis. Yolcular adını duyunca 'şu meşhur muhtar' diyor."	Kemal: "I did, chief. Passengers hear your name and say 'oh, that famous muhtar.'"
+Gerek yok	No need
+Rasim: "Karşının adayı mahallede pasta dağıtıyor. Ayşe Teyze iki tane aldı."	Rasim: "The other candidate is handing out cake on our street. Ayşe Teyze took two."
+# kart66
+Muhtar abi, mahallede vlog çekiyorum. Bir sahnede sen de ol, viral oluruz!	Muhtar bro, I'm filming a vlog in the neighborhood. Be in one scene, we'll go viral!
+Olurum	I'm in
+Berk: "Abi video patladı! En çok izlenen kısım sen hapşırırken, yorumlar karıştı."	Berk: "Bro, the video blew up! Most watched part is you sneezing. The comments went wild."
+Muhtarlık ciddi iş	This is serious work
+Berk: "Abi seni çekmedim ama arkada göründün. Yine en çok seni sordular."	Berk: "Bro, I didn't film you, but you walked by in the back. They still asked about you most."
+# kart67
+Abi videodan sonra bir marka aradı! Muhtarlıkta çay reklamı çekelim, para iyi.	Bro, a brand called after the video! Let's shoot a tea ad in the office, the money's good.
+Çekelim	Let's shoot it
+Cemil: "Muhtarım reklamdaki çay bende yok. Herkes gelip soruyor, utandım."	Cemil: "Muhtar, I don't stock the tea from the ad. Everyone comes asking. So embarrassing."
+Satılık değiliz	We're not for sale
+Berk: "Abi markayı reddettik ya, takipçiler 'dürüst muhtar' diye video yaptı."	Berk: "Bro, we turned the brand down, and followers made videos about the 'honest muhtar.'"
+# kart68
+Abi turistlere 'gerçek mahalle turu' yapalım mı? Kişi başı yirmi dolar, ciddi para.	Bro, shall we do 'real neighborhood tours' for tourists? Twenty dollars a head, serious money.
+Gezdir	Show them around
+Ayşe Teyze: "Evladım turistler kedilerimi çekti. Biri götürmek istedi, vermedim."	Ayşe Teyze: "Dear, the tourists filmed my cats. One wanted to take one home. I said no."
+Mahalle müze değil	We're not a museum
+Berk: "Abi tur iptal. Ama Kemal turistleri kendi taksisiyle gezdiriyormuş."	Berk: "Bro, tour's cancelled. But Kemal is giving tourists rides around in his taxi."
+# kart69
+Abi mahallenin TikTok'unu sen yönet. Haftada bir dans, gerisi bende.	Bro, you run the neighborhood TikTok. One dance a week, I'll handle the rest.
+Bir kere oynarım	I'll dance once
+Hanım: "Videonu annem izlemiş. 'Bu yaşta bu ne' dedi, sonra on kere daha izledi."	Hanım: "My mother watched your video. Said 'at his age, really?' Then watched it ten more times."
+Ece yönetsin	Let Ece run it
+Ece: "Hesabı ben aldım. Berk'le kavga ediyoruz ama takipçi artıyor, ciddiyim."	Ece: "I took the account. Berk and I fight, but followers keep growing. Seriously."
+# kart70
+Abi parkta gece yarısına kadar canlı yayın yapacağım. Hoparlörü de getiririm.	Bro, I'm streaming live in the park until midnight. I'll bring the speaker too.
+Saat ona kadar	Until ten
+Rasim: "Yayın onda bitti muhtarım. Ama hoparlör hâlâ parkta, sahibi çıkmadı."	Rasim: "The stream ended at ten, boss. But the speaker is still in the park. Nobody claimed it."
+Evinde yap	Do it at home
+Berk: "Abi evden yaptım. Annem arkadan 'yemek soğudu' dedi, en çok o kısım izlendi."	Berk: "Bro, I streamed from home. My mom yelled 'dinner's cold' in the back. That part got the most views."
+# kart71
+Muhtarım, muhtarlığın elektrik faturası geldi. Üç ay birikmiş, açınca bayılacaksın.	Muhtar, the office electricity bill came. Three months' worth. You'll faint when you open it.
+Öde gitsin	Just pay it
+Rasim: "Faturayı ödedin ya, şimdi de su faturası geldi. Aramızda kalsın, onu saklıyorum."	Rasim: "You paid that one, now the water bill came. Between us, I'm hiding it."
+İtiraz ederim	I'll appeal
+Serkan Bey: "İtirazınızı aldık. Şu an değerlendiriliyor. Ama elektrik idaresi bizi dinlemiyor."	Serkan Bey: "We received your appeal. It's under review. But the power company doesn't listen to us."
+# kart72
+Elektriği kestiler muhtarım. Dün akşam muhtarlıkta mum yaktım, romantik oldu valla.	They cut the power, Muhtar. I lit candles in the office last night. Quite romantic, honestly.
+Hemen öderim	I'll pay now
+Rasim: "Işıklar geldi muhtarım. Mumları da sakladım, bir dahakine lazım olur."	Rasim: "The lights are back, boss. I kept the candles. We'll need them next time."
+Mumla devam	Candles it is
+Ayşe Teyze: "Evladım muhtarlıktan mum kokusu geliyor, cami sandım içeri girdim."	Ayşe Teyze: "Dear, the office smells of candles. I thought it was the mosque and walked in."
+# kart73
+Bayram geliyor, mahalleye şeker dağıtalım. Şekerler benden, afişe de adımı yazarsın.	The holiday is coming, let's hand out candy. The candy's on me, you put my name on the poster.
+Yazarım Cemil	Your name it is
+Cemil: "Afişi gören dükkana geliyor muhtarım. Şeker bitti, ben bir kasa daha açtım."	Cemil: "Everyone who sees the poster comes to the shop, Muhtar. Candy's gone, I opened another crate."
+Reklam olmaz	No ads
+Veletler: "Abi bu bayram şeker yok mu? Cemil abi senin yüzünden diyor, yemin ederiz."	Veletler: "Mister, no candy this holiday? Cemil says it's your fault, we swear."
+# kart74
+Muhtarlığın tabelası yönetmeliğe uymuyormuş. Yenisini bu hafta asmanız gerekiyor.	The office sign doesn't meet regulations. You need to hang a new one this week.
+Yenisini asarım	I'll hang a new one
+Serkan Bey: "Yeni tabela çok yakıştı. Yönetmeliğe uygun, yani biraz sıkıcı."	Serkan Bey: "The new sign suits you. Up to code. So, a little boring."
+Tabela güzel	Sign looks fine
+Hasan Abi: "Abi eski tabela kalmış, iyi oldu. Mahallenin hafızası o, dokunma."	Hasan Abi: "Brother, the old sign stayed, good. It's the street's memory. Don't touch it."
+# kart75
+Muhtarım, mahalle kütüphanesi için bağış kampanyası açalım mı? Afişi ben yaparım, ciddiyim.	Muhtar, shall we start a book drive for a neighborhood library? I'll make the poster, seriously.
+Açalım Ece	Go for it, Ece
+Ece: "Afişi astım, ilk gün 40 kitap geldi. Yani bu mahalle okuyormuş, kim bilirdi."	Ece: "I hung the poster, 40 books came the first day. So this street reads. Who knew."
+Kim kitap okur?	Who reads books?
+Ece: "Kim kitap okur, dedin ya. Bu cümle grupta 3 gündür konuşuluyor, haberin olsun."	Ece: "'Who reads books,' you said. The group has talked about that line for 3 days. Just so you know."
+# kart76
+Kampanya patladı! O kadar kitap geldi ki muhtarlığa sığmıyor. Ne yapalım?	The book drive exploded! So many books came they don't fit in the office. What do we do?
+Okula verelim	Give to the school
+Ece: "Okulun kütüphanesi doldu. Müdür sana teşekkür mektubu yazdı, çerçeveletsene."	Ece: "The school library is full. The principal wrote you a thank-you letter. Frame it."
+Satıp kasaya	Sell for the treasury
+Ece: "Bağış kitaplarını sattın ha? Kampanyanın afişini ben yapmıştım, yani... tamam."	Ece: "You sold the donated books, huh? I made the poster for that drive, so... okay."
+# kart77
+Abi kahvenin sobası bozuldu, millet donuyor. Muhtarlık bir el atsa, bir hafta çay benden.	Brother, the teahouse stove broke, people are freezing. If the office helps out, tea's on me for a week.
+El atalım	Let's help
+Hasan Abi: "Soba yandı abi, kahve tıklım tıklım. Tavlada da senin adına bir masa ayırdım."	Hasan Abi: "The stove is on, brother, the place is packed. I saved a backgammon table in your name."
+Kombi al abi	Buy a boiler
+Hasan Abi: "Kombi al, dedin. Abi kombinin parasıyla kahveyi kapatırım, onu bil."	Hasan Abi: "Buy a boiler, you said. Brother, a boiler costs as much as the whole teahouse. Just so you know."
+# kart78
+Abi kar yağıyor! Okulu tatil ettirsen? Yemin ederiz evde ders çalışırız.	Mister, it's snowing! Can you call off school? We swear we'll study at home.
+Bir ararım	I'll make a call
+Veletler: "Abi tatil oldu! Ders çalışmadık ama kardan adam yaptık, sana benziyor."	Veletler: "Mister, school's off! We didn't study, but we built a snowman. It looks like you."
+Okula gidin	Go to school
+Veletler: "Abi okula gittik, kimse gelmemiş. Öğretmen de gelmemiş. Bari sen gelseydin."	Veletler: "Mister, we went to school, nobody was there. Not even the teacher. You could've come at least."
+# kart79
+Muhtarım, sokağın asfaltını ben yaptırırım. Karşılığında köşeye küçük bir dükkan, o kadar.	Muhtar, I'll pave the street myself. In return, a little shop on the corner. That's all.
+Anlaştık	Deal
+Turgut: "Asfalt bitti muhtarım. Dükkan da bitti. Yanına bir dükkan daha koydum, sorun olmaz."	Turgut: "Paving's done, Muhtar. Shop's done too. I put another shop next to it, no problem."
+Dükkan olmaz	No shop
+Turgut: "Peki muhtarım. Asfalt da olmaz o zaman, çukurlarda araba yıkarsınız."	Turgut: "Fine, Muhtar. No paving either then. You can wash your cars in the potholes."
+# kart80
+Muhtar Bey, caminin çatısı akıtıyor. Cemaat el birliğiyle yapar, malzemeye yardım lazım.	Muhtar Bey, the mosque roof is leaking. The congregation will fix it together, but we need help with materials.
+Malzeme benden	Materials on me
+İmam Efendi: "Malzeme geldi Muhtar Bey. Cemaat cumartesi toplanıyor, hayırlısıyla."	İmam Efendi: "The materials arrived, Muhtar Bey. The congregation gathers Saturday, God willing."
+Belediyeye yazalım	Let's write City Hall
+İmam Efendi: "Belediyeye yazdık. Cevap gelene kadar cemaat şemsiyeyle namaz kılıyor."	İmam Efendi: "We wrote to City Hall. Until they answer, the congregation prays under umbrellas."
+# kart81
+Çatı bitti Muhtar Bey, hayırlı olsun. Cemaat size teşekkür için bir yemek vermek istiyor.	The roof is finished, Muhtar Bey, may it be blessed. The congregation wants to host a dinner to thank you.
+Gelirim	I'll come
+İmam Efendi: "Yemekte herkes sizi sordu. Hanımlar börek açtı, size de ayırdılar."	İmam Efendi: "Everyone asked about you at the dinner. The ladies made börek and saved some for you."
+Sağ olsunlar	Thank them for me
+İmam Efendi: "Gelmediniz ama dua ettik. Böreğinizi de Rasim yedi, haberiniz olsun."	İmam Efendi: "You didn't come, but we prayed for you. Rasim ate your börek, just so you know."
+# kart82
+Muhtarlığın kombisi bozulmuş, Rasim söyledi. Bu kış evden mi çalışacaksın yine?	The office boiler broke, Rasim told me. Are you working from home again this winter?
+Tamir ettiririm	I'll get it fixed
+Hanım: "Kombi yandı, sen de muhtarlıkta oturdun. Akşam yemeğine bari gel."	Hanım: "The boiler works, so you sat at the office all day. At least come home for dinner."
+Evden çalışırım	I'll work from home
+Rasim: "Muhtar evden çalışıyor diye herkes kapına geliyor. Hanım çay yetiştiremiyor."	Rasim: "The muhtar works from home, so everyone comes to your door. Hanım can't make tea fast enough."
+# kart83
+Muhtarım, belediyeden kırmızı zarf var. Açmadım ama içinden ceza kokusu geliyor.	Muhtar, a red envelope from City Hall. I didn't open it, but it smells like a fine.
+Aç bakalım	Open it
+Nuri: "Ceza çıktı muhtarım. Kaldırıma çiçek saksısı koymuşuz, yönetmelik diyor."	Nuri: "It's a fine, Muhtar. We put flower pots on the sidewalk. Regulations, they say."
+Geri gönder	Send it back
+Serkan Bey: "Zarfı geri göndermişsiniz. Bu daha önce hiç olmadı. Kayda geçtim."	Serkan Bey: "You sent the envelope back. That has never happened before. I've made a note of it."
+# kart84
+Muhtar Bey, mahallede grip salgını var. Muhtarlıkta ücretsiz aşı günü yapsak? Ben gelirim.	Muhtar Bey, there's a flu going around. Shall we do a free vaccine day at the office? I'll come.
+Yapalım	Let's do it
+Selma: "Aşı gününe yüz kişi geldi. Ayşe Teyze iki kere girmeye çalıştı, yakaladım."	Selma: "A hundred people came for vaccines. Ayşe Teyze tried to get in twice. I caught her."
+Eczaneye gelsinler	Send them to me
+Selma: "Eczanede kuyruk kapıya taştı. Hıh. Ben söylemiştim."	Selma: "The pharmacy queue spilled out the door. Hmph. I told you so."
+# kart85
+Reis, taksiciler muhtarlığın önüne park etsin. Gece müşteri buradan çıkar, sana da pay.	Chief, let the taxis park outside the office. Customers come from here at night, and you get a cut.
+Park edin	Park here
+Kemal: "Reis, durak gibi oldu burası. Gece kim gelse ilk senin kapını çalıyor, haberin olsun."	Kemal: "Chief, it's like a taxi stand here now. Whoever comes at night knocks on your door first. Just so you know."
+Yer yok Kemal	No room, Kemal
+Kemal: "Yer yok dedin, biz de karşı kaldırıma geçtik. Şimdi de bakkal kızıyor reis."	Kemal: "No room, you said, so we moved across the street. Now the grocer is mad at us, chief."
+# kart86
+Abi mahalle için dizi çekiyorum: 'Muhtarın Bir Günü'. Başrol sensin, bölüm başı para var!	Bro, I'm shooting a series for the neighborhood: 'A Day of the Muhtar.' You're the lead, paid per episode!
+Oynarım	I'll star
+Berk: "Abi ilk bölüm 50 bin izlendi! Yorumlarda herkes bıyığını soruyor, ciddi."	Berk: "Bro, episode one hit 50k views! Everyone in the comments asks about your mustache, seriously."
+Oyuncu değilim	I'm no actor
+Berk: "Tamam abi, başrole Rasim abiyi aldım. Çok doğal oynuyor, aramızda kalsın."	Berk: "Okay bro, I cast Rasim as the lead. Very natural, between us."
+# kart87
+Abi dizi tuttu ama yorumlar karışık. Herkes 'muhtar hiç çalışmıyor' diyor, ne yapalım?	Bro, the series is a hit but the comments are mixed. Everyone says 'the muhtar never works.' What now?
+Devam çekelim	Keep shooting
+Berk: "Yeni sezon çıktı abi. Bu sefer seni masa başında çektik, yine çalışmıyor diyorlar."	Berk: "New season's out, bro. This time we filmed you at your desk. They still say you don't work."
+Diziyi bitir	End the series
+Berk: "Dizi bitti abi, son bölümde ağladın. Takipçiler seni özledi, bilgin olsun."	Berk: "The series is over, bro. You cried in the finale. Followers miss you, just so you know."
+# kart88
+Evladım, alt kata yeni kiracı geldi, gece müzik açıyor. Torunlar uyuyamıyor, bir konuşsan?	Dear, a new tenant moved in downstairs, plays music all night. The grandkids can't sleep. Talk to him?
+Konuşurum	I'll speak
+Ayşe Teyze: "Konuştun ya evladım, şimdi kulaklıkla dinliyor. Ama kendi kendine şarkı söylüyor."	Ayşe Teyze: "You talked to him, dear, now he uses headphones. But he sings along out loud."
+Gençler eğlensin	Let the youth have fun
+Ayşe Teyze: "Gençler eğlensin dedin. Torunlar da eğleniyor şimdi, gece ikide dans ediyorlar."	Ayşe Teyze: "Let them have fun, you said. Now the grandkids have fun too. Dancing at two a.m."
+# kart89
+Belediye mahallelere bütçe dağıtıyor. Proje yazarsanız alırsınız ama yarına kadar.	City Hall is handing out budgets to neighborhoods. Write a project and you get one. But by tomorrow.
+Gece yazarım	I'll write all night
+Serkan Bey: "Projeniz kabul edildi. Yalnız sabah dörtte mail atmışsınız, merak ettik."	Serkan Bey: "Your project was accepted. Though you emailed it at four a.m. We were worried."
+Yetişmez	Can't make it
+Serkan Bey: "Bütçe karşı mahalleye gitti. Onların muhtarı gece uyumamış, biliyorsunuz."	Serkan Bey: "The budget went to the next neighborhood. Their muhtar stayed up all night, you know."
+# kart90
+Yıl dönümümüz yarın. Bu sefer de mahalle mi diyeceksin, yoksa bir akşam bana mı ayırırsın?	Our anniversary is tomorrow. Will it be the neighborhood again, or will you give me one evening?
+Sana ayırırım	The evening is yours
+Hanım: "Yemeğe gittik, telefonun sadece 14 kere çaldı. Rekor, tebrik ederim."	Hanım: "We went to dinner, and your phone rang only 14 times. A record. Congratulations."
+Mahalle bekler	The street awaits
+Hanım: "Mahalle bekler, dedin. Ben de annemlere gidiyorum, onlar da bekler."	Hanım: "The street awaits, you said. Well, I'm off to my parents. They're waiting too."
+# isim
+Ayşe Teyze	Ayşe Teyze
+Bakkal Cemil	Grocer Cemil
+Berk	Berk
+Ece	Ece
+Eczacı Selma	Pharmacist Selma
+Eşin	Your wife
+Hanım	Hanım
+Hasan Abi	Hasan Abi
+İmam Efendi	Imam Efendi
+Kapıcı Rasim	Doorman Rasim
+Müteahhit Turgut	Contractor Turgut
+Postacı Nuri	Postman Nuri
+Serkan Bey	Serkan Bey
+Taksici Kemal	Cabbie Kemal
+Veletler	The Kids
+# ui
+Halk	People
+Kasa	Funds
+Belediye	City Hall
+Huzur	Peace
+Mahalleli	Neighbor
+Mahalle Grubu	Neighborhood Group
+Muhtarlık	Muhtar's Office
+Mahalleden haber	News from the street
+Devam	Continue
+şimdi	now
+Oyun bitti	Game over
+Oyun bitti.	Game over.
+Evet	Yes
+Hayır	No
+Tamam	OK
+Olmaz	No way
+Mahalle seni bekliyor muhtarım. Çay demlendi, kapı açık.	The neighborhood is waiting, Muhtar. The tea is brewed, the door is open.
+Göreve başla	Start your term
+Ayarlar	Settings
+Göreve başla  >	Start your term  >
+Başlamak için dokun	Tap to start
+Seçimi kazandın ha? Muhtar Bey oldun yani. Hayırlı olsun bey.	So you won the election? You're Muhtar Bey now. Congratulations, dear.
+Bak, bu mahalleyi dört şey ayakta tutar: halk, kasa, belediye, huzur.	Listen, four things hold this neighborhood up: the people, the funds, City Hall and peace.
+Biri sıfıra düşerse muhtarlık biter. Ama biri tavana vurursa, o zaman bambaşka kapılar açılır bey.	If one hits zero, your term is over. But if one hits the ceiling, whole new doors open, dear.
+Kartı sağa ya da sola kaydır, karar senin. Yalnız akşam yemeğine geç kalma.	Swipe the card right or left, it's your call. Just don't be late for dinner.
+Sağ ol hanım	Thanks, dear
+Anladım	Got it
+Ne kapısı hanım?	What doors, dear?
+Söz hanım	Promise, dear
+Daha inanamadım	I can't believe it
+Dördü de mi?	All four?
+Bana muhtarlık yeter	Muhtar is enough
+Bakarız	We'll see
+Muhtarlığın kapısı açılıyor. Mahallede ilk gün başlıyor.	The office door opens. Your first day in the neighborhood begins.
+Yavaş kaydır bey. Üstteki noktalar hangi göstergenin değişeceğini gösterir.	Swipe slowly, dear. The dots on top show which meter will change.
+Abi sandıktan çıkmadın. Kahvede herkes yeni muhtara çay ısmarlıyor. Tavla masan hazır, gel.	Brother, you lost the election. Everyone at the teahouse is buying the new muhtar tea. Your backgammon table is ready, come.
+Muhtarım kasada tek kuruş kalmadı. Muhtarlığa kilit vurdular, anahtarı da bana bıraktılar.	Muhtar, not a single coin left in the treasury. They padlocked the office and left me the key.
+Üstten emir geldi, görevden alındınız. Yerinize belediyenin adamı geçiyor. Acil!	Orders from above: you are dismissed. City Hall's man takes your place. Urgent!
+Muhtarım aramızda kalsın, mahalle akşam haberlerinde. Kamera kapının önünde bekliyor.	Boss, between us, the street is on the evening news. The camera is waiting at your door.
+Zar at	Roll the dice
+Peki Cemil	Fine, Cemil
+Peki efendim	Yes, sir
+Çay koy Rasim	Pour tea, Rasim
+Eh, {0} muhtarlık yaptın. Yemek soğuyor, gel artık. Yarın yine seçim var, kim bilir.	Well, you were muhtar for {0}. Dinner's getting cold, come home. There's another election tomorrow, who knows.
+Yeniden başla	Start again
+Tekrar oyna	Play again
+Seçimi kaybettin	You lost the election
+Mahalle seni sevmedi.	The neighborhood didn't love you.
+Abi seni o kadar seviyorlar ki kahvede adına tavla turnuvası açıldı. Kimse işe gitmiyor, esnaf söyleniyor.	Brother, they love you so much there's a backgammon tournament in your name. Nobody goes to work, the shopkeepers grumble.
+Muhtarım kasa o kadar dolu ki millet 'bu para nereden' diye konuşuyor. Vergi müfettişi de sordu.	Muhtar, the treasury is so full people ask 'where's this money from.' The tax inspector asked too.
+Muhtar Bey, belediye sizi o kadar beğendi ki her toplantıya çağırıyor. Mahalleye vakit kalmadı, şikâyet var.	Muhtar Bey, City Hall likes you so much they invite you to every meeting. No time left for the street, people complain.
+Muhtar Bey, mahalle o kadar sakin ki gençler 'burada hiçbir şey olmuyor' deyip başka semte taşınıyor.	Muhtar Bey, the street is so calm the youngsters say 'nothing ever happens here' and move away.
+Turnuvayı kapat	End the tournament
+Biraz harcayalım	Let's spend some
+Toplantıyı azalt	Fewer meetings
+Biraz şenlendirelim	Liven it up a bit
+Abi mahalle senden başkasını istemiyor. Belediye başkanlığına aday ol, kahve arkanda!	Brother, the street wants nobody but you. Run for Mayor, the teahouse has your back!
+Muhtarım bu kasayla belediyeye bile yetersin. Aday ol, esnaf seni destekler!	Muhtar, with funds like these you could run City Hall. Run for Mayor, the shopkeepers back you!
+Muhtar Bey, üstten haber var: sizi başkan adayı görmek istiyorlar. Acil cevap lazım!	Muhtar Bey, word from above: they want you as a mayoral candidate. Urgent answer needed!
+Muhtar Bey, bu huzuru bütün ilçe istiyor. Hayırlısıyla, başkanlığa aday olsanız?	Muhtar Bey, the whole district wants this peace. God willing, will you run for Mayor?
+Aday olurum	I'll run
+Olurum Cemil	I'm in, Cemil
+Adayım	I'm running
+Hayırlısı, olurum	God willing, I'll run
+Muhtarlık yeter	Muhtar is enough
+Kasada kalsın	Keep it in the bank
+Mahallemde kalırım	I'll stay here
+Burada huzurluyum	I'm at peace here
+Tebrikler Başkanım! Belediye binası sizi bekliyor. Makam odası daha boyanıyor, yakında açılıyor.	Congratulations, Mayor! City Hall awaits you. Your office is still being painted. Opening soon.
+Yakında görüşürüz	See you soon
+← kaydır	← swipe
+kaydır →	swipe →
+Rasim'in Dedikodusu	Rasim's Gossip
+Mahalle Anketi	Street Survey
+Nazar Boncuğu	Evil Eye Bead
+Muhtar Mührü	Muhtar's Seal
+Sonraki 3 kartta, kartı sürüklerken göstergenin artacağını (yeşil) ya da azalacağını (kırmızı) gösterir.	For the next 3 cards, shows while dragging whether a meter will rise (green) or fall (red).
+5 kart boyunca göstergelerin tam yüzdesini gösterir.	Shows the exact percentage of each meter for 5 cards.
+Kendiliğinden çalışır: bir gösterge 0'a düşünce seni bir kez kurtarır, göstergeyi 15'e çıkarır.	Works on its own: when a meter hits 0, it saves you once and sets the meter to 15.
+Son haftayı geri alır. Oyun bittiğinde bile işe yarar.	Undoes the last week. Works even after the game ends.
+Her yıl sonu gazetesiyle bir eşya kazanırsın.	You get an item with every year-end newspaper.
+Kullan	Use
+Kapat	Close
+Yıl dönümün kutlu olsun muhtarım. Hediyem dedikodu: 3 kart boyunca neyin artıp azalacağını fısıldarım.	Happy anniversary, boss. My gift is gossip: for 3 cards I'll whisper what goes up and what goes down.
+Mahalleye anket yaptım, ciddiyim. Kullanırsan 5 kart boyunca göstergelerin tam yüzdesini görürsün.	I surveyed the street, seriously. Use it and you'll see the exact meter percentages for 5 cards.
+Evladım, sana nazar boncuğu taktım. Bir gösterge sıfıra düşerse seni bir kere kurtarır, kendiliğinden.	Dear, I pinned an evil eye bead on you. If a meter hits zero, it saves you once, all by itself.
+Belediyeden size yedek mühür çıktı. Kullanırsanız son haftayı geri alırsınız, oyun bitse bile.	City Hall issued you a spare seal. Use it to undo the last week, even if the game is over.
+Sağ ol Rasim	Thanks, Rasim
+Aramızda kalsın	Between us
+Bravo Ece	Bravo, Ece
+Anket mi yaptın?	A survey?
+Sağ ol teyzem	Thanks, auntie
+Maşallah de teyze	Knock on wood
+Teşekkürler	Thank you
+Kimse duymasın	Keep it quiet
+Evladım nazar boncuğun seni korudu! Bir daha bu kadar ileri gitme.	Dear, your evil eye bead protected you! Don't push it that far again.
+Nazar boncuğu kendiliğinden çalışır: bir gösterge sıfırlanınca seni bir kez kurtarır.	The evil eye bead works on its own: when a meter hits zero, it saves you once.
+Eşyalar hedef bitirince ve yıl sonu gazetesiyle gelir. Oyunda kartın altındaki simgeye dokunup kullanırsın.	Items come from finished goals and the year-end newspaper. In game, tap the icon under the card to use one.
+Eşyalar hedef bitirince ve yıllık gazetede gelir. Oyunda kartın altındaki simgeye dokunup kullanırsın.	Items come from finished goals and the yearly newspaper. In game, tap the icon under the card to use one.
+Dayanıklı	Steadfast
+1 yıl muhtarlık yap	Serve 1 year as muhtar
+Kedisever	Cat Lover
+Ayşe Teyze'nin kedilerine barınak kur	Build a shelter for Ayşe Teyze's cats
+Sevilen	Beloved
+Halkı 90'ın üstüne çıkar	Raise People above 90
+Ünlü	Famous
+Berk'in dizisinde başrol oyna	Star in Berk's series
+Zengin	Wealthy
+Kasayı 90'ın üstüne çıkar	Raise Funds above 90
+Kitapsever	Book Lover
+Bağış kitaplarını okula ver	Give the donated books to the school
+Hayırsever	Benefactor
+Caminin çatısına malzeme ver	Supply the mosque roof
+Belediyeci	City Hall's Pal
+Belediyeyle arayı 90'ın üstüne çıkar	Raise City Hall above 90
+Aile Babası	Family Man
+Yıl dönümünü Hanım'a ayır	Spend the anniversary with Hanım
+Huzurlu	Serene
+Huzuru 90'ın üstüne çıkar	Raise Peace above 90
+Kıdemli	Veteran
+2 yıl muhtarlık yap	Serve 2 years as muhtar
+Başkan Adayı	Mayoral Hopeful
+Belediye başkanlığı teklifi al	Get an offer to run for Mayor
+Halk ayaklandı	The people revolted
+Kasa boşaldı	The treasury ran dry
+Belediye görevden aldı	City Hall fired you
+Huzur kalmadı	Peace is gone
+Belediye başkanı oldu	Became Mayor
+Muhtar	Muhtar
+Bütün hedefler tamam!	All goals complete!
+Çay demleniyor…	Brewing the tea…
+Rasim dedikodu topluyor…	Rasim is collecting gossip…
+Mühür aranıyor…	Looking for the seal…
+Ayşe Teyze kedileri sayıyor…	Ayşe Teyze is counting her cats…
+Hasan Abi tavlayı kuruyor…	Hasan Abi is setting up backgammon…
+Serkan Bey evrak hazırlıyor…	Serkan Bey is preparing paperwork…
+İlk dönemin, hayırlı olsun muhtarım.	Your first term. Congratulations, Muhtar.
+Sonlar · yakında	Endings · soon
+Defter	Logbook
+Eşyalar	Items
+Karakterler	Characters
+Mahallenin sakinleri	The neighbors
+Muhtarlık Defteri	Muhtar's Logbook
+Hedefler	Goals
+Sonlar	Endings
+Sakinler	Neighbors
+Rekorlar	Records
+Sakinleri gör	See neighbors
+Henüz biten dönem yok.	No finished terms yet.
+Şu an açık	Open now
+Kilitli	Locked
+<color=#D9A02E>Tamam</color>	<color=#D9A02E>Done</color>
+Efekt sesi	Sound effects
+Karakter sesleri	Character voices
+Müzik	Music
+Bütün sesler	All sounds
+Titreşim	Vibration
+Dil	Language
+Açık	On
+Kapalı	Off
+Ses: Açık	Sound: On
+Ses: Kapalı	Sound: Off
+Titreşim: Açık	Vibration: On
+Titreşim: Kapalı	Vibration: Off
+< Defter	< Logbook
+Muhtarlık bitti	Your term is over
+Yeni dönem	New term
+Mazbatasını bekliyor	Awaiting the certificate
+<size=80%>Dili ana menüden değiştirebilirsin.</size>	<size=80%>You can change the language from the main menu.</size>
+MAHALLE POSTASI	THE STREET POST
+Muhtar Bey: Mahalle Kararları · v{0}	Muhtar Bey: Neighborhood Decisions · v{0}
+<size=80%>Muhtar Bey: Mahalle Kararları · v{0}</size>	<size=80%>Muhtar Bey: Neighborhood Decisions · v{0}</size>
+# kalip
+{0} · {1}. yıl {2}. hafta	{0} · Year {1}, week {2}
+{0}. yıl · {1}. hafta	Year {0} · week {1}
+{0}. YIL · ÖZEL SAYI · YILIN MANŞETLERİ	YEAR {0} · SPECIAL ISSUE · HEADLINES OF THE YEAR
+{0}. yıla devam	On to year {0}
+“{0}”	“{0}”
+— {0}	— {0}
+{0}: “{1}”	{0}: “{1}”
+{0}. dönem · {1}\n<size=80%>{2}</size>	Term {0} · {1}\n<size=80%>{2}</size>
+Hedef: {0}	Goal: {0}
+{0}. dönem · En uzun muhtarlık: {1}\n<size=80%>Hedef: 1 yıl muhtarlık yap</size>	Term {0} · Longest term: {1}\n<size=80%>Goal: Serve 1 year as muhtar</size>
+İlk dönemin, hayırlı olsun muhtarım.\n<size=80%>Hedef: 1 yıl muhtarlık yap</size>	Your first term. Congratulations, Muhtar.\n<size=80%>Goal: Serve 1 year as muhtar</size>
+{0}<size=35%>\nhafta</size>	{0}<size=35%>\nweeks</size>
+{0}\n<size=60%>{1}. dönem · {2}</size>	{0}\n<size=60%>Term {1} · {2}</size>
+{0}\n<size=60%>{1}. dönem · göreve hazır</size>	{0}\n<size=60%>Term {1} · ready to serve</size>
+{0}\n<size=65%>{1}. dönem</size>	{0}\n<size=65%>Term {1}</size>
+{0} · {1}	{0} · {1}
+<s>{0}</s>  <b>{1}</b>	<s>{0}</s>  <b>{1}</b>
+Mahallenin sakinleri  {0}/{1}	The neighbors  {0}/{1}
+Hedefler  {0}/{1}	Goals  {0}/{1}
+Sonlar  {0}/{1}	Endings  {0}/{1}
+Sakinler  {0}/{1}	Neighbors  {0}/{1}
+Hedefler  <size=80%>{0}/{1}</size>	Goals  <size=80%>{0}/{1}</size>
+Sonlar  <size=80%>{0}/{1}</size>	Endings  <size=80%>{0}/{1}</size>
+Sakinler  <size=80%>{0}/{1}</size>	Neighbors  <size=80%>{0}/{1}</size>
+Keşfedilen kartlar  {0}/{1}	Cards discovered  {0}/{1}
+{0}/{1} kart keşfedildi	{0}/{1} cards discovered
+{0}/{1} hedef tamam	{0}/{1} goals done
+{0}/{1} son görüldü	{0}/{1} endings seen
+{0}/{1} komşuyla tanıştın	Met {0}/{1} neighbors
+<b>{0}</b>\n<size=85%>{1}</size>	<b>{0}</b>\n<size=85%>{1}</size>
+<b>{0}</b>\n<size=72%>{1}</size>	<b>{0}</b>\n<size=72%>{1}</size>
+<b>{0}</b>  <size=75%>{1}</size>\n<size=85%>{2}</size>	<b>{0}</b>  <size=75%>{1}</size>\n<size=85%>{2}</size>
+<b>{0}</b>  <color=#D9A02E>x{1}</color>\n<size=85%>{2}</size>	<b>{0}</b>  <color=#D9A02E>x{1}</color>\n<size=85%>{2}</size>
+<b>{0}</b>  <color=#D9A02E>x{1}</color>\n<size=72%>{2}</size>	<b>{0}</b>  <color=#D9A02E>x{1}</color>\n<size=72%>{2}</size>
+<b>{0}</b>\n<size=78%><color=#223666DD>{1} muhtarlık</color></size>	<b>{0}</b>\n<size=78%><color=#223666DD>{1} as muhtar</color></size>
+<b>{0}</b>	<b>{0}</b>
+<size=85%>{0}</size>	<size=85%>{0}</size>
+<size=85%>Kazanılan lakaplar: {0}</size>	<size=85%>Titles earned: {0}</size>
+Kazandığı lakaplar: {0}	Titles earned: {0}
+{0}  <size=80%>{1}</size>	{0}  <size=80%>{1}</size>
+{0}  <size=80%><color=#22366699>{1}</color></size>	{0}  <size=80%><color=#22366699>{1}</color></size>
+{0}. {1}  <color=#00000080>{2}</color>	{0}. {1}  <color=#00000080>{2}</color>
+{0}. dönem · {1}	Term {0} · {1}
+{0}. dönem	Term {0}
+Elinde: {0}	You have: {0}
+Elinde yok. {0}	You have none. {0}
+Yine {0} getirdim! Alttaki çubukta duruyor.	I brought you another {0}! It's in the bar below.
+Mahalle sana artık "{0}" diyor bey! {1} hedefi tamam. Hediyen: {2}.	The street calls you "{0}" now, dear! Goal done: {1}. Your gift: {2}.
+{0} hafta önce: {1}'{2} "{3}" dedin	{0} weeks ago you told {1} "{3}"

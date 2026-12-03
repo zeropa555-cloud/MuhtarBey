@@ -18,7 +18,7 @@ MonoBehaviour:
     text: "Hemen \xF6derim"
     effects:
     - stat: 1
-      amount: -20
+      amount: -15
     - stat: 0
       amount: 5
     unlocks: {fileID: 0}

@@ -246,7 +246,7 @@ namespace MuhtarBey.UI
         public void SetValue(int value, bool animate = true)
         {
             value = Mathf.Clamp(value, 0, 100);
-            if (showPercent && label != null) label.text = $"%{value}";
+            if (showPercent && label != null) label.text = L.T($"%{value}");
             if (fill == null) return;
 
             if (!animate || current < 0 || !isActiveAndEnabled)
@@ -286,7 +286,7 @@ namespace MuhtarBey.UI
             showPercent = on;
             if (label == null) return;
             if (baseLabel == null) baseLabel = label.text;
-            label.text = on ? $"%{Mathf.Max(current, 0)}" : baseLabel;
+            label.text = L.T(on ? $"%{Mathf.Max(current, 0)}" : baseLabel);
         }
 
         private IEnumerator Animate(float target, bool up)

@@ -20,7 +20,7 @@ MonoBehaviour:
     - stat: 0
       amount: 10
     - stat: 1
-      amount: -10
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m, kale tam penceremin kar\u015F\u0131s\u0131nda. Her gol benim cama geliyor.\""

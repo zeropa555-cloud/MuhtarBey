@@ -20,7 +20,7 @@ MonoBehaviour:
     - stat: 0
       amount: 10
     - stat: 1
-      amount: -10
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Nuri: \"Kartlar\u0131 da\u011F\u0131tt\u0131m. Yar\u0131s\u0131nda 'Muhtar Bay' yaz\u0131yor, matbaa hatas\u0131.\""

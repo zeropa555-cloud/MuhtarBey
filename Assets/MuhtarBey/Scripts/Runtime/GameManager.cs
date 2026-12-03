@@ -148,6 +148,8 @@ namespace MuhtarBey
         private bool showingResult;
         private int lastMoodDir;
         private bool inMenu;
+        /// <summary>Ana menüde mi (dil değiştirmek sadece menüdeyken sahneyi yeniden açar).</summary>
+        public bool InMenu => inMenu;
         private int introStep; // 0 yok, 1..n tanıtım kartları
         private bool giftCard; // eşyayı anlatan kart ekranda
         private bool showFirstTip;
@@ -438,7 +440,7 @@ namespace MuhtarBey
                 Haptics.Medium();
             }
             if (weekText != null)
-                weekText.text = WeekLine();
+                weekText.text = L.T(WeekLine());
             return true;
         }
 
@@ -532,8 +534,18 @@ namespace MuhtarBey
                 if (pendingNews[i].dueWeek > week) continue;
                 var n = pendingNews[i];
                 pendingNews.RemoveAt(i);
-                string to = string.IsNullOrEmpty(n.who) ? "" : $"{n.who}'{Datif(n.who)} ";
-                ShowNews(n.text, $"{n.weeksAgo} hafta önce: {to}\"{n.answer}\" dedin", null, n.fx);
+                string reminder;
+                if (L.En)
+                {
+                    string ago = n.weeksAgo == 1 ? "1 week ago" : $"{n.weeksAgo} weeks ago";
+                    reminder = string.IsNullOrEmpty(n.who) ? $"{ago} you said \"{L.T(n.answer)}\"" : $"{ago} you told {n.who} \"{L.T(n.answer)}\"";
+                }
+                else
+                {
+                    string to = string.IsNullOrEmpty(n.who) ? "" : $"{n.who}'{Datif(n.who)} ";
+                    reminder = $"{n.weeksAgo} hafta önce: {to}\"{n.answer}\" dedin";
+                }
+                ShowNews(n.text, reminder, null, n.fx);
             }
         }
 
@@ -554,7 +566,7 @@ namespace MuhtarBey
             if (swipe != null) swipe.SetAnswers(current.yes.text, current.no.text);
 
             if (weekText != null)
-                weekText.text = WeekLine();
+                weekText.text = L.T(WeekLine());
         }
 
         // ───── Eşyalar ─────
@@ -659,13 +671,15 @@ namespace MuhtarBey
             if (fx == null) return list;
             foreach (var e in fx)
                 if (e.amount != 0)
-                    list.Add($"{e.stat} {(e.amount > 0 ? "+" : "−")}{Mathf.Abs(e.amount)}");
+                    list.Add($"{L.T(e.stat.ToString())} {(e.amount > 0 ? "+" : "−")}{Mathf.Abs(e.amount)}");
             return list;
         }
 
         private void ShowNews(string raw, string reminder, string headline, List<StatEffect> fx)
         {
             if (newsToast == null || string.IsNullOrWhiteSpace(raw)) return;
+            raw = L.T(raw);
+            headline = L.T(headline);
             string speaker = "Mahalleli";
             string body = raw.Trim();
             int colon = body.IndexOf(':');
@@ -754,8 +768,8 @@ namespace MuhtarBey
         {
             if (hintLeft == null) hintLeft = FindText("HintLeft");
             if (hintRight == null) hintRight = FindText("HintRight");
-            if (hintLeft != null) hintLeft.text = hintLeftText;
-            if (hintRight != null) hintRight.text = hintRightText;
+            if (hintLeft != null) hintLeft.text = L.T(hintLeftText);
+            if (hintRight != null) hintRight.text = L.T(hintRightText);
             SetHintVisible(true);
         }
 
@@ -782,7 +796,7 @@ namespace MuhtarBey
         {
             int years = week / weeksPerYear;
             int weeks = week % weeksPerYear;
-            return years > 0 ? $"{years} yıl {weeks} hafta" : $"{weeks} hafta";
+            return L.Weeks(years, weeks);
         }
 
         // ───── Eşya hediyesi: ilk kez gelince veren karakter ne işe yaradığını anlatır ─────
@@ -902,7 +916,7 @@ namespace MuhtarBey
                     $"Mahalle sana artık \"{g.title}\" diyor bey! {g.text} hedefi tamam. Hediyen: {Inventory.Name(item)}.",
                     who != null ? who.happy : null);
             }
-            if (weekText != null && current != null) weekText.text = WeekLine();
+            if (weekText != null && current != null) weekText.text = L.T(WeekLine());
             Debug.Log($"[Muhtar Bey] Hedef tamam: {g.title} → {Progress.DisplayName}");
         }
 
@@ -1019,7 +1033,7 @@ namespace MuhtarBey
 
             // Yedek: eski yazı ekranı (karakter bulunamazsa)
             if (swipe != null) swipe.InputEnabled = false;
-            string body = (i < endingTexts.Length ? endingTexts[i] : "Oyun bitti.") + $"\n\n{Served()} muhtarlık yaptın.";
+            string body = L.T(i < endingTexts.Length ? endingTexts[i] : "Oyun bitti.") + (L.En ? $"\n\nYou served {Served()} as muhtar." : $"\n\n{Served()} muhtarlık yaptın.");
             if (gameOver != null) gameOver.Show("Oyun bitti", body, NewGame);
         }
 
@@ -1054,7 +1068,7 @@ namespace MuhtarBey
                 StartCoroutine(EnableInputAfter(0.7f));
             }
             Sfx.PlayVoice(who.displayName);
-            if (weekText != null) weekText.text = "Oyun bitti";
+            if (weekText != null) weekText.text = L.T("Oyun bitti");
         }
     }
 }

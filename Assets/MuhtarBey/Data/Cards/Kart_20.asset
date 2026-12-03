@@ -20,7 +20,7 @@ MonoBehaviour:
     - stat: 0
       amount: 5
     - stat: 1
-      amount: -10
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Hasan Abi: \"Abi kupay\u0131 Ay\u015Fe Teyze ald\u0131! Kedilere su kab\u0131 yapm\u0131\u015F, vallahi.\""

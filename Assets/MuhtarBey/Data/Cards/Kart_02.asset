@@ -22,7 +22,7 @@ MonoBehaviour:
     - stat: 3
       amount: 10
     - stat: 1
-      amount: -15
+      amount: -10
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Bar\u0131na\u011Fa isim laz\u0131mm\u0131\u015F evlad\u0131m. 'Muhtar Bey Yuvas\u0131' dedim, be\u011Fendiler.\""

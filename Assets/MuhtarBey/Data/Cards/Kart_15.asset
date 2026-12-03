@@ -18,7 +18,7 @@ MonoBehaviour:
     text: "Borcu \xF6derim"
     effects:
     - stat: 1
-      amount: -10
+      amount: -5
     - stat: 0
       amount: 5
     unlocks: {fileID: 0}

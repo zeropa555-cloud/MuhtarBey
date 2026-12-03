@@ -20,7 +20,7 @@ MonoBehaviour:
     - stat: 0
       amount: 10
     - stat: 1
-      amount: -10
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Selma: \"A\u015F\u0131 g\xFCn\xFCne y\xFCz ki\u015Fi geldi. Ay\u015Fe Teyze iki kere girmeye \xE7al\u0131\u015Ft\u0131, yakalad\u0131m.\""

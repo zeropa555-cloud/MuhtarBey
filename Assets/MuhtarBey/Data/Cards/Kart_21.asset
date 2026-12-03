@@ -30,7 +30,7 @@ MonoBehaviour:
     text: "Baban\u0131z \xF6desin"
     effects:
     - stat: 3
-      amount: -10
+      amount: -5
     - stat: 0
       amount: 5
     unlocks: {fileID: 0}

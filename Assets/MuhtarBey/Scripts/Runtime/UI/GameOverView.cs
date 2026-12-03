@@ -22,8 +22,8 @@ namespace MuhtarBey.UI
         public void Show(string titleText, string bodyText, Action restart)
         {
             onRestart = restart;
-            if (title != null) title.text = titleText;
-            if (body != null) body.text = bodyText;
+            if (title != null) title.text = L.T(titleText);
+            if (body != null) body.text = L.T(bodyText);
             gameObject.SetActive(true);
         }
 

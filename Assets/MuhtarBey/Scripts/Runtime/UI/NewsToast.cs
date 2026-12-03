@@ -147,7 +147,7 @@ namespace MuhtarBey.UI
                 if (effectChips[i] != null) effectChips[i].gameObject.SetActive(on);
                 if (!on || effectTexts == null || i >= effectTexts.Length || effectTexts[i] == null) continue;
                 bool up = fx[i].Contains("+");
-                effectTexts[i].text = fx[i];
+                effectTexts[i].text = L.T(fx[i]);
                 effectTexts[i].color = up ? upText : downText;
                 if (effectChips[i] != null)
                 {
@@ -156,11 +156,11 @@ namespace MuhtarBey.UI
                     else effectChips[i].color = up ? upChip : downChip;
                 }
             }
-            if (nameText != null) nameText.text = speaker;
-            if (bodyText != null) bodyText.text = body;
-            if (timeText != null) timeText.text = "şimdi";
+            if (nameText != null) nameText.text = L.T(speaker);
+            if (bodyText != null) bodyText.text = L.T(body);
+            if (timeText != null) timeText.text = L.T("şimdi");
             if (reminderRoot != null) reminderRoot.SetActive(!string.IsNullOrEmpty(reminder));
-            if (reminderText != null) reminderText.text = reminder ?? "";
+            if (reminderText != null) reminderText.text = L.T(reminder ?? "");
             if (avatar != null) avatar.sprite = face;
             if (avatarRoot != null) avatarRoot.SetActive(face != null);
             SetTimer(1f);

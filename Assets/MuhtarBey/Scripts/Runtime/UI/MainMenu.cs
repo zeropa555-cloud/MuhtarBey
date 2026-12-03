@@ -125,9 +125,7 @@ namespace MuhtarBey.UI
         public static string FormatWeeks(int week, int perYear = 52)
         {
             int y = week / perYear, w = week % perYear;
-            if (y > 0 && w > 0) return $"{y} yıl {w} hafta";
-            if (y > 0) return $"{y} yıl";
-            return $"{w} hafta";
+            return L.Weeks(y, w);
         }
 
         private IReadOnlyList<CharacterData> characters;
@@ -227,7 +225,7 @@ namespace MuhtarBey.UI
             float step = 0f;
             for (int i = 0; i < count; i++)
             {
-                if (splashLine != null) splashLine.text = lines[i];
+                if (splashLine != null) splashLine.text = L.T(lines[i]);
                 for (float t = 0f; t < splashLineTime; t += Time.unscaledDeltaTime)
                 {
                     step += Time.unscaledDeltaTime;
@@ -269,7 +267,7 @@ namespace MuhtarBey.UI
             {
                 var goal = System.Linq.Enumerable.FirstOrDefault(Progress.Active());
                 string hedef = goal != null ? $"Hedef: {goal.text}" : "Bütün hedefler tamam!";
-                infoText.text = $"{Progress.CurrentNo}. dönem · {Progress.UpcomingName}\n<size=80%>{hedef}</size>";
+                infoText.text = L.T($"{Progress.CurrentNo}. dönem · {Progress.UpcomingName}\n<size=80%>{hedef}</size>");
             }
         }
 
@@ -415,8 +413,8 @@ namespace MuhtarBey.UI
             pos = Mathf.Clamp(pos, 0f, timelineTotal);
             int w = Mathf.RoundToInt(pos);
             string big = $"{w}<size=35%>\nhafta</size>";
-            if (weekText != null) weekText.text = big;
-            if (weekShadow != null) weekShadow.text = big;
+            if (weekText != null) weekText.text = L.T(big);
+            if (weekShadow != null) weekShadow.text = L.T(big);
 
             if (weekMarker != null)
             {
@@ -441,11 +439,11 @@ namespace MuhtarBey.UI
             if (idx >= 0)
             {
                 var r = runs[idx];
-                string who = string.IsNullOrEmpty(r.title) ? r.name : r.title + " " + r.name;
+                string who = string.IsNullOrEmpty(r.title) ? r.name : L.T(r.title) + " " + r.name;
                 string end = r.ending >= 0 && r.ending < Progress.EndingNames.Length ? " · " + Progress.EndingNames[r.ending] : "";
-                muhtarName.text = $"{who}\n<size=60%>{r.no}. dönem · {Progress.Weeks(r.weeks)}{end}</size>";
+                muhtarName.text = L.T($"{who}\n<size=60%>{r.no}. dönem · {Progress.Weeks(r.weeks)}{end}</size>");
             }
-            else muhtarName.text = $"{Progress.UpcomingName}\n<size=60%>{Progress.CurrentNo}. dönem · göreve hazır</size>";
+            else muhtarName.text = L.T($"{Progress.UpcomingName}\n<size=60%>{Progress.CurrentNo}. dönem · göreve hazır</size>");
         }
 
         private static int goalsCelebratedRun = -1;
@@ -504,7 +502,7 @@ namespace MuhtarBey.UI
             {
                 bool has = i < list.Count;
                 if (goalTexts[i] != null)
-                    goalTexts[i].text = has ? (list[i].done ? $"<s>{list[i].g.text}</s>  <b>{list[i].g.title}</b>" : list[i].g.text) : "";
+                    goalTexts[i].text = L.T(has ? (list[i].done ? $"<s>{list[i].g.text}</s>  <b>{list[i].g.title}</b>" : list[i].g.text) : "");
                 if (goalTicks != null && i < goalTicks.Length && goalTicks[i] != null)
                 {
                     var k = goalTicks[i];
@@ -537,8 +535,8 @@ namespace MuhtarBey.UI
 
         private void RefreshSettings()
         {
-            if (soundLabel != null) soundLabel.text = Sfx.Enabled ? "Ses: Açık" : "Ses: Kapalı";
-            if (vibrationLabel != null) vibrationLabel.text = Haptics.Enabled ? "Titreşim: Açık" : "Titreşim: Kapalı";
+            if (soundLabel != null) soundLabel.text = L.T(Sfx.Enabled ? "Ses: Açık" : "Ses: Kapalı");
+            if (vibrationLabel != null) vibrationLabel.text = L.T(Haptics.Enabled ? "Titreşim: Açık" : "Titreşim: Kapalı");
         }
 
         // ───── Karakterler ─────
@@ -560,7 +558,7 @@ namespace MuhtarBey.UI
             for (int i = charactersGrid.childCount - 1; i >= 0; i--) Destroy(charactersGrid.GetChild(i).gameObject);
             int open = 0;
             foreach (var c in characters) if (c != null && Unlocks.IsUnlocked(c.displayName)) open++;
-            if (charactersTitle != null) charactersTitle.text = string.Format(charactersTitleFormat, open, characters.Count);
+            if (charactersTitle != null) charactersTitle.text = L.T(string.Format(charactersTitleFormat, open, characters.Count));
             var font = infoText != null ? infoText.font : null;
             foreach (var c in characters)
             {
@@ -620,7 +618,7 @@ namespace MuhtarBey.UI
         private static void SetLabel(Button b, string text)
         {
             var t = b.GetComponentInChildren<TMP_Text>(true);
-            if (t != null) t.text = text;
+            if (t != null) t.text = L.T(text);
             var g = b.targetGraphic; if (g != null) { var c = g.color; g.color = new Color(c.r, c.g, c.b, 1f); }
         }
 
@@ -682,7 +680,7 @@ namespace MuhtarBey.UI
             foreach (var run in Progress.Records(4))
             {
                 k++;
-                string who = string.IsNullOrEmpty(run.title) ? run.name : run.title + " " + run.name;
+                string who = string.IsNullOrEmpty(run.title) ? run.name : L.T(run.title) + " " + run.name;
                 UiKit.Line(c, $"{k}. {who}  <color=#00000080>{Progress.Weeks(run.weeks)}</color>", f, 30, UiKit.Ink);
             }
             if (k == 0) UiKit.Line(c, "Henüz biten dönem yok.", f, 30, UiKit.Faded);
@@ -710,7 +708,7 @@ namespace MuhtarBey.UI
             SetRow(1, $"Sonlar  <size=80%>{Progress.EndingCount}/{ends}</size>", (float)Progress.EndingCount / ends);
             SetRow(2, $"Sakinler  <size=80%>{UnlockedCount()}/{all}</size>", all > 0 ? (float)UnlockedCount() / all : 0f);
 
-            if (defterRecordsTitle != null) defterRecordsTitle.text = "Rekorlar";
+            if (defterRecordsTitle != null) defterRecordsTitle.text = L.T("Rekorlar");
             var recs = new List<Progress.Run>(Progress.Records(4));
             if (defterRecords != null)
                 for (int i = 0; i < defterRecords.Length; i++)
@@ -719,13 +717,13 @@ namespace MuhtarBey.UI
                     if (i < recs.Count)
                     {
                         var r = recs[i];
-                        string who = string.IsNullOrEmpty(r.title) ? r.name : r.title + " " + r.name;
-                        defterRecords[i].text = $"{who}  <size=80%><color=#22366699>{Progress.Weeks(r.weeks)}</color></size>";
+                        string who = string.IsNullOrEmpty(r.title) ? r.name : L.T(r.title) + " " + r.name;
+                        defterRecords[i].text = L.T($"{who}  <size=80%><color=#22366699>{Progress.Weeks(r.weeks)}</color></size>");
                     }
-                    else defterRecords[i].text = "<color=#22366655>. . . . . . . . . . . .</color>";
+                    else defterRecords[i].text = L.T("<color=#22366655>. . . . . . . . . . . .</color>");
                 }
             int cards = Mathf.Min(Progress.CardCount, cardTotal);
-            if (defterCardsText != null) defterCardsText.text = $"{cards}/{cardTotal} kart keşfedildi";
+            if (defterCardsText != null) defterCardsText.text = L.T($"{cards}/{cardTotal} kart keşfedildi");
             SetFill(defterCardsFill, (float)cards / cardTotal);
 
             defterPanel.SetActive(true);
@@ -734,7 +732,7 @@ namespace MuhtarBey.UI
 
         private void SetRow(int i, string text, float f)
         {
-            if (defterRowTexts != null && i < defterRowTexts.Length && defterRowTexts[i] != null) defterRowTexts[i].text = text;
+            if (defterRowTexts != null && i < defterRowTexts.Length && defterRowTexts[i] != null) defterRowTexts[i].text = L.T(text);
             if (defterRowFills != null && i < defterRowFills.Length) SetFill(defterRowFills[i], f);
         }
 
@@ -806,7 +804,7 @@ namespace MuhtarBey.UI
             var lang = UiKit.HRow(c, 96);
             var l = UiKit.Txt(lang, "Dil", f, 36, UiKit.Ink, FontStyles.Bold);
             UiKit.Width(l, 280);
-            UiKit.Btn(lang, "Türkçe", f, UiKit.Navy, Color.white, new Vector2(300f, 84f), null, 30f);
+            UiKit.Btn(lang, L.LanguageName, f, UiKit.Navy, Color.white, new Vector2(300f, 84f), () => { var gm = FindFirstObjectByType<GameManager>(); if (gm == null || gm.InMenu) L.Switch(!L.En); }, 30f);
             UiKit.Space(c, 20);
             UiKit.Line(c, "<size=80%>Muhtar Bey: Mahalle Kararları · v" + Application.version + "</size>", f, 26, UiKit.Faded);
         }
@@ -888,7 +886,7 @@ namespace MuhtarBey.UI
             {
                 var r = runs[i];
                 bool cur = i == runs.Count - 1;
-                string who = string.IsNullOrEmpty(r.title) ? r.name : r.title + " " + r.name;
+                string who = string.IsNullOrEmpty(r.title) ? r.name : L.T(r.title) + " " + r.name;
                 string end = r.ending >= 0 && r.ending < Progress.EndingNames.Length ? Progress.EndingNames[r.ending] : "";
                 string extra = null;
                 if (cur && Progress.DoneThisRun.Count > 0)

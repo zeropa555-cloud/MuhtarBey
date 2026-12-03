@@ -50,9 +50,9 @@ namespace MuhtarBey.UI
         public void Show(int year, IList<Item> items, Action done)
         {
             onContinue = done;
-            if (title != null) title.text = "MAHALLE POSTASI";
-            if (issue != null) issue.text = $"{year}. YIL · ÖZEL SAYI · YILIN MANŞETLERİ";
-            if (continueText != null) continueText.text = $"{year + 1}. yıla devam";
+            if (title != null) title.text = L.T("MAHALLE POSTASI");
+            if (issue != null) issue.text = L.T($"{year}. YIL · ÖZEL SAYI · YILIN MANŞETLERİ");
+            if (continueText != null) continueText.text = L.T($"{year + 1}. yıla devam");
 
             for (int i = 0; i < stories.Length; i++)
             {
@@ -63,8 +63,8 @@ namespace MuhtarBey.UI
                 if (!has) continue;
                 var it = items[i];
                 bool hasHeadline = !string.IsNullOrWhiteSpace(it.headline);
-                if (s.headline != null) s.headline.text = hasHeadline ? it.headline : $"“{it.quote}”";
-                if (s.byline != null) s.byline.text = hasHeadline ? $"{it.name}: “{it.quote}”" : $"— {it.name}";
+                if (s.headline != null) s.headline.text = L.T(hasHeadline ? it.headline : $"“{it.quote}”");
+                if (s.byline != null) s.byline.text = L.T(hasHeadline ? $"{it.name}: “{it.quote}”" : $"— {it.name}");
                 if (s.face != null)
                 {
                     s.face.sprite = it.face;

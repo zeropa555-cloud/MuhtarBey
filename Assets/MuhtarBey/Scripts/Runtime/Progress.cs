@@ -93,7 +93,7 @@ namespace MuhtarBey
         // ───── Dönem ─────
         public static string CurrentName => string.IsNullOrEmpty(Data.curName) ? "Muhtar" : Data.curName + " Bey";
         public static string CurrentTitle => Data.curTitle;
-        public static string DisplayName => string.IsNullOrEmpty(Data.curTitle) ? CurrentName : Data.curTitle + " " + CurrentName;
+        public static string DisplayName => string.IsNullOrEmpty(Data.curTitle) ? CurrentName : L.T(Data.curTitle) + " " + CurrentName;
         public static int CurrentNo => Data.runs.Count + 1;
         public static IReadOnlyList<Run> Runs => Data.runs;
         public static IReadOnlyList<string> DoneThisRun => Data.doneThisRun;
@@ -206,9 +206,7 @@ namespace MuhtarBey
         public static string Weeks(int week, int perYear = 52)
         {
             int y = week / perYear, w = week % perYear;
-            if (y > 0 && w > 0) return $"{y} yıl {w} hafta";
-            if (y > 0) return $"{y} yıl";
-            return $"{w} hafta";
+            return L.Weeks(y, w);
         }
     }
 }

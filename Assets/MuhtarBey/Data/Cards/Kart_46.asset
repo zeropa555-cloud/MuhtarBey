@@ -22,7 +22,7 @@ MonoBehaviour:
     - stat: 3
       amount: 5
     - stat: 1
-      amount: -10
+      amount: -5
     unlocks: {fileID: 0}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Veteriner geldi, k\u0131rk kedi a\u015F\u0131land\u0131. Biri h\xE2l\xE2 senin masan\u0131n alt\u0131nda.\""

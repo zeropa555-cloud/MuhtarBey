@@ -285,7 +285,7 @@ namespace MuhtarBey.UI
                 if (i < recs.Count)
                 {
                     var r = recs[i];
-                    string who = string.IsNullOrEmpty(r.title) ? r.name : r.title + " " + r.name;
+                    string who = string.IsNullOrEmpty(r.title) ? r.name : L.T(r.title) + " " + r.name;
                     text = $"<b>{who}</b>\n<size=78%><color=#223666DD>{Progress.Weeks(r.weeks)} muhtarlık</color></size>";
                 }
                 else text = "<color=#22366644>. . . . . . . . . . . . . .</color>";
@@ -383,8 +383,18 @@ namespace MuhtarBey.UI
             var box = UiKit.Img(windowContent, "Dil", WPaper);
             Le(box, 0f, 84f);
             var bo = box.gameObject.AddComponent<Outline>(); bo.effectColor = WNavy; bo.effectDistance = new Vector2(4f, -4f);
-            var bt = Txt(box.rectTransform, "Türkçe", 40f, WNavy, FontStyles.Bold, TextAlignmentOptions.Left);
+            var gm = FindFirstObjectByType<GameManager>();
+            bool canSwitch = gm == null || gm.InMenu;
+            var bt = Txt(box.rectTransform, L.LanguageName + (canSwitch ? "   <size=70%>›  " + (L.En ? "Türkçe" : "English") + "</size>" : ""), 40f, WNavy, FontStyles.Bold, TextAlignmentOptions.Left);
             UiKit.Stretch(bt.rectTransform, 26f, 0f, 20f, 0f);
+            if (canSwitch)
+            {
+                box.raycastTarget = true;
+                var lb = box.gameObject.AddComponent<Button>(); lb.targetGraphic = box; lb.transition = Selectable.Transition.None;
+                lb.onClick.AddListener(() => { Sfx.Play("tik", 0.6f); Haptics.Light(); L.Switch(!L.En); });
+            }
+            else
+                Flex(Txt(windowContent, "<size=80%>Dili ana menüden değiştirebilirsin.</size>", 34f, WFaded, FontStyles.Normal, TextAlignmentOptions.Left));
             Space(30f);
             Flex(Txt(windowContent, "Muhtar Bey: Mahalle Kararları · v" + Application.version, 30f, WFaded, FontStyles.Normal, TextAlignmentOptions.Center));
         }
@@ -394,7 +404,7 @@ namespace MuhtarBey.UI
         {
             var t = UiKit.Rect(parent, "Yazi").gameObject.AddComponent<TextMeshProUGUI>();
             if (Font != null) t.font = Font;
-            t.text = text; t.fontSize = size; t.color = color; t.fontStyle = style; t.alignment = align;
+            t.text = L.T(text); t.fontSize = size; t.color = color; t.fontStyle = style; t.alignment = align;
             t.raycastTarget = false; t.richText = true;
             t.textWrappingMode = TextWrappingModes.Normal; t.overflowMode = TextOverflowModes.Overflow;
             return t;

@@ -20,7 +20,7 @@ MonoBehaviour:
     - stat: 0
       amount: 10
     - stat: 1
-      amount: -10
+      amount: -5
     unlocks: {fileID: 11400000, guid: 1712eb0dd8261c24287ab16d79010915, type: 2}
     unlockAfterWeeks: 10
     result: "Ay\u015Fe Teyze: \"Evlad\u0131m, kedilere isim koydum. Sarman\u0131n ad\u0131 Muhtar, sana benziyor.\""
