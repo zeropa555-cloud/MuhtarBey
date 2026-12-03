@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · Music.cs
+// Mekanik: Arka plan müziği: açılışta ve menüde yüksek, oyun sırasında kısık çalar; ayarlardan
+//          kapatılabilir.
+// Neden:   Müziğin kart metinlerini okumayı bastırmaması ve sahneye bir şey eklemeden her yerden
+//          çağrılabilmesi için.
+// ============================================================================
+
 using System.Collections;
 using UnityEngine;
 

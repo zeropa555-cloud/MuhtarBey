@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · SwipeController.cs
+// Mekanik: Kartı parmakla kaydırma: sürüklerken kart döner ve cevap görünür; yeterince kaydırılırsa
+//          uçar ve karar verilir, az kaydırılırsa yerine döner.
+// Neden:   Oyunun temel hissi: tek elle, hızlı ve geri dönülebilir karar. Eşik ve hız değerleri
+//          Inspector'dan ayarlanır.
+// ============================================================================
+
 using System;
 using System.Collections;
 using UnityEngine;

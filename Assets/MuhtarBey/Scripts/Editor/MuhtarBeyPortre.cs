@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyPortre.cs
+// Mekanik: Editör aracı: Art/Characters klasöründeki ifade çizimlerini (normal, mutlu, kızgın, göz
+//          kırpma, ağız) karakter verilerine bağlar.
+// Neden:   Her karakterin 9 ifade sprite'ını tek tek sürüklemek yerine klasör adına göre otomatik
+//          eşleştirmek için.
+// ============================================================================
+
 using System.IO;
 using System.Text;
 using UnityEditor;

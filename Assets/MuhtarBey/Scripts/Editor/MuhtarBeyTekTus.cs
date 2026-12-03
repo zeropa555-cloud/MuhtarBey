@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyTekTus.cs
+// Mekanik: Editör aracı: son eklenen tüm kurulum adımlarını sırayla çalıştıran tek tuş (Yenilikleri
+//          Uygula).
+// Neden:   Yeni dosyalar geldiğinde hangi menüye basılacağını düşünmeden projeyi güncel tutmak
+//          için.
+// ============================================================================
+
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;

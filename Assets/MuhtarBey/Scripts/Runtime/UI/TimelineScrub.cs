@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · TimelineScrub.cs
+// Mekanik: Menüdeki zaman çizgisinde parmakla gezinme.
+// Neden:   Geçmiş dönemleri kaydırarak inceleyebilmek için.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.EventSystems;
 

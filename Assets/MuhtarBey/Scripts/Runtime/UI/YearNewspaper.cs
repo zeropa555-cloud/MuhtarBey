@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · YearNewspaper.cs
+// Mekanik: Yıl sonu 'MAHALLE POSTASI' gazetesi: o yılın en fazla 3 haberini portreleriyle gösterir.
+// Neden:   52 kartlık bir yılı oyuncuya özetlemek ve verdiği kararların sonuçlarını hatırlatmak
+//          için.
+// ============================================================================
+
 using System;
 using System.Collections.Generic;
 using TMPro;

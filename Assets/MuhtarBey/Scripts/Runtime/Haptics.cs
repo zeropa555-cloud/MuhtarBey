@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · Haptics.cs
+// Mekanik: Karar verirken ve gösterge değişirken kısa, milisaniye ayarlı titreşim.
+// Neden:   Android'in hazır titreşimi çok uzun ve sert; mobilde kaydırma hissini güçlendirmek için
+//          kısa ve hafif bir titreşim gerekiyordu.
+// ============================================================================
+
 using UnityEngine;
 
 namespace MuhtarBey

@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · L.cs
+// Mekanik: Dil sistemi: ekrana çıkan her yazı L.T(...) ile çevrilir; İngilizcesi
+//          Resources/Lang/en.txt dosyasında.
+// Neden:   Türkçe metni anahtar olarak kullanıp kod yazmadan yeni dil ekleyebilmek için; eksik
+//          çeviri editörde uyarı verir.
+// ============================================================================
+
 using System.Collections.Generic;
 using System.Text;
 using System.Text.RegularExpressions;

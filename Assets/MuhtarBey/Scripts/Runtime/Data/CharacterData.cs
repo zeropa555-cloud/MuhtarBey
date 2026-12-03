@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · CharacterData.cs
+// Mekanik: Karakter verisi: ad, renk, ifade portreleri (normal, mutlu, kızgın, göz kırpma, ağız) ve
+//          ses tonu.
+// Neden:   Aynı karakteri onlarca kartta tekrar kullanmak ve çizimlerini tek yerden değiştirmek
+//          için.
+// ============================================================================
+
 using UnityEngine;
 
 namespace MuhtarBey

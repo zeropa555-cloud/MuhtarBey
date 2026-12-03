@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyDenge.cs
+// Mekanik: Denge simülasyonu: destedeki gerçek kartlarla binlerce oyunu farklı oyuncu tipleriyle
+//          (hep evet, hep hayır, rastgele, düşünen, usta) oynatır.
+// Neden:   Kart etkilerini elle tahmin etmek yerine ölçmek için: oyun ortalama kaç hafta sürüyor,
+//          hangi gösterge en çok bitiriyor, kaç oyun 1-2 yılı geçiyor.
+// ============================================================================
+
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;

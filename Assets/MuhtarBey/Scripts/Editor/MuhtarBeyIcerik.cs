@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyIcerik.cs
+// Mekanik: İçerik hattı: kartları ve karakterleri CSV tablosundan (Data/Kartlar.csv)
+//          ScriptableObject olarak üretir, desteyi günceller.
+// Neden:   Kart metinleri ve etkileri tabloda yazılıp dengelensin, oyuna tek tıkla aktarılsın diye.
+//          Yeni kart = yeni veri satırı, kod değişmez.
+// ============================================================================
+
 using System;
 using System.Collections.Generic;
 using System.IO;

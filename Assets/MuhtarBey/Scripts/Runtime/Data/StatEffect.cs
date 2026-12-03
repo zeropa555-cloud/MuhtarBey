@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · StatEffect.cs
+// Mekanik: Bir cevabın tek bir göstergeye etkisi (hangi gösterge, ne kadar).
+// Neden:   Etkileri kart verisinde liste olarak yazabilmek ve denge aracında toplayabilmek için.
+// ============================================================================
+
 using System;
 using UnityEngine;
 

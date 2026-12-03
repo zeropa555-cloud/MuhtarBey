@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · NewsToast.cs
+// Mekanik: 'Mahalle Grubu' mesaj balonu: karardan sonra üstten iner, birkaç saniye kalır; mesajlar
+//          kuyruğa girer.
+// Neden:   Kararın sonucunu oyunu durdurmadan, WhatsApp grubu gibi tanıdık bir dille anlatmak için.
+// ============================================================================
+
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;

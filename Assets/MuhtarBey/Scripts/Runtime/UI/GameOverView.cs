@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · GameOverView.cs
+// Mekanik: Oyun bitti ekranı: bir gösterge 0'a düşünce sonun başlığını, metnini ve yeniden başla
+//          butonunu gösterir.
+// Neden:   Oyuncuya kaybetme sebebini net göstermek için.
+// ============================================================================
+
 using System;
 using TMPro;
 using UnityEngine;

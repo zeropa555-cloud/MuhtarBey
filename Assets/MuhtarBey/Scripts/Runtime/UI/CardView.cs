@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · CardView.cs
+// Mekanik: Kartın görünümü: portre, isim, istek metni, cevap bandı ve karakter tepkileri (mutluyken
+//          zıplama, kızgınken titreme, konuşurken ağız).
+// Neden:   Karakterin oyuncunun kararına anında tepki vermesi için; kartı okunur ve canlı tutar.
+// ============================================================================
+
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;

@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · Sfx.cs
+// Mekanik: Kısa ses efektleri ve Reigns tarzı karakter mırıltıları; sesler Resources/Sounds'tan
+//          adıyla yüklenir.
+// Neden:   Sahneye kurulum yapmadan her scriptten tek satırla ses çalabilmek için
+//          (Sfx.Play("kart_at")).
+// ============================================================================
+
 using System.Collections.Generic;
 using UnityEngine;
 

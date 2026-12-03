@@ -1,3 +1,12 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · Inventory.cs
+// Mekanik: Eşya sistemi: Dedikodu (3 kart boyunca etkinin yönünü gösterir), Anket (5 kart boyunca
+//          tam yüzdeler), Nazar Boncuğu (0'a düşünce bir kez kurtarır), Muhtar Mührü (son haftayı
+//          geri alır).
+// Neden:   Oyuncuya zor anda kullanabileceği küçük yardımlar vermek için. Denge simülasyonu
+//          sınırsız geri almanın oyunu bozduğunu gösterdi; Nazar sadece oynayarak kazanılıyor.
+// ============================================================================
+
 using UnityEngine;
 
 namespace MuhtarBey

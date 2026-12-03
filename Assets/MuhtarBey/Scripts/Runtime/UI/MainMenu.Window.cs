@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MainMenu.Window.cs
+// Mekanik: Menünün tek penceresi: Defter (hedefler, sonlar, sakinler, rekorlar), Eşyalar ve Ayarlar
+//          sekmeleri; yolda yürüyen minik muhtar.
+// Neden:   Reigns gibi tüm menü sayfalarını aynı kâğıt zeminde, aynı düzende göstermek için.
+// ============================================================================
+
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;

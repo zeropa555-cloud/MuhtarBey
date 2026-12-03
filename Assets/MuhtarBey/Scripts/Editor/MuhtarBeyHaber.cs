@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyHaber.cs
+// Mekanik: Editör aracı: 'Mahalle Grubu' mesaj balonunu, eşya çubuğunu, yıl sonu gazetesini ve son
+//          kartı sahnelerini sahneye kurup GameManager'a bağlar.
+// Neden:   UI parçalarını kodla bir kez kurup sonra elle ince ayar yapabilmek için; tekrar
+//          çalıştırınca elle yapılan ayarları ezmez.
+// ============================================================================
+
 using MuhtarBey.UI;
 using TMPro;
 using UnityEditor;

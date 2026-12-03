@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · SafeAreaFitter.cs
+// Mekanik: Arayüzü telefonun güvenli alanına (çentik, yuvarlak köşe) sığdırır.
+// Neden:   Çentikli telefonlarda göstergelerin ve butonların kesilmemesi için.
+// ============================================================================
+
 using UnityEngine;
 
 namespace MuhtarBey.UI

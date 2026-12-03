@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MainMenu.cs
+// Mekanik: Ana menü: açılış logosu, mahalle yükleme yazıları, muhtarlık sahnesi, zaman çizgisi ve
+//          hedefler. Sağa kaydır = göreve başla.
+// Neden:   Menüyü de bir kart gibi kaydırarak kullanmak; oyunun tek el hareketiyle oynanma fikrini
+//          menüye taşımak için.
+// ============================================================================
+
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;

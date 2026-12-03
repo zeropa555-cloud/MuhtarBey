@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyBuild.cs
+// Mekanik: Editör aracı: tek tıkla Android test APK'sı üretir, istenirse USB ile telefona yükler.
+// Neden:   Oyunu her seferinde Build Settings'e girmeden gerçek telefonda denemek ve performansı
+//          (FPS) cihazda ölçmek için.
+// ============================================================================
+
 using System;
 using System.IO;
 using System.Linq;

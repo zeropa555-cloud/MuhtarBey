@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · UiKit.cs
+// Mekanik: Kodla arayüz kurmak için küçük yardımcılar (panel, yazı, buton, çubuk, satır).
+// Neden:   Pencereleri kodla kurarken aynı stili tekrar tekrar yazmamak için.
+// ============================================================================
+
 using System;
 using System.Collections;
 using TMPro;

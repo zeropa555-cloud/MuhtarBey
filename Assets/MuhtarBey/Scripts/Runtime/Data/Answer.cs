@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · Answer.cs
+// Mekanik: Kartın bir tarafı (evet ya da hayır): bantta yazan cevap, göstergelere etkileri, birkaç
+//          hafta sonra açtığı zincir kart, gecikmeli sonuç mesajı ve gazete başlığı.
+// Neden:   Kararların hemen değil haftalar sonra geri dönmesi (zincir kartlar) Reigns tarzı
+//          hikâyenin temeli; hepsini tek veri yapısında tutmak için.
+// ============================================================================
+
 using System;
 using System.Collections.Generic;
 using UnityEngine;

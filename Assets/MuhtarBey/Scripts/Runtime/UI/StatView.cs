@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · StatView.cs
+// Mekanik: Gösterge görünümü: çay bardağı dolup boşalır; kart sürüklenirken etkilenecek göstergede
+//          nokta yanar; boşalmak üzereyken titrer.
+// Neden:   Sayı yerine mahalleye özgü bir görselle durumu okutmak ve kararın etkisini önceden ipucu
+//          olarak göstermek için.
+// ============================================================================
+
 using System.Collections;
 using TMPro;
 using UnityEngine;

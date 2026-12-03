@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · BlinkAnimator.cs
+// Mekanik: Karakter portresinde arada bir göz kırpma.
+// Neden:   Statik çizimleri canlı göstermek için ucuz bir yöntem; kapak sprite'ı yoksa hiçbir şey
+//          yapmaz.
+// ============================================================================
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;

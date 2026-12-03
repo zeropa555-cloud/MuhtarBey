@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyKurulum.cs
+// Mekanik: Editör aracı: klasörleri, proje ayarlarını, kart/gösterge prefablarını ve ana sahneyi
+//          tek tıkla kurar.
+// Neden:   Projeyi sıfırdan tekrar kurulabilir tutmak ve sahne kurulumunu elle tekrar etmemek için;
+//          var olan prefablara dokunmaz.
+// ============================================================================
+
 using System.Collections.Generic;
 using System.IO;
 using MuhtarBey.UI;

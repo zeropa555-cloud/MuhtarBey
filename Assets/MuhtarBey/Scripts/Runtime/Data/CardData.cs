@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · CardData.cs
+// Mekanik: Tek bir kart: bir karakter, bir istek, iki cevap ve görünme koşulları
+//          (ScriptableObject).
+// Neden:   Kartları kodda değil veri dosyasında tutmak için: yeni kart = yeni dosya, kod değişmez.
+// ============================================================================
+
 using UnityEngine;
 
 namespace MuhtarBey

@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · GameManager.cs
+// Mekanik: Oyunun kalbi: 4 gösterge (Halk, Kasa, Belediye, Huzur), hafta sayacı, kart seçimi,
+//          zincir kartlar, eşya kullanımı, geri alma ve oyun sonu.
+// Neden:   Tüm kuralları tek yerde toplamak için. Kartlar veri dosyası olduğundan yeni içerik
+//          eklerken bu dosyaya dokunmak gerekmiyor.
+// ============================================================================
+
 using System.Collections.Generic;
 using MuhtarBey.UI;
 using TMPro;

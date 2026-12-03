@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · Progress.cs
+// Mekanik: Kalıcı ilerleme: her dönemin muhtarına ad, 3 açık hedef (biten hedef lakap olur),
+//          görülen sonlar, keşfedilen kartlar, rekorlar.
+// Neden:   Reigns'teki hanedan ve başarı sistemi gibi oyuncuyu ölümden sonra tekrar oynamaya çekmek
+//          için; PlayerPrefs'te JSON olarak saklanır.
+// ============================================================================
+
 using System;
 using System.Collections.Generic;
 using System.Linq;

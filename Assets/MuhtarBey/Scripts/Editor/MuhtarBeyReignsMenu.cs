@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyReignsMenu.cs
+// Mekanik: Editör aracı: Reigns tarzı menü parçalarını kurar: hafta sayısı ve yolda yürüyen
+//          muhtarlı mahalle şeridi, altta 3 hedefli pano.
+// Neden:   Menüde oyuncuya ilerlemesini (toplam hafta, açık hedefler) göstermek; Reigns'teki
+//          'hanedan çizgisi' hissini mahalleye uyarlamak için.
+// ============================================================================
+
 using MuhtarBey.UI;
 using TMPro;
 using UnityEditor;

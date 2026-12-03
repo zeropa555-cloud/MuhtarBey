@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · ItemBar.cs
+// Mekanik: Göstergelerin altındaki eşya çubuğu: her yuvada bir eşya ve adedi; dokununca ne işe
+//          yaradığı ve kullan butonu.
+// Neden:   Eşyaları oyunu durdurmadan, tek dokunuşla kullanılabilir yapmak için.
+// ============================================================================
+
 using System;
 using TMPro;
 using UnityEngine;

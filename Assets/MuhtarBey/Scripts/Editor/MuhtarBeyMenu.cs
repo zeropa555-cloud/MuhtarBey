@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyMenu.cs
+// Mekanik: Editör aracı: ana menüyü (açılış logosu, yükleme yazıları, ayarlar ve karakterler
+//          pencereleri) sahneye kurar; test kayıtlarını açar, ilk açılışı sıfırlar.
+// Neden:   Menü düzenini kodla kurup bağlantıları otomatik tazelemek, menü görünümünü ise elle
+//          ayarlayabilmek için.
+// ============================================================================
+
 using MuhtarBey.UI;
 using TMPro;
 using UnityEditor;

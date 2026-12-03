@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · AppSettings.cs
+// Mekanik: Oyun açılırken bir kez çalışır ve kare hızını 60 FPS'e ayarlar.
+// Neden:   Android varsayılan olarak 30 FPS'e kilitliyor; kart kaydırma bu yüzden hantal
+//          hissettiriyordu.
+// ============================================================================
+
 using UnityEngine;
 
 namespace MuhtarBey

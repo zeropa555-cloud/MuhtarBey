@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Mahalle Kararları · MuhtarBeyTasarim.cs
+// Mekanik: Editör aracı: yeni kart tasarımını uygular (portre tüm kartı kaplar, kilim şeridi, sokak
+//          tabelası gibi isim, cevap bandı).
+// Neden:   Kart görünümünü tek komutla güncellemek için; tasarım bir kez uygulandıysa elle yapılan
+//          ince ayarları korur.
+// ============================================================================
+
 using TMPro;
 using UnityEditor;
 using UnityEditor.SceneManagement;
